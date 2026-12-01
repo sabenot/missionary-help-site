@@ -211,3 +211,4 @@ h1{font-size:clamp(32px,5.4vw,48px);letter-spacing:-.025em}
 /* 나라별 안내 */
 .country .ctyl{display:grid;gap:10px}.cty{display:flex;gap:14px;align-items:center;background:var(--card,#FFFDF8);border:1px solid var(--ln);border-left:4px solid var(--g);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--tx);margin:0}a.cty:hover{border-left-color:var(--or)}.cty .cn{flex:none;font-size:13px;color:var(--or);font-weight:700}.cty b{color:var(--g);font-size:18px;display:block}.cty small{display:block;color:var(--mu);font-size:14px;line-height:1.5}.cty i{margin-left:auto;font-style:normal;color:var(--or);font-size:20px}.cty.soon{border-left-color:var(--ln);opacity:.8}.cty.soon b{font-size:16px;color:var(--mu)}.nav nav a{white-space:nowrap}
 /* /country */
+.card p,.card small{overflow-wrap:anywhere}
