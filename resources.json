@@ -1274,7 +1274,7 @@
   "url": "https://mofe.go.kr/lw/lap/TbPrvntcList.do?bbsId=MOSFBBS_000000000055&menuNo=7050300",
   "desc": "상증세법·법인세법·소득세법 시행령 등 세법 개정안이 입법예고되는 재정경제부 공식 게시판. 해외선교비 증여세 논란의 재개정안이 나오면 이곳에 공고되고 의견 제출 기간이 열림. 2026.11.25 확인 기준(11.24에 이어 새 공고 없음) 최근 공고는 교통·에너지·환경세법 시행령·개별소비세법 시행령(2026.11.12~11.17)·중국산 H형강 덤핑방지관세 규칙(2026.11.06~11.20)·소득세법 시행령(2026.11.03~12.14, 종교·선교 관련 내용 없음)·전자조달·조달사업 시행령 등이며, 상증세법 시행령 제12조·법인세법 시행령 제39조 재개정안은 아직 없음(8~9월 상증세법·법인세법 시행령 입법예고는 다른 조항 개정) 게시판 검색(‘증여세’·‘법인세법’)상 가장 최근 상증세법·법인세법 시행령 입법예고는 2026.08.07~09.10 건. [2026.11.26 확인] 11.25에 이어 새 공고 없음(최신 11.12자 공고 그대로). [2026.11.27 확인] 새 공고 없음(최신 11.12자 공고 그대로). [2026.11.30 확인] 새 공고 없음(최신 11.12자 공고 그대로). [2026.12.01 확인] 새 공고 없음(최신 11.12자 공고 그대로). [2026.12.02 확인] 새 공고는 「관세법 시행규칙」 일부개정령안(12.01~12.21)뿐 — 상증세법·법인세법 시행령 재개정안 없음. [2026.12.03 확인] 새 공고는 「공기업·준정부기관 계약사무규칙」 일부개정안(12.03~2027.01.12)뿐 — 상증세법·법인세법 시행령 재개정안 없음. [2026.12.04 확인] 12.03자 새 공고는 관세 관련 4건(특별긴급관세·조정관세·시장접근물량·할당관세, 12.03~12.11/12.21)과 계약사무규칙 — 상증세법·법인세법 시행령 재개정안 없음. [2026.12.07 확인] 새 공고 없음(최신 12.03자 관세 4건·계약사무규칙, 12.01자 관세법 시행규칙 그대로) — 상증세법·법인세법 시행령 재개정안 없음. [2026.12.08 확인] 새 공고는 12.07자 덤핑방지관세 규칙 제정안(아연·아연합금 표면처리 냉간압연 제품, 12.07~12.21) 1건 — 상증세법·법인세법 시행령 재개정안 없음. [2026.12.10 확인] 최신 공고는 12.07 덤핑방지관세 규칙 제정안·12.03 관세 4건·계약사무규칙·12.01 관세법 시행규칙 등 — 상증세법·법인세법 시행령 재개정안 없음. [2026.12.11 재확인] 새 시행령 재개정 공고·공식 유예를 검색으로 찾지 못함(미확인 유지).",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -2242,7 +2242,7 @@
   "url": "https://immigration.go.ke/class-i-approved-religious-and-charitable-activities/",
   "desc": "케냐 이민국 공식. 사회단체법 등록 기관 소속 선교사/비영리단체 활동자·케냐에 이익이 되는 사람 대상. 요건: Form 25, 설명 서한, 사진, 현재 체류 상태, 여권, KRA 납세준수증명, 단체 등록증, 학력·전문 증명, 규제기관 승인, 해외 본부 파송 서한. 수수료: 처리 5,000실링·발급 연 50,000실링(이 페이지 기준; eFNS 안내팩·서비스 헌장은 발급 연 20,000실링으로 달라 상충, 신청 화면 인보이스 확인). 박스에서는 2026.11.23 500 응답(WebFetch·curl 모두) — 사이트 일시 오류로 보이며, 검색 색인으로 본문 확인. [2026.12.11 재확인] 박스 curl·WebFetch 모두 시간 초과(응답 없음) — 일시 장애로 보고 유지, eFNS 안내 팩(fns.immigration.go.ke)은 curl 200으로 열려요. 다음 회차 재점검.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -2279,7 +2279,7 @@
   "url": "https://health.go.ke/kenya-begins-42-day-countdown-towards-ebola-free-declaration-following-discharge-last-patient",
   "desc": "케냐 보건부 공식(게시 11.16). 마지막 환자 퇴원·접촉자 관찰 종료 후 11.12부터 42일 카운트다운, 새 환자가 없으면 12.23 전후 종료 선언 예정. 첫 수입 확진 10.06, 확진 9명 모두 한 감염 고리·지역사회 전파 없음. 여행·교역 제한 없음 강조, 의심 증상은 무료전화 719. [2026.12.03] 박스에서 이 주소(와 보건부 누리집 첫 화면·보도자료 목록)를 열면 HTTP 200이지만 인도네시아어 도박 광고 화면이 돌아옴 — 사이트 변조 또는 접속 경로 문제 가능성(원인 미확인, 조회 도구는 403). 열 때 주의하고, 같은 내용은 WHO AFRO 주간 상황보고로 확인하세요. [2026.12.04] 박스에서 다시 열어 보니 누리집 첫 화면·이 보도자료 주소 모두 정상 보건부 화면(제목 ‘Ministry of Health’·이 발표 제목)으로 열림 — 12.03의 이상 화면은 일시적이었던 것으로 보임(원인 미확인). [2026.12.11 재확인] 케냐뉴스통신(12.11)·WHO AFRO(11.11): 마지막 환자 퇴원(11.11) 뒤 42일 카운트다운, 보건장관은 12.23까지 예방 조치 유지 — 종료 선언 12.23 전후 예정 그대로.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -4671,7 +4671,7 @@
   "url": "https://app.primature.gov.mg/article/cloture-concertation-elections-2027-cci-ivato-referendum-constitutionnel",
   "desc": "공식: 2027년 첫 선거 준비 협의(CCI 이바투)에서 헌법 국민투표를 먼저 하기로 결론, 정부가 국민투표법안을 마련해 국회 제출 예정. 정확한 날짜는 미정(allAfrica 11.18 보도). [2026.12.11 재확인] WebFetch 500 오류 지속(박스 curl은 연결 안 됨). 같은 내용은 allAfrica 11.18 보도로 확인했고 페이지 문구는 ‘공식, 열림 불안정’으로 유지. 다음 회차 재점검.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -5856,7 +5856,7 @@
   "url": "https://www.0404.go.kr/ntnSafetyInfo/156/detail",
   "desc": "12.07 열람: 아디스아바바 등 2단계, 암하라·티그라이·소말리 등 3단계. 14호(부룬디) 선정 비교표 근거. [2026.12.11 재확인] 여행자제(2단계): 아디스아바바·디레다와·하라르·SNNPR·SWEPR·시다마·오로미아 일부·아파르 일부 / 출국권고(3단계): 암하라·티그라이·소말리·베니샹굴-구무즈·감벨라·오로미아 일부(East·West·Kelam Welega·Guji·Borena)·수단·에리트리아·케냐·남수단 국경 10km·아파르–티그라이 10km 접경. 18호(에티오피아) 근거.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -6321,7 +6321,7 @@
   "url": "https://www.medicalteams.org/",
   "desc": "신앙 기반 의료 구호 단체 — 난민 의료, 재난 대응, 이동 진료, 모자보건. 활동국: 에티오피아·수단·탄자니아·우간다(누리집). [2026.12.11] 박스 curl은 403(봇 차단), 에티오피아 활동국 표기는 18호 협력처 목록에 인용.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -6990,7 +6990,7 @@
   "url": "https://www.kdca.go.kr/kdca/2769/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGa2RjYSUyRjUwJTJGMzEyNjgzJTJGYXJ0Y2xWaWV3LmRvJTNG",
   "desc": "2026.10.01 시행: 에볼라 중점검역관리지역 11개국(남수단·르완다·부룬디·앙골라·에티오피아·우간다·잠비아·중앙아공·콩고공화국·DR콩고·탄자니아), 시에라리온 미포함. 검역관리지역 표의 시에라리온 칸은 미확인. 에티오피아도 이 11개국에 포함 — 18호(에티오피아) 한국 귀국 검역 안내 근거(에티오피아 내 환자 의미 아님).",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7002,7 +7002,7 @@
   "url": "https://www.gov.uk/foreign-travel-advice/ethiopia",
   "desc": "FCDO: 티그라이·암하라·감벨라 등 “모든 여행 반대”, 일부 “필수 외 반대”. 11.30 케냐 국경 10km(모얄레 포함)·보라나 전체 추가. 18호(에티오피아) 근거. 한국 외교부 안내와 지역 구분이 달라 함께 볼 것.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7014,7 +7014,7 @@
   "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/entry-requirements",
   "desc": "영국 여권 기준: 관광 30일 단수 전자비자, 연장 30·90일(이민청 본청 직접), 초과 체류 하루 30달러. 관광비자로 자원봉사 포함 고용 불가. 비르 3,000까지·10,000달러 초과 외화 신고(육로 500달러), 위성전화·쌍안경·드론 허가. 한국 여권 요금은 미확인.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7026,7 +7026,7 @@
   "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/safety-and-security",
   "desc": "볼레·메스켈 광장 등 강도 증가, 납치(오로미아·암하라·소말리·케냐 접경), 지뢰·불발탄(티그라이–암하라 경계·에리트리아 국경), 암하라·티그라이·오로모 출신 검문 강화, 임의 구금 사례, 2026.08 이후 북부 드론 공격 증가, 현금 중심 사회.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7038,7 +7038,7 @@
   "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/regional-risks",
   "desc": "주·구역별 “모든 여행 반대/필수 외 반대” 목록. 11.30 케냐 국경 10km(모얄레)·보라나 추가.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7050,7 +7050,7 @@
   "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/health",
   "desc": "응급 907, 수도 민간 병원만 기본 진료·수도 밖 극도로 열악. 2026.01.26 마르부르크 종료 선언, 남부 콜레라 유행·북서부 신규 사례, 말라리아 2,000m 이하, 주혈흡충·고산병.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7062,7 +7062,7 @@
   "url": "https://www.gov.uk/foreign-travel-advice/ethiopia/getting-help",
   "desc": "영국 대사관 +251 11 617 0100 등 영국 국민용 안내(참고).",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7074,7 +7074,7 @@
   "url": "https://www.mofa.go.kr/www/nation/m_3458/view.do?seq=167",
   "desc": "인구 약 1억 3천만(2024 UN), 정교 44%·이슬람 34%, 1963 수교·1965 대사관, 교민 270여 명(2024.05), ODA 제1 수원국(2022), 한국전 6,307명 파병·122명 전사. 18호 근거.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7086,7 +7086,7 @@
   "url": "https://www.kiep.go.kr/aif/nationInfoDetail.es?systemcode=05&mid=a30500000000&nation_idx=40&search_area=4",
   "desc": "정교 43.8%·이슬람 31.3%·개신교 22.8%(2016 추정), 오로모 35.8%·암하라 24.1%(2022 추정), 문맹률 48.2%. 종교 통계는 조사마다 다름.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7098,7 +7098,7 @@
   "url": "https://overseas.mofa.go.kr/et-ko/brd/m_27416/list.do",
   "desc": "대사관 게시판. 2026.10.08 “방문 및 경유 시 황열병 예방접종 증명서 소지 필수”, 2026.07.01 “초국가범죄 조직 활동 확산 유의”. 본문은 미열람(제목 기준). 대표 +251 11 372 8111~14·긴급 +251 90 766 0404.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7110,7 +7110,7 @@
   "url": "https://byeon.com/global-koreans-ethiopia-2/",
   "desc": "대사관 길잡이 재게시본: 긴급 991·연방경찰 +251 11 155 9122, 현금 10,000달러 초과 신고, 신속해외송금 3,000달러. 2024 자료라 현재 번호·조건은 확인 필요.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7122,7 +7122,7 @@
   "url": "https://pip.worldbank.org/country-profiles/ETH",
   "desc": "하루 3달러(2021 PPP) 38.6%·4.20달러 63.7%·8.30달러 93.5%·국가 빈곤선 33.1%(모두 2021). 이후 추정은 미확인. 18호 근거.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7134,7 +7134,7 @@
   "url": "https://api.worldbank.org/v2/country/ETH/indicator/SI.POV.DDAY?format=json&mrnev=1",
   "desc": "JSON: 2021년 38.6%. 박스 curl로 12.11 확인.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7147,7 +7147,7 @@
   "url": "https://api.worldbank.org/v2/country/ETH/indicator/SH.H2O.SMDW.ZS;SH.STA.BASS.ZS;EG.ELC.ACCS.ZS;EG.ELC.ACCS.RU.ZS;IT.NET.USER.ZS?source=2&format=json&mrnev=1",
   "desc": "안전 관리 식수 13.5%·기본 위생 10.4%·전기 56.6%(농촌 44.8%)·인터넷 21.9%(2024). 인구 1억 3,547만(2025)·GNI 1,110달러(2025)·5세 미만 사망 44.5·모성 195.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7159,7 +7159,7 @@
   "url": "https://api.worldbank.org/v2/country/ETH/indicator/SH.MLR.INCD.P3?format=json&mrnev=1",
   "desc": "2024년 138.5건/1천 명(위험 인구). 18호 의료 절.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7171,7 +7171,7 @@
   "url": "https://travelhealthpro.org.uk/countries/ethiopia",
   "desc": "황열 증명서 요건·4주 이상 체류 시 소아마비 증명(ICVP) 요구 가능·말라리아·고산병.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7183,7 +7183,7 @@
   "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/ethiopia",
   "desc": "말라리아 예방약(2,500m 아래)·황열·A형 간염·장티푸스·수막구균 백신 권고(요약). 상세는 원문 확인.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7195,7 +7195,7 @@
   "url": "https://iris.who.int/bitstreams/f5f6633c-7f6e-41cb-a124-89ec95811532/download",
   "desc": "에티오피아: 콜레라 2025 누적 8,444명·사망 84명, 홍역 의심 8,845명, 마르부르크 14명 확진·9명 사망(2025.12.28 기준), 복합 인도주의 위기·수단 유입.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7207,7 +7207,7 @@
   "url": "https://www.afro.who.int/countries/ethiopia",
   "desc": "WHO AFRO 에티오피아 국가 페이지. 협력 조건은 미확인.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -7219,7 +7219,7 @@
   "url": "https://www.channelstv.com/2026/12/10/malaria-deaths-rise-as-conflict-climate-funding-gaps-threaten-gains-who/",
   "desc": "WHO 새 보고서: 지난해 말라리아 사망 약 6천 명 증가, 가장 큰 증가는 에티오피아·르완다. WHO 원문 수치는 미확인.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7231,7 +7231,7 @@
   "url": "https://www.wfp.org/countries/ethiopia",
   "desc": "WFP 에티오피아. 국가 브리핑 2026.10(검색 요약): 9월 210만 명 지원, 2026.11~2027.04 2억 5,100만 달러 필요. 협력 조건 미확인.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7243,7 +7243,7 @@
   "url": "https://www.unicef.org/ethiopia/",
   "desc": "UNICEF 에티오피아: 아동 결혼 근절(2026.10.12 보도자료), 아파르 급수·청소년 기술 사례. 협력 조건 미확인.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7255,7 +7255,7 @@
   "url": "https://ethiopia.un.org/",
   "desc": "UN 에티오피아 국가팀 누리집.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7267,7 +7267,7 @@
   "url": "https://www.msf.org/ethiopia",
   "desc": "국경없는의사회 에티오피아 국가 페이지.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7279,7 +7279,7 @@
   "url": "https://reliefweb.int/country/eth",
   "desc": "에티오피아 인도주의 보고 모음(OCHA).",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7291,7 +7291,7 @@
   "url": "https://ephi.gov.et/",
   "desc": "국가 보건 감시·연구 기관 누리집(12.11 curl 200). 내용 미열람.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7304,7 +7304,7 @@
   "url": "https://acso.gov.et/en/how-to-apply",
   "desc": "외국 NGO 등록 서류: 본국 등록증·결의서·대표 위임장 인증본, 본국 대사관 추천서, 2년 이상 행동계획. 요금은 별도 규정. 박스 curl 406(봇 차단), 검색 요약으로 확인.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7316,7 +7316,7 @@
   "url": "https://justice.gov.et/en/law/organizations-of-civil-societies-proclamation/",
   "desc": "2019년 법(시행 중 표기)·ACSO 수수료 규정 No. 571/2025 연결. 개정안 최종 상태는 미확인.",
   "checked": "2026.12.11",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -7328,6 +7328,336 @@
   "url": "https://www.icnl.org/resources/civic-freedom-monitor/ethiopia",
   "desc": "ACSO 등록 구조·2025 개정안(정부 통제 강화, 2025.10 완화 신호) 설명. 법적 지위는 미확인.",
   "checked": "2026.12.11",
+  "new": false
+ },
+ {
+  "type": "official",
+  "title": "잠비아 이민국 · 비자 불필요 국적 목록",
+  "cat": [
+   "비자·체류"
+  ],
+  "region": "아프리카",
+  "url": "https://www.zambiaimmigration.gov.zm/nationals-who-dont-require-visa/",
+  "desc": "South Korea 포함(12.14 열람). 비자 불필요 방문의 입국 조건: 왕복 항공권·체류 자금.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "잠비아 이민국 · 허가 종류(Employment Permit 등)",
+  "cat": [
+   "비자·체류"
+  ],
+  "region": "아프리카",
+  "url": "https://www.zambiaimmigration.gov.zm/permit-types/",
+  "desc": "Employment Permit 대상에 NGO(자원봉사 포함)·종교단체 고용 포함. 허가 전 입국 불가·고용 기관 등만 대리 신청.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "잠비아 이민국 누리집",
+  "cat": [
+   "비자·체류"
+  ],
+  "region": "아프리카",
+  "url": "https://www.zambiaimmigration.gov.zm/",
+  "desc": "잠비아 이민국 대표 누리집(+260 211 255282). 허가·비자 최신 목록 확인.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "잠비아 e-Visa 안내(내무부 포털)",
+  "cat": [
+   "비자·체류"
+  ],
+  "region": "아프리카",
+  "url": "https://www.mohais.gov.zm/?page_id=1605",
+  "desc": "e-Visa 신청 서류(목적 구분에 Religious 포함). 박스 curl 연결 안 됨, 검색 요약으로 확인.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "ZNPHI · 입국 전 건강 자가신고(POE Sentinel)",
+  "cat": [
+   "안전·위기 대비",
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://poe-screening.znphi.co.zm/welcome/travellers.html",
+  "desc": "무료·2분·QR 건강 패스. 육로·수로 국경 포함. 제출 마감·벌칙은 안내에 없음(미확인).",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "잠비아 국립공중보건원(ZNPHI)",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.znphi.co.zm/",
+  "desc": "국가 보건 감시·콜레라 대응 기관 누리집(12.14 열림). 내용은 미열람.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "외교부 안전여행 길잡이 · 잠비아(2025.02.28)",
+  "cat": [
+   "안전·위기 대비",
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://0404.go.kr/bbs/embsyNtc/1/detail?ntnCd=186",
+  "desc": "주짐바브웨 대사관 겸임 연락처·병원 4곳·응급번호(991/992/993/995)·30일 무비자·안전 수칙. 호주 정부는 999로 적어 상충.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "UNICEF 잠비아 콜레라 긴급 업데이트 #2(2026.12.02)",
+  "cat": [
+   "안전·위기 대비",
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.unicef.org/media/186921/file/Zambia-Humanitarian-Flash-Update-No.2-(Cholera-Outbreak),-2-December-2026.pdf",
+  "desc": "누적 4,103명·사망 94명·33개 군(ZNPHI). 경구 백신 1,746,885회분 승인. 자금 공백 95%.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "UNICEF 잠비아 콜레라 상황 보고 #2(2026.11.16)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://www.unicef.org/zambia/media/10061/file/ZCO%20Cholera%20Sitrep%202-%2016%20November%202026..pdf.pdf",
+  "desc": "7.28~11.16: 3,099명·사망 68명. 보건장관 11.13 “우기에 급속 악화 우려”.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "CDC · 잠비아 여행자 건강 정보(2026.12.09)",
+  "cat": [
+   "의료 접근",
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/zambia",
+  "desc": "말라리아 전 지역·콜레라 활발 전파·A/B형 간염·폴리오·홍역. 장기 체류 선교사 귀국 후 진료 권고.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "TravelHealthPro · 잠비아",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.travelhealthpro.org.uk/country/242/zambia",
+  "desc": "영국 여행 건강 안내(잠비아). 이번에는 열림만 확인, 본문 미열람.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "영국 정부 · 잠비아 안전과 치안",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://www.gov.uk/foreign-travel-advice/zambia/safety-and-security",
+  "desc": "시위·차량 범죄·우기 도로 유실·야간 운전 위험·동성 성행위 불법 등(12.14 열람).",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "영국 정부 · 잠비아 입국 요건",
+  "cat": [
+   "비자·체류"
+  ],
+  "region": "아프리카",
+  "url": "https://www.gov.uk/foreign-travel-advice/zambia/entry-requirements",
+  "desc": "여권 6개월·빈 면 2쪽·KAZA 통합비자·공항세·에볼라 영향 지역 입국 제한 가능(12.14 열람).",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "호주 정부 Smartraveller · 잠비아(2026.12.07 갱신)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://www.smartraveller.gov.au/destinations/africa/zambia",
+  "desc": "전반적 일반 주의·DRC 접경 높은 주의·ATM 강도·약물 음료. 박스 curl 연결 안 됨(WebFetch로 열람).",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "세계은행 PIP · 잠비아 국가 프로필",
+  "cat": [
+   "사역지·종족 연구"
+  ],
+  "region": "아프리카",
+  "url": "https://pip.worldbank.org/country-profiles/ZMB",
+  "desc": "극빈율(하루 3달러, 2021 PPP) 71.7%(2022)·67.9%(2015). 이번에는 WDI API로 수치 대조.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "UNICEF 잠비아",
+  "cat": [
+   "안전·위기 대비",
+   "물자·생활 기반"
+  ],
+  "region": "아프리카",
+  "url": "https://www.unicef.org/zambia/",
+  "desc": "잠비아 국가 사무소(콜레라 대응·WASH). 협력 조건은 미확인.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "WFP 잠비아",
+  "cat": [
+   "물자·생활 기반"
+  ],
+  "region": "아프리카",
+  "url": "https://www.wfp.org/countries/zambia",
+  "desc": "세계식량계획 잠비아 국가 페이지(12.14 열림). 내용 미열람.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "월드비전 잠비아",
+  "cat": [
+   "물자·생활 기반"
+  ],
+  "region": "아프리카",
+  "url": "https://www.worldvision.org/our-work/zambia",
+  "desc": "월드비전 잠비아 사업 소개 페이지(12.14 열림). 내용 미열람.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "WHO 잠비아",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.who.int/countries/zmb",
+  "desc": "WHO 잠비아 국가 페이지(12.14 열림). 내용 미열람.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "MSF · 잠비아",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.msf.org/zambia",
+  "desc": "국경없는의사회 잠비아 국가 페이지(12.14 열림). 현재 사업은 미확인.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "ReliefWeb · 잠비아",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://reliefweb.int/country/zmb",
+  "desc": "잠비아 인도주의 보고 모음(OCHA). UNICEF 콜레라 업데이트도 여기 올라옴.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "잠비아 중앙은행(BoZ)",
+  "cat": [
+   "후원·재정"
+  ],
+  "region": "아프리카",
+  "url": "https://www.boz.zm/",
+  "desc": "통화 지침 2025(2025.12.26) 설명서 존재가 검색에서 보였으나 원문 PDF는 열리지 않음(미확인).",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "ZESCO · 잠비아 전력공사",
+  "cat": [
+   "통신·전력"
+  ],
+  "region": "아프리카",
+  "url": "https://www.zesco.co.zm/",
+  "desc": "국영 전력 회사 누리집(12.14 열림). 지역별 정전 현황은 미확인.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "Zambia Monitor · ZESCO “전국 순환 정전 없다”(2026.06.10)",
+  "cat": [
+   "통신·전력"
+  ],
+  "region": "아프리카",
+  "url": "https://www.zambiamonitor.com/electricity-supply-stable-zesco-rules-out-nationwide-load-shedding/",
+  "desc": "전력 공급 안정 발표 보도. 지역별 정전은 별개(미확인).",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "다음 뉴스 · 외교부 신규 공관 개설 중단 검토(2025.12.24)",
+  "cat": [
+   "사역지·종족 연구"
+  ],
+  "region": "아프리카",
+  "url": "https://v.daum.net/v/20251224162703571",
+  "desc": "잠비아 포함 7개국 공관 개설 절차 중단 방침 보도. 외교부 공식 결정문은 미확인.",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "코람데오닷컴 · KPM 세법 개정 안내(2026.12.13)",
+  "cat": [
+   "후원·재정"
+  ],
+  "region": "아프리카",
+  "url": "http://www.kscoramdeo.com/news/articleView.html?idxno=30813",
+  "desc": "선교후원금은 본부 경유 권고·재정경제부와 협상 진행 중·결정 안 된 부분 많음. 박스 curl 연결 안 됨(WebFetch로 열람).",
+  "checked": "2026.12.14",
+  "new": true
+ },
+ {
+  "type": "case",
+  "title": "가톨릭신문 · [선교지는 지금] 아프리카 잠비아(2025.08.31)",
+  "cat": [
+   "사역지·종족 연구",
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.catholictimes.org/article/20250822500100",
+  "desc": "카사리아 생태 마을 한국·미국·호주·영국 의료 봉사자 진료. 2년 연속 방문 보도.",
+  "checked": "2026.12.14",
   "new": true
  }
 ]
