@@ -7340,7 +7340,7 @@
   "url": "https://www.zambiaimmigration.gov.zm/nationals-who-dont-require-visa/",
   "desc": "South Korea 포함(12.14 열람). 비자 불필요 방문의 입국 조건: 왕복 항공권·체류 자금.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7352,7 +7352,7 @@
   "url": "https://www.zambiaimmigration.gov.zm/permit-types/",
   "desc": "Employment Permit 대상에 NGO(자원봉사 포함)·종교단체 고용 포함. 허가 전 입국 불가·고용 기관 등만 대리 신청.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7364,7 +7364,7 @@
   "url": "https://www.zambiaimmigration.gov.zm/",
   "desc": "잠비아 이민국 대표 누리집(+260 211 255282). 허가·비자 최신 목록 확인.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7376,7 +7376,7 @@
   "url": "https://www.mohais.gov.zm/?page_id=1605",
   "desc": "e-Visa 신청 서류(목적 구분에 Religious 포함). 박스 curl 연결 안 됨, 검색 요약으로 확인.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7389,7 +7389,7 @@
   "url": "https://poe-screening.znphi.co.zm/welcome/travellers.html",
   "desc": "무료·2분·QR 건강 패스. 육로·수로 국경 포함. 제출 마감·벌칙은 안내에 없음(미확인).",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7401,7 +7401,7 @@
   "url": "https://www.znphi.co.zm/",
   "desc": "국가 보건 감시·콜레라 대응 기관 누리집(12.14 열림). 내용은 미열람.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7414,7 +7414,7 @@
   "url": "https://0404.go.kr/bbs/embsyNtc/1/detail?ntnCd=186",
   "desc": "주짐바브웨 대사관 겸임 연락처·병원 4곳·응급번호(991/992/993/995)·30일 무비자·안전 수칙. 호주 정부는 999로 적어 상충.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7427,7 +7427,7 @@
   "url": "https://www.unicef.org/media/186921/file/Zambia-Humanitarian-Flash-Update-No.2-(Cholera-Outbreak),-2-December-2026.pdf",
   "desc": "누적 4,103명·사망 94명·33개 군(ZNPHI). 경구 백신 1,746,885회분 승인. 자금 공백 95%.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7439,7 +7439,7 @@
   "url": "https://www.unicef.org/zambia/media/10061/file/ZCO%20Cholera%20Sitrep%202-%2016%20November%202026..pdf.pdf",
   "desc": "7.28~11.16: 3,099명·사망 68명. 보건장관 11.13 “우기에 급속 악화 우려”.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7452,7 +7452,7 @@
   "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/zambia",
   "desc": "말라리아 전 지역·콜레라 활발 전파·A/B형 간염·폴리오·홍역. 장기 체류 선교사 귀국 후 진료 권고.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7464,7 +7464,7 @@
   "url": "https://www.travelhealthpro.org.uk/country/242/zambia",
   "desc": "영국 여행 건강 안내(잠비아). 이번에는 열림만 확인, 본문 미열람.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7476,7 +7476,7 @@
   "url": "https://www.gov.uk/foreign-travel-advice/zambia/safety-and-security",
   "desc": "시위·차량 범죄·우기 도로 유실·야간 운전 위험·동성 성행위 불법 등(12.14 열람).",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7488,7 +7488,7 @@
   "url": "https://www.gov.uk/foreign-travel-advice/zambia/entry-requirements",
   "desc": "여권 6개월·빈 면 2쪽·KAZA 통합비자·공항세·에볼라 영향 지역 입국 제한 가능(12.14 열람).",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7500,7 +7500,7 @@
   "url": "https://www.smartraveller.gov.au/destinations/africa/zambia",
   "desc": "전반적 일반 주의·DRC 접경 높은 주의·ATM 강도·약물 음료. 박스 curl 연결 안 됨(WebFetch로 열람).",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7512,7 +7512,7 @@
   "url": "https://pip.worldbank.org/country-profiles/ZMB",
   "desc": "극빈율(하루 3달러, 2021 PPP) 71.7%(2022)·67.9%(2015). 이번에는 WDI API로 수치 대조.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7525,7 +7525,7 @@
   "url": "https://www.unicef.org/zambia/",
   "desc": "잠비아 국가 사무소(콜레라 대응·WASH). 협력 조건은 미확인.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7537,7 +7537,7 @@
   "url": "https://www.wfp.org/countries/zambia",
   "desc": "세계식량계획 잠비아 국가 페이지(12.14 열림). 내용 미열람.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7549,7 +7549,7 @@
   "url": "https://www.worldvision.org/our-work/zambia",
   "desc": "월드비전 잠비아 사업 소개 페이지(12.14 열림). 내용 미열람.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7561,7 +7561,7 @@
   "url": "https://www.who.int/countries/zmb",
   "desc": "WHO 잠비아 국가 페이지(12.14 열림). 내용 미열람.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7573,7 +7573,7 @@
   "url": "https://www.msf.org/zambia",
   "desc": "국경없는의사회 잠비아 국가 페이지(12.14 열림). 현재 사업은 미확인.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7585,7 +7585,7 @@
   "url": "https://reliefweb.int/country/zmb",
   "desc": "잠비아 인도주의 보고 모음(OCHA). UNICEF 콜레라 업데이트도 여기 올라옴.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7597,7 +7597,7 @@
   "url": "https://www.boz.zm/",
   "desc": "통화 지침 2025(2025.12.26) 설명서 존재가 검색에서 보였으나 원문 PDF는 열리지 않음(미확인).",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7609,7 +7609,7 @@
   "url": "https://www.zesco.co.zm/",
   "desc": "국영 전력 회사 누리집(12.14 열림). 지역별 정전 현황은 미확인.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -7621,7 +7621,7 @@
   "url": "https://www.zambiamonitor.com/electricity-supply-stable-zesco-rules-out-nationwide-load-shedding/",
   "desc": "전력 공급 안정 발표 보도. 지역별 정전은 별개(미확인).",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -7633,7 +7633,7 @@
   "url": "https://v.daum.net/v/20251224162703571",
   "desc": "잠비아 포함 7개국 공관 개설 절차 중단 방침 보도. 외교부 공식 결정문은 미확인.",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -7645,7 +7645,7 @@
   "url": "http://www.kscoramdeo.com/news/articleView.html?idxno=30813",
   "desc": "선교후원금은 본부 경유 권고·재정경제부와 협상 진행 중·결정 안 된 부분 많음. 박스 curl 연결 안 됨(WebFetch로 열람).",
   "checked": "2026.12.14",
-  "new": true
+  "new": false
  },
  {
   "type": "case",
@@ -7658,6 +7658,349 @@
   "url": "https://www.catholictimes.org/article/20250822500100",
   "desc": "카사리아 생태 마을 한국·미국·호주·영국 의료 봉사자 진료. 2년 연속 방문 보도.",
   "checked": "2026.12.14",
+  "new": false
+ },
+ {
+  "type": "official",
+  "title": "주네팔 한국 대사관 (공지·연락처)",
+  "cat": [
+   "안전·위기 대비",
+   "비자·체류"
+  ],
+  "region": "아시아",
+  "url": "https://overseas.mofa.go.kr/np-ko/brd/m_26965/list.do",
+  "desc": "해외여행안전정보 목록: 종교·선교 활동 유의사항(2026.10.10)·마약류 유의(12.03)·지진 안전수칙(12.01)·의료 안전 가이드북(2026.01.06) 등 제목 확인. 박스 curl 307, 검색 요약으로 열람. 본문 미열람 항목 있음.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "외교부 · 네팔 특별여행주의보 조정 (2026.03.13)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아시아",
+  "url": "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048367/detail",
+  "desc": "간다키·룸비니 특별여행주의보 해제→1단계 환원, 바그마티 연장, 나머지 전 지역 1단계(2026.03.13 기준). 12.02 이후 변동은 외교부 SNS·보도로만 확인.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "외교부 SNS · 네팔 특별여행주의보 조정(2026.12.03)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아시아",
+  "url": "https://x.com/mofa_kr/status/2128371447911665757",
+  "desc": "12.02부로 네팔 룸비니·코시·간다키 특별여행주의보 해제, 바그마티 연장. 해제 뒤 단계는 보도마다 달라 상충(Korea Herald는 2단계).",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "Korea Herald · 한국, 멕시코·네팔 일부 여행경보 완화(2026.12.03)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아시아",
+  "url": "https://www.koreaherald.com/article/10958334",
+  "desc": "네팔 룸비니·코시·간다키 2단계로 낮춤 보도. 외교부 3월 공지는 해제 뒤 1단계 환원이라 단계 표기가 상충.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "아이뉴스24 · 네팔 관광비자 입국 후 ‘기독교 훈련’ 한국인 24명 체포(2026.10.12)",
+  "cat": [
+   "안전·위기 대비",
+   "비자·체류"
+  ],
+  "region": "아시아",
+  "url": "http://www.inews24.com/view/2014145",
+  "desc": "모랑군 기독교 교육기관, 관광비자 종교 훈련 참여. 외교부 영사 조력 확인. 연합뉴스는 10.15 전원 석방 보도. 박스 curl 연결 안 됨, 검색 요약으로 열람.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "CBS 뉴스 · 겨울철 단기 해외봉사 앞둔 교회들(2026.11.12)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아시아",
+  "url": "https://www.youtube.com/watch?v=r0u72SfyKDo",
+  "desc": "외교부·한국위기관리재단 정부-선교단체 안전 간담회: 체류 목적 외 종교활동 주의, 네팔 구금 사례 언급.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "네팔 이민국 NepaliPort (비자 온라인 신청)",
+  "cat": [
+   "비자·체류"
+  ],
+  "region": "아시아",
+  "url": "https://nepaliport.immigration.gov.np/",
+  "desc": "도착 비자·사전 온라인 신청·공관 비자 창구. 요금 표 페이지(immigration.gov.np)는 박스에서 연결 안 됨.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "네팔 사회복지위원회(SWC)",
+  "cat": [
+   "비자·체류",
+   "후원·재정"
+  ],
+  "region": "아시아",
+  "url": "https://www.swc.org.np/",
+  "desc": "NGO·INGO 승인·협약 규제 기관 누리집(12.15 열림). 개별 선교 단체 등록 방식은 미확인.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "영국 정부 · 네팔 입국 요건",
+  "cat": [
+   "비자·체류"
+  ],
+  "region": "아시아",
+  "url": "https://www.gov.uk/foreign-travel-advice/nepal/entry-requirements",
+  "desc": "비자 필요(90일까지)·여권 6개월·도착 비자 온라인 신청 15일 전·현금 5,000달러 신고·연장 연 150일(영국 여권 기준, 12.15 열람).",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "영국 정부 · 네팔 안전과 치안",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아시아",
+  "url": "https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security",
+  "desc": "시위·소매치기·트레킹 가이드 의무·마약 처벌·CBD 제품 주의(12.15 열람).",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "영국 정부 · 네팔 건강",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아시아",
+  "url": "https://www.gov.uk/foreign-travel-advice/nepal/health",
+  "desc": "공공 구급차 체계 없음·카트만두 계곡·포카라 밖 의료 열악·헬기 후송 시간당 1,000~2,000파운드 이상(12.15 열람).",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "독일 외교부 · 네팔 여행·안전 안내(2026.12.12)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아시아",
+  "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/nepalsicherheit-221216",
+  "desc": "2025.09 시위 사망, 2026.03 총선 뒤 안정, 2026.08.26 랑탕 급류 수색 10월 초 종료·10.11 구르카 급류(독일어 본문).",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "CDC · 네팔 여행자 건강 정보",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아시아",
+  "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nepal",
+  "desc": "말라리아(수두르파시침·카르날리 2,000m 미만 예방약, 카트만두·포카라·트레킹 지역 전파 없음, 2025.04.23 갱신)·장티푸스·광견병·일본뇌염·콜레라 활동 전파(12.15 열람).",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "네팔 역학·질병관리국(EDCD) 감시 주간보고 48주(2026.11.23~29)",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아시아",
+  "url": "https://edcd.gov.np/news/download/surveillance-bulletin-week-48-2026",
+  "desc": "쓰쯔가무시(scrub typhus)·뎅기 주간 보고, 발생 경보 없음. 본문·표 숫자가 서로 달라(뎅기 70 vs 75) 둘 다 기록. 무료 핫라인 1115.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "세계은행 PIP · 네팔 국가 프로필",
+  "cat": [
+   "사역지·종족 연구"
+  ],
+  "region": "아시아",
+  "url": "https://pip.worldbank.org/country-profiles/NPL",
+  "desc": "극빈율(하루 3달러, 2021 PPP) 2.4%(2022)·22.1%(2010), 4.20달러 9.1%, 국가 빈곤선 20.3%(WDI API로 12.15 대조). 20호 선정 근거.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "UN LDC 포털 · 네팔 졸업 현황",
+  "cat": [
+   "사역지·종족 연구"
+  ],
+  "region": "아시아",
+  "url": "https://www.un.org/ldcportal/en/content/nepal-graduation-status",
+  "desc": "네팔 졸업 2029.11.24 예정(총회 결의 2026.10.29로 2026.11 예정에서 3년 연장). 12.15 열람.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "네팔 경찰 · 관광경찰",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아시아",
+  "url": "https://www.nepalpolice.gov.np/tourist-police/",
+  "desc": "경찰 관제 100, 관광경찰 무료 1660-014-1516(검색 요약). 최종 확인은 출발 전.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "WFP 네팔",
+  "cat": [
+   "물자·생활 기반"
+  ],
+  "region": "아시아",
+  "url": "https://www.wfp.org/countries/nepal",
+  "desc": "세계식량계획 네팔 국가 페이지(12.15 열림). 내용 미열람.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "UNICEF 네팔",
+  "cat": [
+   "물자·생활 기반",
+   "안전·위기 대비"
+  ],
+  "region": "아시아",
+  "url": "https://www.unicef.org/nepal/",
+  "desc": "UNICEF 네팔 사무소(12.15 열림). 협력 조건 미확인.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "WHO 네팔",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아시아",
+  "url": "https://www.who.int/nepal",
+  "desc": "WHO 네팔 국가 페이지(12.15 열림). 내용 미열람.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "네팔 적십자사(NRCS)",
+  "cat": [
+   "물자·생활 기반",
+   "안전·위기 대비"
+  ],
+  "region": "아시아",
+  "url": "https://www.nrcs.org/",
+  "desc": "네팔 적십자사 누리집(12.15 열림). 홍수·지진 구호 창구로 알려짐, 이번엔 열림만 확인.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "UMN · 네팔연합선교회(United Mission to Nepal)",
+  "cat": [
+   "사역지·종족 연구",
+   "의료 접근"
+  ],
+  "region": "아시아",
+  "url": "https://umn.org.np/",
+  "desc": "네팔에서 활동하는 기독교 연합 개발·보건 단체 누리집(12.15 열림). 한국 선교사 협력 조건은 미확인.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "Patan Academy of Health Sciences (파탄 병원 포함)",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아시아",
+  "url": "https://www.pahs.edu.np/",
+  "desc": "카트만두 계곡 의료·교육 기관 누리집(12.15 열림). 외국인 진료 조건은 미확인.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "뉴스앤조이 · 개정 세법 앞 해외 선교 현장 고민(2026.11.20)",
+  "cat": [
+   "후원·재정"
+  ],
+  "region": "아시아",
+  "url": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=400920",
+  "desc": "토브협회 11.19 세미나: 2026.02.27 시행령 개정 뒤 생활비·사역비 구분·증빙 어려움. 새 재개정·유예 공식 근거는 없음.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "노컷뉴스 · 해외 선교비 관리 바꾸는 현장(2026.11.24)",
+  "cat": [
+   "후원·재정"
+  ],
+  "region": "아시아",
+  "url": "https://www.nocutnews.co.kr/news/6612107",
+  "desc": "선교단체 해외 사역비 증빙 강화·기관·선교사 관계에 따라 세무 처리 달라짐 보도.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "ECDC · 분디부교 에볼라 다국가 유행(2026.12.10)",
+  "cat": [
+   "안전·위기 대비",
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10",
+  "desc": "12.09 기준 DR콩고 확진 12,956명·사망 6,445명, 8개 주. 우간다 20·케냐 9(수입·2차 전파)·나이지리아 1. EU 거주자 감염 가능성 낮음.",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "WHO · 분디부교 에볼라 신속 위험평가 v5(2026.11.25)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://www.who.int/publications/m/item/who-rapid-risk-assessment-ebola-disease-caused-by-bundibugyo-virus--democratic-republic-of-the-congo-v5",
+  "desc": "DR콩고 분디부교 에볼라 신속 위험평가 5판. 본문 미열람(제목·날짜만 확인).",
+  "checked": "2026.12.15",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "WHO 아프리카지역사무소 · 케냐 마지막 에볼라 환자 퇴원, 42일 카운트다운(2026.11.11)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://www.afro.who.int/countries/kenya/news/kenyas-last-ebola-patient-goes-home-42-day-countdown-begins",
+  "desc": "카운트다운 1일차 11.12, 신규 없으면 2026.12.23 케냐 에볼라 종료 선언 예정(보건장관 발언).",
+  "checked": "2026.12.15",
   "new": true
  }
 ]
