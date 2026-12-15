@@ -7671,7 +7671,7 @@
   "url": "https://overseas.mofa.go.kr/np-ko/brd/m_26965/list.do",
   "desc": "해외여행안전정보 목록: 종교·선교 활동 유의사항(2026.10.10)·마약류 유의(12.03)·지진 안전수칙(12.01)·의료 안전 가이드북(2026.01.06) 등 제목 확인. 박스 curl 307, 검색 요약으로 열람. 본문 미열람 항목 있음.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7683,7 +7683,7 @@
   "url": "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048367/detail",
   "desc": "간다키·룸비니 특별여행주의보 해제→1단계 환원, 바그마티 연장, 나머지 전 지역 1단계(2026.03.13 기준). 12.02 이후 변동은 외교부 SNS·보도로만 확인.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -7693,9 +7693,9 @@
   ],
   "region": "아시아",
   "url": "https://x.com/mofa_kr/status/2128371447911665757",
-  "desc": "12.02부로 네팔 룸비니·코시·간다키 특별여행주의보 해제, 바그마티 연장. 해제 뒤 단계는 보도마다 달라 상충(Korea Herald는 2단계).",
+  "desc": "12.02부로 네팔 룸비니·코시·간다키 특별여행주의보 해제, 바그마티 연장. 해제 뒤 단계는 외교부 원문(0404 여행경보 조정 12.02)으로 2단계 확인(12.16).",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -7705,9 +7705,9 @@
   ],
   "region": "아시아",
   "url": "https://www.koreaherald.com/article/10958334",
-  "desc": "네팔 룸비니·코시·간다키 2단계로 낮춤 보도. 외교부 3월 공지는 해제 뒤 1단계 환원이라 단계 표기가 상충.",
+  "desc": "네팔 룸비니·코시·간다키 2단계로 낮춤 보도 — 12.16 외교부 원문(12.02 조정)과 일치 확인. (12.15판의 1단계 상충 표기는 정정.)",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -7720,7 +7720,7 @@
   "url": "http://www.inews24.com/view/2014145",
   "desc": "모랑군 기독교 교육기관, 관광비자 종교 훈련 참여. 외교부 영사 조력 확인. 연합뉴스는 10.15 전원 석방 보도. 박스 curl 연결 안 됨, 검색 요약으로 열람.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -7732,7 +7732,7 @@
   "url": "https://www.youtube.com/watch?v=r0u72SfyKDo",
   "desc": "외교부·한국위기관리재단 정부-선교단체 안전 간담회: 체류 목적 외 종교활동 주의, 네팔 구금 사례 언급.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7744,7 +7744,7 @@
   "url": "https://nepaliport.immigration.gov.np/",
   "desc": "도착 비자·사전 온라인 신청·공관 비자 창구. 요금 표 페이지(immigration.gov.np)는 박스에서 연결 안 됨.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7757,7 +7757,7 @@
   "url": "https://www.swc.org.np/",
   "desc": "NGO·INGO 승인·협약 규제 기관 누리집(12.15 열림). 개별 선교 단체 등록 방식은 미확인.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7769,7 +7769,7 @@
   "url": "https://www.gov.uk/foreign-travel-advice/nepal/entry-requirements",
   "desc": "비자 필요(90일까지)·여권 6개월·도착 비자 온라인 신청 15일 전·현금 5,000달러 신고·연장 연 150일(영국 여권 기준, 12.15 열람).",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7781,7 +7781,7 @@
   "url": "https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security",
   "desc": "시위·소매치기·트레킹 가이드 의무·마약 처벌·CBD 제품 주의(12.15 열람).",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7793,7 +7793,7 @@
   "url": "https://www.gov.uk/foreign-travel-advice/nepal/health",
   "desc": "공공 구급차 체계 없음·카트만두 계곡·포카라 밖 의료 열악·헬기 후송 시간당 1,000~2,000파운드 이상(12.15 열람).",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7805,7 +7805,7 @@
   "url": "https://www.auswaertiges-amt.de/de/reiseundsicherheit/nepalsicherheit-221216",
   "desc": "2025.09 시위 사망, 2026.03 총선 뒤 안정, 2026.08.26 랑탕 급류 수색 10월 초 종료·10.11 구르카 급류(독일어 본문).",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7817,7 +7817,7 @@
   "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/nepal",
   "desc": "말라리아(수두르파시침·카르날리 2,000m 미만 예방약, 카트만두·포카라·트레킹 지역 전파 없음, 2025.04.23 갱신)·장티푸스·광견병·일본뇌염·콜레라 활동 전파(12.15 열람).",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7829,7 +7829,7 @@
   "url": "https://edcd.gov.np/news/download/surveillance-bulletin-week-48-2026",
   "desc": "쓰쯔가무시(scrub typhus)·뎅기 주간 보고, 발생 경보 없음. 본문·표 숫자가 서로 달라(뎅기 70 vs 75) 둘 다 기록. 무료 핫라인 1115.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7841,7 +7841,7 @@
   "url": "https://pip.worldbank.org/country-profiles/NPL",
   "desc": "극빈율(하루 3달러, 2021 PPP) 2.4%(2022)·22.1%(2010), 4.20달러 9.1%, 국가 빈곤선 20.3%(WDI API로 12.15 대조). 20호 선정 근거.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7853,7 +7853,7 @@
   "url": "https://www.un.org/ldcportal/en/content/nepal-graduation-status",
   "desc": "네팔 졸업 2029.11.24 예정(총회 결의 2026.10.29로 2026.11 예정에서 3년 연장). 12.15 열람.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7865,7 +7865,7 @@
   "url": "https://www.nepalpolice.gov.np/tourist-police/",
   "desc": "경찰 관제 100, 관광경찰 무료 1660-014-1516(검색 요약). 최종 확인은 출발 전.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7877,7 +7877,7 @@
   "url": "https://www.wfp.org/countries/nepal",
   "desc": "세계식량계획 네팔 국가 페이지(12.15 열림). 내용 미열람.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7890,7 +7890,7 @@
   "url": "https://www.unicef.org/nepal/",
   "desc": "UNICEF 네팔 사무소(12.15 열림). 협력 조건 미확인.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7902,7 +7902,7 @@
   "url": "https://www.who.int/nepal",
   "desc": "WHO 네팔 국가 페이지(12.15 열림). 내용 미열람.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7915,7 +7915,7 @@
   "url": "https://www.nrcs.org/",
   "desc": "네팔 적십자사 누리집(12.15 열림). 홍수·지진 구호 창구로 알려짐, 이번엔 열림만 확인.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7928,7 +7928,7 @@
   "url": "https://umn.org.np/",
   "desc": "네팔에서 활동하는 기독교 연합 개발·보건 단체 누리집(12.15 열림). 한국 선교사 협력 조건은 미확인.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7940,7 +7940,7 @@
   "url": "https://www.pahs.edu.np/",
   "desc": "카트만두 계곡 의료·교육 기관 누리집(12.15 열림). 외국인 진료 조건은 미확인.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -7952,7 +7952,7 @@
   "url": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=400920",
   "desc": "토브협회 11.19 세미나: 2026.02.27 시행령 개정 뒤 생활비·사역비 구분·증빙 어려움. 새 재개정·유예 공식 근거는 없음.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -7964,7 +7964,7 @@
   "url": "https://www.nocutnews.co.kr/news/6612107",
   "desc": "선교단체 해외 사역비 증빙 강화·기관·선교사 관계에 따라 세무 처리 달라짐 보도.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7977,7 +7977,7 @@
   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10",
   "desc": "12.09 기준 DR콩고 확진 12,956명·사망 6,445명, 8개 주. 우간다 20·케냐 9(수입·2차 전파)·나이지리아 1. EU 거주자 감염 가능성 낮음.",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -7989,7 +7989,7 @@
   "url": "https://www.who.int/publications/m/item/who-rapid-risk-assessment-ebola-disease-caused-by-bundibugyo-virus--democratic-republic-of-the-congo-v5",
   "desc": "DR콩고 분디부교 에볼라 신속 위험평가 5판. 본문 미열람(제목·날짜만 확인).",
   "checked": "2026.12.15",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8001,6 +8001,444 @@
   "url": "https://www.afro.who.int/countries/kenya/news/kenyas-last-ebola-patient-goes-home-42-day-countdown-begins",
   "desc": "카운트다운 1일차 11.12, 신규 없으면 2026.12.23 케냐 에볼라 종료 선언 예정(보건장관 발언).",
   "checked": "2026.12.15",
+  "new": false
+ },
+ {
+  "type": "official",
+  "title": "외교부 · 주르완다 대사관 르완다 안전여행 길잡이 (2026.09.07)",
+  "cat": [
+   "비자·체류",
+   "안전·위기 대비",
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://0404.go.kr/bbs/embsyNtc/1616/detail?ntnCd=45",
+  "desc": "도착비자 USD 50(30일)·USD 70(90일), 장기 체류는 입국 후 15일 안 체류허가, 최근 30일 DR콩고 방문·경유 외국인 입국 거부(2026.05.22~), 에볼라 중점검역관리지역 Q-CODE 의무, 처방약 90일분·통제물질 30일분, 경찰 112·화재 111·구급차 912, 대사관 긴급 +250-793-761-634.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "외교부 · 주르완다 대사관 현지 의료기관 안내 (2026.09.07)",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://0404.go.kr/bbs/embsyNtc/1614/detail?ntnCd=45",
+  "desc": "나누리병원(한국인 의료진) +250-782-720-337, King Faisal Hospital +250-788-123-200·3939, 군 병원 4060, CHUK 긴급 +250-731-117-822, 냐마타 병원 등. 구급차 912, 감염병 RBC 114.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "외교부 · 주르완다 대사관 루바부 구 여행경보 안내 (2026.09.07)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://0404.go.kr/bbs/embsyNtc/1613/detail?ntnCd=45",
+  "desc": "루바부 구(기세니) 2025.02.04부 3단계(출국권고) 유지, 국경 너머 DR콩고 북키부 여행금지(2025.02.01~).",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "외교부 해외안전여행 · 르완다 공관 안전공지 목록",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://0404.go.kr/bbs/embsyNtc/list?ntnCd=45",
+  "desc": "주르완다 대사관 안전공지: 호우·낙뢰(11.13), 지진 행동요령(11.05), 주유소 부정행위(10.12), 의약품 반입(09.07), 수입 주류 회수(08.22) 등.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "외교부 · 르완다 루바부 구 여행경보 3단계 상향 (2025.02.04)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048038/detail",
+  "desc": "DR콩고 동부 정세 악화로 루바부 구 2단계→3단계(출국권고) 상향.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "외교부 해외안전여행 · 여행경보 조정 목록 (12.02 특별여행주의보 연장·해제 포함)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "국내",
+  "url": "https://0404.go.kr/bbs/travelAlertAjmt/list",
+  "desc": "12.02 결정 원문: 네팔 룸비니·코시·간다키 해제 뒤 2단계, 바그마티 특별여행주의보 연장, 엘살바도르 해제→2단계, 우간다·쿠바 전 지역·DR콩고(3·4단계 외)·세네갈 일부 등 연장. 11.17 인도네시아 중부칼리만탄 해제, 11.10 알바니아 2단계.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "르완다 이민국 · 도착비자 안내",
+  "cat": [
+   "비자·체류"
+  ],
+  "region": "아프리카",
+  "url": "https://www.migration.gov.rw/visa-on-arrival",
+  "desc": "2018.01.01부터 모든 국적 도착비자, AU·영연방·프랑코포니 30일 수수료 면제, 단수 50달러·복수 70달러 이하, Irembo 온라인 신청, 대행업체 비공인. 이민국 +250-788-152-222.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "RDB 절차 포털 · 르완다 종교 활동 체류허가 Class I",
+  "cat": [
+   "비자·체류"
+  ],
+  "region": "아프리카",
+  "url": "https://businessprocedures.rdb.rw/procedure/134/step/293?l=en",
+  "desc": "안수받은 사람의 승인된 종교 활동용 임시 체류허가: 신청서·편지·이력서·범죄경력증명·선교 명령서. 근거 법령(2011) 현행 여부·수수료는 미확인.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "Irembo · 르완다 정부 전자민원 포털",
+  "cat": [
+   "비자·체류"
+  ],
+  "region": "아프리카",
+  "url": "https://www.irembo.gov.rw/",
+  "desc": "비자 사전 신청, 종교단체 재개 서류 제출(2025.06~, 보도) 등 정부 온라인 창구.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "르완다 거버넌스위원회(RGB) · 외국인 설교자 지침 002/RGB/2025",
+  "cat": [
+   "비자·체류",
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://www.rgb.rw/fileadmin/user_upload/RGB/Publications/LAWS_AND_REGULATIONS/A_directive_on_the_regulation_of_foreign_preachers_operating_within_FBOs_in_Rwanda__1_.pdf",
+  "desc": "2025.06.17 서명·시행: 등록 종교단체 초청, 인정 비자, 초청 단체가 도착 15 근무일 전 RGB 통지(비자·자격·일정·설교 주제), 개인·미등록 단체 활동 금지, 위반 시 즉시 추방.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "Africa-Press · 르완다 종교단체 추가 요건 8가지 (2025.03.10)",
+  "cat": [
+   "비자·체류",
+   "후원·재정"
+  ],
+  "region": "아프리카",
+  "url": "https://www.africa-press.net/rwanda/all-news/a-look-at-8-key-requirements-for-faith-based-organisations-in-rwanda",
+  "desc": "RGB 규정(2025.03.06, 관보 03.07) 요약: 법정대표 신학 학위 또는 1,200시간, 신청 수수료 200만 프랑, 주민 1,000명 서명, 금융기관 거래 의무, 의심 거래 24시간 보고, 무허가 지부 벌금 500만 프랑.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "르완다 정부 · 예배처소 점검·폐쇄 FAQ",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://www.gov.rw/blog-detail/frequent-questions-on-inspection-and-closure-of-prayer-houses",
+  "desc": "14,000곳 넘게 점검, 8,000곳 넘게(70%) 폐쇄. 기준: RGB 법인격·지자체 협력 서한·지도자 신학 자격·전용 건물·화장실·방음·주차 등. 게시일 미확인.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "Christian Daily · 르완다 교회 규제 2년 뒤 (2026.10.10)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://www.christiandaily.com/news/rwandas-church-regulations-continue-to-reshape-worship-two-years-after-mass-closures",
+  "desc": "RGB 대표 2025.11 의회 보고 9,171곳 폐쇄(교회·모스크), 온라인 예배 전환, Re-Forma 수료증 인정, Irembo 재개 신청.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "Re-Forma · 아프리카 목회자 신학 훈련",
+  "cat": [
+   "사역지·종족 연구"
+  ],
+  "region": "아프리카",
+  "url": "https://re-forma.global/",
+  "desc": "세계복음주의연맹 협력 목회자 훈련 단체. RGB가 수료증을 신학 훈련 증빙으로 인정했다는 보도(Christian Daily 2026.10.10).",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "영국 정부 · 르완다 안전과 치안",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
+  "desc": "범죄 비교적 낮음, 군사 구역·촬영, 비닐봉지·전자담배 금지, 우무간다, 우기·지진(12.16 열람).",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "영국 정부 · 르완다 입국 요건",
+  "cat": [
+   "비자·체류"
+  ],
+  "region": "아프리카",
+  "url": "https://www.gov.uk/foreign-travel-advice/rwanda/entry-requirements",
+  "desc": "여권 6개월, 선교사 복수비자 범죄경력증명, 에볼라 공항 검사·DR콩고 국경 제한, 드론 신고, 황열 증명(위험국 출발).",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "영국 정부 · 르완다 건강",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.gov.uk/foreign-travel-advice/rwanda/health",
+  "desc": "구급 112, 의료시설 제한·케냐·남아공 후송, 마르부르크 2024.12.20 종료, 고산병.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "영국 정부 · 르완다 지역 위험",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://www.gov.uk/foreign-travel-advice/rwanda/regional-risks",
+  "desc": "부룬디 국경 폐쇄(2024.01), 우간다 국경 단기 폐쇄 이력, 2022~2023 서남부 무장 침입 사례.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "CDC · 르완다 여행자 건강 정보",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/rwanda",
+  "desc": "말라리아 예방약 권고, 리프트밸리열 의심 사례 알림, 서부주 콜레라, 광견병, 장티푸스, 황열 증명(위험국 출발). 검토 2026.08.25.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "The New Times · 르완다 리프트밸리열 유행 대응 (2026.07.18)",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.newtimes.co.rw/article/37490/news/agriculture/what-to-know-about-rift-valley-fever-as-rwanda-responds-to-latest-outbreak",
+  "desc": "르완다 리프트밸리열 재유행 대응 보도(본문 미열람, 제목 기준).",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "Rwanda FDA · 식품의약품청",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.rwandafda.gov.rw/",
+  "desc": "의약품 반입 규정 확인 창구(대사관 권고).",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "King Faisal Hospital Kigali",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.kfh.rw/",
+  "desc": "르완다 최대 종합병원, 24시간, 핫라인 3939(대사관 안내).",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "키갈리 대학병원(CHUK)",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.chub.rw/",
+  "desc": "키갈리 대학 교육병원, 24시간(대사관 안내).",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "세계은행 · 르완다 빈곤·형평 브리프 (2026.10)",
+  "cat": [
+   "사역지·종족 연구"
+  ],
+  "region": "아프리카",
+  "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099439004222584492",
+  "desc": "극빈율 38.6%(2023, 3달러)·4.20달러 62.2%·국가 빈곤선 27.4%, 2023/24 조사는 이전과 비교 불가, 2026 전망 34.9%, 전기 34.4→72.0%. 21호 선정 근거.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "세계은행 PIP · 르완다 국가 프로필",
+  "cat": [
+   "사역지·종족 연구"
+  ],
+  "region": "아프리카",
+  "url": "https://pip.worldbank.org/country-profiles/RWA",
+  "desc": "하루 3달러 극빈율 38.6%(2023). 21호 비교표 근거(WDI API 12.16 대조).",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "르완다 금융정보원(FIC) · 국경 현금 신고 안내",
+  "cat": [
+   "후원·재정"
+  ],
+  "region": "아프리카",
+  "url": "https://www.fic.gov.rw/updates/news-detail/understanding-the-cross-border-cash-bnis-declaration-disclose",
+  "desc": "1,000만 르완다프랑 이상 현금·무기명 증권 신고(법 028/2023), 미신고 5% 과태료.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "르완다 중앙은행(BNR)",
+  "cat": [
+   "후원·재정"
+  ],
+  "region": "아프리카",
+  "url": "https://www.bnr.rw/",
+  "desc": "외화·송금 규정 확인 창구(이번에 세부 지침 미확인).",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "UNICEF 르완다",
+  "cat": [
+   "물자·생활 기반"
+  ],
+  "region": "아프리카",
+  "url": "https://www.unicef.org/rwanda/",
+  "desc": "UNICEF 르완다 사무소(12.16 열림). 협력 조건 미확인.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "WFP 르완다",
+  "cat": [
+   "물자·생활 기반"
+  ],
+  "region": "아프리카",
+  "url": "https://www.wfp.org/countries/rwanda",
+  "desc": "세계식량계획 르완다(12.16 열림). 내용 미열람.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "WHO 아프리카 · 르완다",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.afro.who.int/countries/rwanda",
+  "desc": "WHO 아프리카지역사무소 르완다 페이지(12.16 열림).",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "Africa New Life Ministries (르완다)",
+  "cat": [
+   "사역지·종족 연구",
+   "물자·생활 기반"
+  ],
+  "region": "아프리카",
+  "url": "https://africanewlife.org/",
+  "desc": "르완다 현지 주도 기독교 단체: 교육 후원·신앙·보건·지역 개발. 한국 선교사 협력 조건 미확인.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "국민일보 · 김평육 선교사, 우간다·르완다·탄자니아 종합대학 인가 (2025.12.02)",
+  "cat": [
+   "사역지·종족 연구"
+  ],
+  "region": "아프리카",
+  "url": "https://www.kmib.co.kr/article/view.asp?arcid=0029056036&code=61221111&sid1=mis&stg=ws_rank",
+  "desc": "월드미션프론티어 30년 아프리카 사역 보도. 한국 선교사 르완다 활동 보조 근거.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "르완다 공공서비스규제청(RURA)",
+  "cat": [
+   "통신·전력"
+  ],
+  "region": "아프리카",
+  "url": "https://www.rura.rw/",
+  "desc": "통신·전력 규제기관(12.16 열림). 유심 등록 요건 미확인.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "르완다 에너지그룹(REG)",
+  "cat": [
+   "통신·전력"
+  ],
+  "region": "아프리카",
+  "url": "https://www.reg.rw/",
+  "desc": "전력 공사(12.16 열림). 정전 정보 미확인.",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "ECDC · 에볼라 다국가 유행 요약 페이지",
+  "cat": [
+   "안전·위기 대비",
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026",
+  "desc": "매주 목요일 갱신(12.10 마지막). 우간다 유행 종료, DR콩고 지역사회 전파 지속, EU 후송 4명(모두 보건·인도주의 종사자).",
+  "checked": "2026.12.16",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "한국교회법연구소 · 개정 상증세법 시행령, 모든 해외 선교비에 적용되는가 (2026.09.04)",
+  "cat": [
+   "후원·재정"
+  ],
+  "region": "국내",
+  "url": "https://www.churchlaw.co.kr/766",
+  "desc": "시행령 12조만으로 모든 선교비 과세 단정 어려움, 부칙상 소급 아님, 지급 대상·귀속에 따라 판단 — 공식 해석 필요.",
+  "checked": "2026.12.16",
   "new": true
  }
 ]
