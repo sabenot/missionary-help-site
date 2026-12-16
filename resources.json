@@ -8015,7 +8015,7 @@
   "url": "https://0404.go.kr/bbs/embsyNtc/1616/detail?ntnCd=45",
   "desc": "도착비자 USD 50(30일)·USD 70(90일), 장기 체류는 입국 후 15일 안 체류허가, 최근 30일 DR콩고 방문·경유 외국인 입국 거부(2026.05.22~), 에볼라 중점검역관리지역 Q-CODE 의무, 처방약 90일분·통제물질 30일분, 경찰 112·화재 111·구급차 912, 대사관 긴급 +250-793-761-634.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8027,7 +8027,7 @@
   "url": "https://0404.go.kr/bbs/embsyNtc/1614/detail?ntnCd=45",
   "desc": "나누리병원(한국인 의료진) +250-782-720-337, King Faisal Hospital +250-788-123-200·3939, 군 병원 4060, CHUK 긴급 +250-731-117-822, 냐마타 병원 등. 구급차 912, 감염병 RBC 114.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8039,7 +8039,7 @@
   "url": "https://0404.go.kr/bbs/embsyNtc/1613/detail?ntnCd=45",
   "desc": "루바부 구(기세니) 2025.02.04부 3단계(출국권고) 유지, 국경 너머 DR콩고 북키부 여행금지(2025.02.01~).",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8051,7 +8051,7 @@
   "url": "https://0404.go.kr/bbs/embsyNtc/list?ntnCd=45",
   "desc": "주르완다 대사관 안전공지: 호우·낙뢰(11.13), 지진 행동요령(11.05), 주유소 부정행위(10.12), 의약품 반입(09.07), 수입 주류 회수(08.22) 등.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8063,7 +8063,7 @@
   "url": "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048038/detail",
   "desc": "DR콩고 동부 정세 악화로 루바부 구 2단계→3단계(출국권고) 상향.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8075,7 +8075,7 @@
   "url": "https://0404.go.kr/bbs/travelAlertAjmt/list",
   "desc": "12.02 결정 원문: 네팔 룸비니·코시·간다키 해제 뒤 2단계, 바그마티 특별여행주의보 연장, 엘살바도르 해제→2단계, 우간다·쿠바 전 지역·DR콩고(3·4단계 외)·세네갈 일부 등 연장. 11.17 인도네시아 중부칼리만탄 해제, 11.10 알바니아 2단계.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8087,7 +8087,7 @@
   "url": "https://www.migration.gov.rw/visa-on-arrival",
   "desc": "2018.01.01부터 모든 국적 도착비자, AU·영연방·프랑코포니 30일 수수료 면제, 단수 50달러·복수 70달러 이하, Irembo 온라인 신청, 대행업체 비공인. 이민국 +250-788-152-222.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8099,7 +8099,7 @@
   "url": "https://businessprocedures.rdb.rw/procedure/134/step/293?l=en",
   "desc": "안수받은 사람의 승인된 종교 활동용 임시 체류허가: 신청서·편지·이력서·범죄경력증명·선교 명령서. 근거 법령(2011) 현행 여부·수수료는 미확인.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8111,7 +8111,7 @@
   "url": "https://www.irembo.gov.rw/",
   "desc": "비자 사전 신청, 종교단체 재개 서류 제출(2025.06~, 보도) 등 정부 온라인 창구.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8124,7 +8124,7 @@
   "url": "https://www.rgb.rw/fileadmin/user_upload/RGB/Publications/LAWS_AND_REGULATIONS/A_directive_on_the_regulation_of_foreign_preachers_operating_within_FBOs_in_Rwanda__1_.pdf",
   "desc": "2025.06.17 서명·시행: 등록 종교단체 초청, 인정 비자, 초청 단체가 도착 15 근무일 전 RGB 통지(비자·자격·일정·설교 주제), 개인·미등록 단체 활동 금지, 위반 시 즉시 추방.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -8137,7 +8137,7 @@
   "url": "https://www.africa-press.net/rwanda/all-news/a-look-at-8-key-requirements-for-faith-based-organisations-in-rwanda",
   "desc": "RGB 규정(2025.03.06, 관보 03.07) 요약: 법정대표 신학 학위 또는 1,200시간, 신청 수수료 200만 프랑, 주민 1,000명 서명, 금융기관 거래 의무, 의심 거래 24시간 보고, 무허가 지부 벌금 500만 프랑.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8149,7 +8149,7 @@
   "url": "https://www.gov.rw/blog-detail/frequent-questions-on-inspection-and-closure-of-prayer-houses",
   "desc": "14,000곳 넘게 점검, 8,000곳 넘게(70%) 폐쇄. 기준: RGB 법인격·지자체 협력 서한·지도자 신학 자격·전용 건물·화장실·방음·주차 등. 게시일 미확인.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -8161,7 +8161,7 @@
   "url": "https://www.christiandaily.com/news/rwandas-church-regulations-continue-to-reshape-worship-two-years-after-mass-closures",
   "desc": "RGB 대표 2025.11 의회 보고 9,171곳 폐쇄(교회·모스크), 온라인 예배 전환, Re-Forma 수료증 인정, Irembo 재개 신청.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8173,7 +8173,7 @@
   "url": "https://re-forma.global/",
   "desc": "세계복음주의연맹 협력 목회자 훈련 단체. RGB가 수료증을 신학 훈련 증빙으로 인정했다는 보도(Christian Daily 2026.10.10).",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8185,7 +8185,7 @@
   "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security",
   "desc": "범죄 비교적 낮음, 군사 구역·촬영, 비닐봉지·전자담배 금지, 우무간다, 우기·지진(12.16 열람).",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8197,7 +8197,7 @@
   "url": "https://www.gov.uk/foreign-travel-advice/rwanda/entry-requirements",
   "desc": "여권 6개월, 선교사 복수비자 범죄경력증명, 에볼라 공항 검사·DR콩고 국경 제한, 드론 신고, 황열 증명(위험국 출발).",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8209,7 +8209,7 @@
   "url": "https://www.gov.uk/foreign-travel-advice/rwanda/health",
   "desc": "구급 112, 의료시설 제한·케냐·남아공 후송, 마르부르크 2024.12.20 종료, 고산병.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8221,7 +8221,7 @@
   "url": "https://www.gov.uk/foreign-travel-advice/rwanda/regional-risks",
   "desc": "부룬디 국경 폐쇄(2024.01), 우간다 국경 단기 폐쇄 이력, 2022~2023 서남부 무장 침입 사례.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8233,7 +8233,7 @@
   "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/rwanda",
   "desc": "말라리아 예방약 권고, 리프트밸리열 의심 사례 알림, 서부주 콜레라, 광견병, 장티푸스, 황열 증명(위험국 출발). 검토 2026.08.25.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -8245,7 +8245,7 @@
   "url": "https://www.newtimes.co.rw/article/37490/news/agriculture/what-to-know-about-rift-valley-fever-as-rwanda-responds-to-latest-outbreak",
   "desc": "르완다 리프트밸리열 재유행 대응 보도(본문 미열람, 제목 기준).",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8257,7 +8257,7 @@
   "url": "https://www.rwandafda.gov.rw/",
   "desc": "의약품 반입 규정 확인 창구(대사관 권고).",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8269,7 +8269,7 @@
   "url": "https://www.kfh.rw/",
   "desc": "르완다 최대 종합병원, 24시간, 핫라인 3939(대사관 안내).",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8281,7 +8281,7 @@
   "url": "https://www.chub.rw/",
   "desc": "키갈리 대학 교육병원, 24시간(대사관 안내).",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8293,7 +8293,7 @@
   "url": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099439004222584492",
   "desc": "극빈율 38.6%(2023, 3달러)·4.20달러 62.2%·국가 빈곤선 27.4%, 2023/24 조사는 이전과 비교 불가, 2026 전망 34.9%, 전기 34.4→72.0%. 21호 선정 근거.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8305,7 +8305,7 @@
   "url": "https://pip.worldbank.org/country-profiles/RWA",
   "desc": "하루 3달러 극빈율 38.6%(2023). 21호 비교표 근거(WDI API 12.16 대조).",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8317,7 +8317,7 @@
   "url": "https://www.fic.gov.rw/updates/news-detail/understanding-the-cross-border-cash-bnis-declaration-disclose",
   "desc": "1,000만 르완다프랑 이상 현금·무기명 증권 신고(법 028/2023), 미신고 5% 과태료.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8329,7 +8329,7 @@
   "url": "https://www.bnr.rw/",
   "desc": "외화·송금 규정 확인 창구(이번에 세부 지침 미확인).",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8341,7 +8341,7 @@
   "url": "https://www.unicef.org/rwanda/",
   "desc": "UNICEF 르완다 사무소(12.16 열림). 협력 조건 미확인.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8353,7 +8353,7 @@
   "url": "https://www.wfp.org/countries/rwanda",
   "desc": "세계식량계획 르완다(12.16 열림). 내용 미열람.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8365,7 +8365,7 @@
   "url": "https://www.afro.who.int/countries/rwanda",
   "desc": "WHO 아프리카지역사무소 르완다 페이지(12.16 열림).",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8378,7 +8378,7 @@
   "url": "https://africanewlife.org/",
   "desc": "르완다 현지 주도 기독교 단체: 교육 후원·신앙·보건·지역 개발. 한국 선교사 협력 조건 미확인.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -8390,7 +8390,7 @@
   "url": "https://www.kmib.co.kr/article/view.asp?arcid=0029056036&code=61221111&sid1=mis&stg=ws_rank",
   "desc": "월드미션프론티어 30년 아프리카 사역 보도. 한국 선교사 르완다 활동 보조 근거.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8402,7 +8402,7 @@
   "url": "https://www.rura.rw/",
   "desc": "통신·전력 규제기관(12.16 열림). 유심 등록 요건 미확인.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8414,7 +8414,7 @@
   "url": "https://www.reg.rw/",
   "desc": "전력 공사(12.16 열림). 정전 정보 미확인.",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "official",
@@ -8427,7 +8427,7 @@
   "url": "https://www.ecdc.europa.eu/en/ebola-disease-multi-country-outbreak-2026",
   "desc": "매주 목요일 갱신(12.10 마지막). 우간다 유행 종료, DR콩고 지역사회 전파 지속, EU 후송 4명(모두 보건·인도주의 종사자).",
   "checked": "2026.12.16",
-  "new": true
+  "new": false
  },
  {
   "type": "press",
@@ -8439,6 +8439,434 @@
   "url": "https://www.churchlaw.co.kr/766",
   "desc": "시행령 12조만으로 모든 선교비 과세 단정 어려움, 부칙상 소급 아님, 지급 대상·귀속에 따라 판단 — 공식 해석 필요.",
   "checked": "2026.12.16",
+  "new": false
+ },
+ {
+  "type": "official",
+  "title": "외교부 해외안전여행 · 기니비사우 국가 정보 (경보·연락처·비자·치안)",
+  "cat": [
+   "안전·위기 대비",
+   "비자·체류",
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://0404.go.kr/ntnSafetyInfo/14/detail",
+  "desc": "한국 대사관 없음(주세네갈 대사관 겸임 +221-33-824-06-72), 경찰 117·구급 1313, 병원 4곳 연락처, 무비자 불가·도착사증 미발급(사증 없으면 입국 불허), 여권 6개월, 외화 반입 신고·현지 화폐 반출 불가, 마약 경유지·지뢰(바파타·오이우·비옴보·키나라·톰발리), 주중 기니비사우대사관 겸임.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "외교부 해외안전여행 · 국가/지역별 정보 목록 (나라별 경보 단계 표시)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "국내",
+  "url": "https://0404.go.kr/ntnSafetyInfo/list",
+  "desc": "나라 이름 옆에 유의·자제·권고·금지·특별 표시. 12.17 열람: 기니비사우·레소토·라이베리아·토고 자제, 남수단·차드·부르키나파소 권고, 말리 금지 등. 지역별 단계는 나라 페이지에서 확인.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "외교부 · 기니비사우 군사 쿠데타 발생(11.26) 관련 안전공지 (2025.11.27)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://0404.go.kr/bbs/safetyNtc/ATC0000000048180/detail",
+  "desc": "군의 국가 장악 선포·대통령 해임·선거 중단, 모든 육로·항공·해상 국경 폐쇄, 19:00~06:00 통행금지, 외출 자제 당부. 주세네갈 대사관 대표·24시간 비상전화.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "외교부 · 기니비사우 대선·총선 관련 안전 유의 (2025.11.24)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://0404.go.kr/bbs/safetyNtc/ATC0000000048175/detail",
+  "desc": "2025.11.23 대선·총선 뒤 개표 기간 외출·야간 이동 자제, 집회 회피. 대표번호를 +221-33-624-0672로 표기(다른 공지는 824 — 오기 추정).",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "외교부 · 기니비사우 안전공지 목록",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://0404.go.kr/bbs/safetyNtc/list?ntnCd=14",
+  "desc": "국민투표 신변안전(2026.08.29), 마약 운반 연루 주의(07.06), 타바스키 명절(05.20), 공무원 모욕 행위 유의(01.07), 연말연시·보이스피싱(2025.12.31) 등.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "외교부 · 주세네갈 대사관 기니비사우 공관안전공지 목록",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://0404.go.kr/bbs/embsyNtc/list?ntnCd=14",
+  "desc": "쿠데타 공지(2025.11.26·27), 엠폭스 동향(2024~2025), 출입국 면세한도(2024.12.30), 사칭 피싱 주의 등.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "외교부 · 기니비사우 출입국 통관 면세한도 안내 (2024.12.30)",
+  "cat": [
+   "후원·재정",
+   "비자·체류"
+  ],
+  "region": "아프리카",
+  "url": "https://0404.go.kr/bbs/embsyNtc/17/detail?ntnCd=14",
+  "desc": "재무부 출처: USD 10,000 상당 초과 현금·외화 입·출국 신고 의무(미신고 벌금·몰수), XOF 대량 반출 추가 제한 가능, 담배 200개비·주류 1L/2L, 대량 의약품 보건부 승인.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "영국 정부 · 기니비사우 입국 요건",
+  "cat": [
+   "비자·체류"
+  ],
+  "region": "아프리카",
+  "url": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/entry-requirements",
+  "desc": "비자 필수(주프랑스 대사관 또는 세네갈 등 이웃 나라 대사관), 여권 6개월, 황열 예방접종 증명 필수.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "영국 정부 · 기니비사우 안전과 치안",
+  "cat": [
+   "안전·위기 대비",
+   "후원·재정"
+  ],
+  "region": "아프리카",
+  "url": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/safety-and-security",
+  "desc": "정치 불안정·집회 회피, 비사우 소매치기, 지뢰(비사우는 지뢰 없음 선언), 신분증 휴대, 현금 경제·ATM 적음, 우기 6~10월 도로.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "영국 정부 · 기니비사우 건강",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.gov.uk/foreign-travel-advice/guinea-bissau/health",
+  "desc": "구급 1313, 의료시설 극히 제한·병원 일부 미가동, 약국 물품 부족, 뎅기·지카·황열·주혈흡충·말라리아.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "CDC · 기니비사우 여행자 건강 정보",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/guinea-bissau",
+  "desc": "황열 1세 이상 입국 증명 필요, 말라리아 전 지역(클로로퀸 내성), 건기 수막구균, 광견병 백신 구하기 어려움, 장티푸스·A/B형 간염. 검토 2026.08.25.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "질병관리청 해외감염병 NOW · 기니비사우",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://travelhealth.kdca.go.kr/travel/nqs/searchResult.do?name=%EA%B8%B0%EB%8B%88%EB%B9%84%EC%82%AC%EC%9A%B0&search_nm=%EA%B8%B0%EB%8B%88%EB%B9%84%EC%82%AC%EC%9A%B0",
+  "desc": "황열(입국 시 증명서 필요)·말라리아 전 지역 예방요법·건기 수막구균·장티푸스·콜레라(난민 캠프 봉사 예정자)·광견병 권고.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "UNICEF · 기니비사우 엠폭스 대응 인도적 속보 3호 (2026.08.14~09.30)",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.unicef.org/media/184751/file/UNICEF-Guinea-Bissau-Humanitarian-Flash-Update-No.3(Mpox-Response),14-August-30-September-2026.pdf",
+  "desc": "2026.07 첫 엠폭스 유행: 확진 23명·접촉자 74명·3개 지역·사망 0(9.30 기준).",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "WHO 아프리카 · 기니비사우 엠폭스 지역사회 전파 지속 (2026.08.27, 포르투갈어)",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.afro.who.int/pt/countries/guinea-bissau/news/mpox-na-guine-bissau-transmissao-comunitaria-permanece-ativa-e-vigilancia-e-reforcada",
+  "desc": "확인 두 달 뒤에도 지역사회 전파 계속, 감시 강화.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "세계은행 PIP · 기니비사우 국가 프로필",
+  "cat": [
+   "사역지·종족 연구"
+  ],
+  "region": "아프리카",
+  "url": "https://pip.worldbank.org/country-profiles/GNB",
+  "desc": "하루 3달러(2021 PPP) 극빈율 39.9%(2021), 4.20달러 62.1%, 8.30달러 91.4%, 지니 33.4(API 12.17). 22호 선정 근거.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "세계은행 · 기니비사우 국가 개요",
+  "cat": [
+   "사역지·종족 연구"
+  ],
+  "region": "아프리카",
+  "url": "https://www.worldbank.org/en/country/guineabissau/overview",
+  "desc": "2025 성장 5.8%(캐슈), 2026 전망 4.9%, 개헌 국민투표(의석 102→65), 2009년 뒤 첫 인구조사. 선거 날짜는 12.06로 남아 있어 갱신 전(12.17).",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "UNDP HDR · 기니비사우 국가 데이터",
+  "cat": [
+   "사역지·종족 연구"
+  ],
+  "region": "아프리카",
+  "url": "https://hdr.undp.org/data-center/specific-country-data#/countries/GNB",
+  "desc": "HDI 0.526(2025)·193개국 중 173위, 불평등 보정 0.344(손실 34.6%), GII 174위(2026.12.01 갱신).",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "미 국무부 · 2023 종교자유 보고서 기니비사우 (PDF)",
+  "cat": [
+   "사역지·종족 연구",
+   "비자·체류"
+  ],
+  "region": "아프리카",
+  "url": "https://www.state.gov/wp-content/uploads/2024/04/547499_GUINEA-BISSAU-2023-INTERNATIONAL-RELIGIOUS-FREEDOM-REPORT.pdf",
+  "desc": "무슬림 46%·토착 31%·기독교 19%(퓨 2020), 종교단체 법무부 허가(잘 안 지켜짐), NGO·종교단체 수입 면세 중단(2022~), 카충구 복음주의 교회 활동 중단 사례.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "Joshua Project · 기니비사우 종족·언어 현황",
+  "cat": [
+   "사역지·종족 연구"
+  ],
+  "region": "아프리카",
+  "url": "https://joshuaproject.net/countries/PU",
+  "desc": "29개 종족 중 16개 미전도(48.3% 인구), 복음주의 2.1%·기독교 11.7%(선교 단체 추정), 언어별 성경 번역 현황.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "Al Jazeera · 기니비사우 군정, 대선·총선 2028년으로 연기 (2026.11.26)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://www.aljazeera.com/news/2026/11/26/guinea-bissau-presidential-election-delayed-by-two-years",
+  "desc": "과도 대통령 법령으로 12.06 선거를 2028.11로 연기(조건 부족), 2026.08 개헌 국민투표로 대통령 권한 강화.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "Daily Trust · ECOWAS, 기니비사우에 헌정 회복 촉구 (2026.12.09)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://dailytrust.com/ecowas-presses-guinea-bissau-to-restore-constitutional-order/",
+  "desc": "12.08 아부자 회의: 2028 연장 재고·세네갈 중재 협력 촉구, 회원국 인간 안보 사건 14.5% 증가(07.01~10.25).",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "The Conversation 기고 (ModernGhana 재게재) · 기니비사우 군정의 민주화 지연 (2026.12.15)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://www.modernghana.com/news/1553813/guineabissaus-military-regime-has-delayed-democr.html",
+  "desc": "집회·시위 금지 유지, 야당 지도자 구금 이력, 개헌으로 대통령 권한 강화·의석 축소 분석.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "WFP · 기니비사우",
+  "cat": [
+   "물자·생활 기반"
+  ],
+  "region": "아프리카",
+  "url": "https://www.wfp.org/countries/guinea-bissau",
+  "desc": "국가 빈곤선 50.5%, 68% 건강한 식단 감당 못함, 학교 급식 15만 2천여 명, 비사우 사무소 +245-96-699-99-95, 공여국에 대한민국 포함.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "UNICEF 기니비사우",
+  "cat": [
+   "물자·생활 기반",
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.unicef.org/guineabissau/",
+  "desc": "UNICEF 기니비사우 사무소(12.17 열림). 협력 조건 미확인.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "WHO 아프리카 · 기니비사우",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.afro.who.int/countries/guinea-bissau",
+  "desc": "WHO 아프리카지역사무소 기니비사우 페이지(12.17 열림).",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "Plan International · 기니비사우",
+  "cat": [
+   "물자·생활 기반"
+  ],
+  "region": "아프리카",
+  "url": "https://plan-international.org/guinea-bissau/",
+  "desc": "아동·여아 권리 국제 NGO 기니비사우 사무소(12.17 열림). 협력 조건 미확인.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "ReliefWeb · 기니비사우",
+  "cat": [
+   "안전·위기 대비",
+   "물자·생활 기반"
+  ],
+  "region": "아프리카",
+  "url": "https://reliefweb.int/country/gnb",
+  "desc": "유엔 OCHA 인도주의 보고 모음(엠폭스 속보 등).",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "텔레셀 그룹 · MTN 기니비사우 인수 완료",
+  "cat": [
+   "통신·전력"
+  ],
+  "region": "아프리카",
+  "url": "https://telecelgroup.com/telecel-completes-acquisition-of-mtn-guinea-bissau/",
+  "desc": "MTN 기니비사우(Spacetel)가 텔레셀로 이전(2024). 유심 등록 요건은 미확인.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "BCEAO · 서아프리카 국가 중앙은행",
+  "cat": [
+   "후원·재정"
+  ],
+  "region": "아프리카",
+  "url": "https://www.bceao.int/",
+  "desc": "기니비사우·세네갈 등 서아프리카 CFA 프랑(XOF) 8개국 중앙은행. 외환·송금 규정 확인 창구.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "WEC UK · 기니비사우 미전도 종족 기도 요청 (X 게시 2026.12.10)",
+  "cat": [
+   "사역지·종족 연구"
+  ],
+  "region": "아프리카",
+  "url": "https://x.com/wecuk/status/2131087568309473567",
+  "desc": "WEC 사역자들이 기니비사우에서 제자 훈련·현지어 전도 중이라는 소개. 협력 조건 미확인.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "위키백과 · 기니비사우 비자 정책",
+  "cat": [
+   "비자·체류"
+  ],
+  "region": "아프리카",
+  "url": "https://en.wikipedia.org/wiki/Visa_policy_of_Guinea-Bissau",
+  "desc": "도착비자 가능·e-Visa 중단이라고 기재(Timatic 인용) — 외교부 “도착사증 미발급”과 상충, 참고만.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "UN News · DR콩고 에볼라 확진 13,000명 넘어, 교전이 대응 방해 (2026.12.11)",
+  "cat": [
+   "안전·위기 대비",
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://news.un.org/en/story/2026/12/1168991",
+  "desc": "콩고 보건당국 집계 확진 13,037명·사망 6,495명(치명률 약 50%), 이투리·북키부가 신규 98%, 19개 보건구역 42일 무발생.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "UANWORLD · DR콩고 12.14 국가 보고 — 누계 확진 13,346명·사망 6,678명 (2026.12.16)",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://www.uanworld.com/story/live-cod-ebola-outbreak-2026",
+  "desc": "AI 보조 아프리카 뉴스 사이트가 DR콩고 보건부 일일 보고를 인용: 접촉자 추적률 74.4%, 베니 등 검역소 파업. 원 보고서는 미열람.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "official",
+  "title": "WHO 사무총장 · DR콩고 에볼라 회원국 브리핑 발언 (2026.12.11)",
+  "cat": [
+   "안전·위기 대비"
+  ],
+  "region": "아프리카",
+  "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-member-state-briefing-on-ebola-outbreak-in-the-democratic-republic-of-the-congo-11-december-2026",
+  "desc": "폭력이 멈추지 않으면 분디부교 에볼라 억제가 거의 불가능하다는 경고, 치료센터 공격 사례.",
+  "checked": "2026.12.17",
+  "new": true
+ },
+ {
+  "type": "press",
+  "title": "Kenya Today · 케냐 에볼라 종료 선언 12.23 예정 (2026.12.14)",
+  "cat": [
+   "의료 접근"
+  ],
+  "region": "아프리카",
+  "url": "https://kenya-today.com/report-kenyas-42day-countdown-toward-ebolafree-declaration-set-for-dec-23-42618/",
+  "desc": "마지막 환자 퇴원 뒤 42일 카운트다운, 새 환자 없으면 12.23 종료 선언.",
+  "checked": "2026.12.17",
   "new": true
  }
 ]
