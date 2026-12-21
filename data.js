@@ -9287,7 +9287,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/ntnSafetyInfo/82/detail",
     "desc": "3단계 지역 제외 2단계(여행자제)·동남부 치타공 힐 트랙스 3단계(출국권고), 일반여권 무비자 불가·도착비자 30일(USD 50+세금), 종교비자 없이 선교 금지, 주방글라데시 대사관 연락처.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9299,7 +9299,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/safetyNtc/list?ntnCd=82",
     "desc": "주방글라데시 대사관 안전공지 목록(12.20 정치적 긴장·시위, 12.15 승전기념일·연말연시, 11.25 뎅기열·홍역 등).",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9311,7 +9311,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/safetyNtc/1320179/detail2?ntnCd=82",
     "desc": "12.19 마다리푸르·고팔간지 다카-바리살 고속도로에서 아와미연맹 지지자와 경찰·BGB 충돌, 현지 언론 기준 최소 7명 사망·70명 이상 부상. 충돌 지역·집회 장소 접근 자제 당부.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9323,7 +9323,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/safetyNtc/1320178/detail2?ntnCd=82",
     "desc": "승전기념일·성탄절·연말연시 인파 밀집과 정치·사회적 긴장 속 돌발 충돌 가능성, 정치 집회·야간 외출·장거리 이동 자제 권고.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9335,7 +9335,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/safetyNtc/1320176/detail2?ntnCd=82",
     "desc": "11.24까지 2026년 뎅기열 누적 입원 175,985명·사망 524명, 홍역 누적 의심환자 285,490명·사망 1,361명 및 예방수칙.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9347,7 +9347,7 @@ window.RESOURCES=[
     "url": "https://www.mofa.go.kr/bd-ko/index.do",
     "desc": "다카 주재 한국 대사관 누리집 — 영사·안전 공지 창구.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9359,7 +9359,7 @@ window.RESOURCES=[
     "url": "https://www.mofa.go.kr/bd-ko/brd/m_27017/view.do?seq=1320116",
     "desc": "도착비자 심사 강화로 거부 가능성 증가, 출발 전 목적에 맞는 정규 비자 권장, 주한 방글라데시 대사관 영사과 (82-2)796-4056/7.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9371,7 +9371,7 @@ window.RESOURCES=[
     "url": "https://seoul.mofa.gov.bd/",
     "desc": "한국 내 방글라데시 비자 신청 창구(영사과 연락처는 주방글라데시 대사관 공지 기준).",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9383,7 +9383,7 @@ window.RESOURCES=[
     "url": "https://edcard.specialbranch.gov.bd/foreigner/register",
     "desc": "2026.08.19 도입, 종이 방식과 병행. 사전 온라인 신청이 입국 허가를 보장하지는 않음(외교부).",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9395,7 +9395,7 @@ window.RESOURCES=[
     "url": "https://visa.gov.bd/",
     "desc": "방글라데시 비자 온라인 신청·상태 조회 공식 포털.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9407,7 +9407,7 @@ window.RESOURCES=[
     "url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bdoot-lacg-mofa/2024/12/075c74dc00134eba9202d621bc0ad7f5.pdf",
     "desc": "M 비자(외국인 선교사·성직자): 선교단체 추천서·종교부 승인·내무부 신원조회. N 비자(등록 NGO 근무 외국인): NGO 추천·NGO국 취업허가·내무부 신원조회.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9419,7 +9419,7 @@ window.RESOURCES=[
     "url": "https://documents1.worldbank.org/curated/en/099408104212512419/txt/IDU-c56b9657-74d2-45ab-ba59-3dd8d12ff803.txt",
     "desc": "하루 3달러 극빈율 5.9%(2022)·4.20달러 20.5%·8.30달러 71.5%·국가 빈곤선 18.7%·지니 30.9, FY26 하루 3달러 기준 10.1%로 상승 추정.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9431,7 +9431,7 @@ window.RESOURCES=[
     "url": "https://documents1.worldbank.org/curated/en/099712404212532511/txt/IDU-e592da97-79dd-4f6c-bccf-f45ce3d45dab.txt",
     "desc": "하루 3달러 10.3%(2017)·4.20달러 29.1%·8.30달러 79.8%·국가 빈곤선 24.8%, 2025 국가 빈곤 추정 29.9%.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9443,7 +9443,7 @@ window.RESOURCES=[
     "url": "https://documents.worldbank.org/curated/en/099649004212510131/text/IDU-7ab50ba6-621e-42a2-b43d-4ca8260e14b3.txt",
     "desc": "하루 3달러 7.1%(2024)·4.20달러 22.5%·8.30달러 70.3%·국가 빈곤선 15.0%·지니 34.7.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9455,7 +9455,7 @@ window.RESOURCES=[
     "url": "https://www.worldbank.org/en/country/bangladesh/overview",
     "desc": "방글라데시 경제·빈곤·개발 현황 공식 개요.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9467,7 +9467,7 @@ window.RESOURCES=[
     "url": "https://pip.worldbank.org/country-profiles/BGD",
     "desc": "세계은행 빈곤·불평등 플랫폼(PIP) 방글라데시 국가 프로필.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9479,7 +9479,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/ntnSafetyInfo/75/detail",
     "desc": "4단계 지역(샨주 북부·동부, 까야주, 라카인주, 미야와디) 제외 전 지역 3단계(출국권고). 24호 아시아 후보 비교 근거.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9491,7 +9491,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/ntnSafetyInfo/36/detail",
     "desc": "4단계 지역 제외 1단계(여행유의), 골든트라이앵글 경제특구 4단계(여행금지). 일반여권 30일 무비자. 24호 아시아 후보 비교 근거.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9503,7 +9503,7 @@ window.RESOURCES=[
     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/bangladesh/",
     "desc": "국교 이슬람, 헌법상 종교 전파권(법률·공공질서 범위), 2022 총조사 수니파 약 91%·힌두교 약 8%, 기독교 개종자 괴롭힘 보고, NGO국 등록·외국인 신원조회.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9515,7 +9515,7 @@ window.RESOURCES=[
     "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/bangladesh",
     "desc": "황열 위험국 출발·경유 시 증명 필요, 말라리아 전파 지역(치타공 구릉지대 등)·다카 전파 없음, 콜레라(치타공 지역)·장티푸스·일본뇌염·광견병.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9527,7 +9527,7 @@ window.RESOURCES=[
     "url": "https://travelhealthpro.org.uk/country/22/bangladesh",
     "desc": "황열 위험국 출발·경유자 증명 요구, 말라리아 치타공 구릉지대 고위험·그 외 매우 낮은 위험, 뎅기·일본뇌염·광견병 위험.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9539,7 +9539,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/bangladesh",
     "desc": "치타공 구릉지대(랑가마티·카그라차리·반다르반) ‘필수적이지 않은 여행 자제’, 2026.12.14 정치 상황 갱신·12.20 현재 유효.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9551,7 +9551,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/bangladesh/entry-requirements",
     "desc": "여권 빈 페이지 2쪽, 입국 스탬프 확인, 전자 출입국 카드, 도착비자 15~30일 단수(영국 여권 기준)·보장 안 됨, 황열·폴리오 증명 조건.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9563,7 +9563,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/bangladesh/safety-and-security",
     "desc": "테러 위험, 정치 집회·하탈 폭력화, 의류 노동자 시위, 오토바이·CNG 강도, 여성 대상 성폭력·괴롭힘 주의.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9575,7 +9575,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/bangladesh/health",
     "desc": "뎅기 연중(우기 5~9월)·다카에서도 증가, 말라리아·치쿤구니야·지카, 11~3월 대기오염, 의료시설 열악·검사 신뢰도 낮음.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9587,7 +9587,7 @@ window.RESOURCES=[
     "url": "https://www.who.int/bangladesh",
     "desc": "방글라데시 보건 협력·질병 대응 공식 창구.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9599,7 +9599,7 @@ window.RESOURCES=[
     "url": "https://www.unicef.org/bangladesh/",
     "desc": "아동 보건·영양·식수위생·교육 지원 공식 창구.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9611,7 +9611,7 @@ window.RESOURCES=[
     "url": "https://www.wfp.org/countries/bangladesh",
     "desc": "식량 지원·로힝야 난민 지원 등 WFP 방글라데시 창구.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9623,7 +9623,7 @@ window.RESOURCES=[
     "url": "https://reliefweb.int/country/bgd",
     "desc": "UN OCHA ReliefWeb 방글라데시 홍수·난민·보건 상황 보고서 창구.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9635,7 +9635,7 @@ window.RESOURCES=[
     "url": "https://brac.net/",
     "desc": "방글라데시에서 시작된 대형 개발 NGO 공식 누리집.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9647,7 +9647,7 @@ window.RESOURCES=[
     "url": "https://www.icddrb.org/",
     "desc": "설사병·콜레라·영양 연구와 병원 운영 국제 보건 연구기관.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9659,7 +9659,7 @@ window.RESOURCES=[
     "url": "https://dghs.gov.bd/",
     "desc": "방글라데시 보건 당국 공식 누리집(뎅기·홍역 등 보건 통계 창구).",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -9671,7 +9671,7 @@ window.RESOURCES=[
     "url": "https://joshuaproject.net/countries/BG",
     "desc": "인구 약 1억 7,651만, 이슬람 88.2%·기독교 0.5%, 미전도 지역 인구 98.9%(선교 단체 추정).",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9683,7 +9683,7 @@ window.RESOURCES=[
     "url": "https://www.koica.go.kr/bgd/index.do",
     "desc": "한국국제협력단 방글라데시 사무소 창구.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9695,7 +9695,7 @@ window.RESOURCES=[
     "url": "https://documents1.worldbank.org/curated/en/099653404212538005/pdf/IDU-07f62cc0-e615-4a59-b4e0-a490eef50a5c.pdf",
     "desc": "하루 3달러 33.6%(2016)·4.20달러 55.0%·8.30달러 88.3%·국가 빈곤선 50.9%(2016). 아프리카 다음 후보 근거.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9707,7 +9707,7 @@ window.RESOURCES=[
     "url": "https://www.worldbank.org/en/country/liberia/overview",
     "desc": "라이베리아 경제·빈곤 현황 공식 개요(2026.11.02 경제 업데이트: 5.1% 성장, 더 많은 좋은 일자리 필요).",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9719,7 +9719,7 @@ window.RESOURCES=[
     "url": "https://www.worldbank.org/en/country/togo/overview",
     "desc": "인구 약 860만(2025), 국가 빈곤율 농촌 58.2%·도시 26.2%, 2040년 빈곤 15% 미만 목표 로드맵.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9731,7 +9731,7 @@ window.RESOURCES=[
     "url": "https://www.who.int/news/item/20-12-2026-who-chief-concludes-dr-congo-visit-with-urgent-appeal-for-peace-to-stop-ebola",
     "desc": "12.18 기준 DR콩고 확진 13,566명·사망 6,800명, 5월 이후 의료시설 공격 138건(사망 7·부상 42), 6개월 이상 인도적 휴전 촉구, Tumaini 백신 시험 확대.",
     "checked": "2026.12.21",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -9743,6 +9743,402 @@ window.RESOURCES=[
     "url": "http://www.kscoramdeo.com/news/articleView.html?idxno=30845",
     "desc": "KPM: 선교후원금은 KPM 본부 경유 권장, 한교총·KWMA와 대응 중이며 재정경제부와 협의 진행·미결정 부분 많다고 안내(보도).",
     "checked": "2026.12.21",
+    "new": false
+  },
+  {
+    "type": "official",
+    "title": "외교부 해외안전여행 · 라이베리아 국가/지역별 안전정보",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/ntnSafetyInfo/37/detail",
+    "desc": "전 지역 2단계(여행자제), 일반여권 무비자 불가(2019.07.18부터 협정 중지), 황열 접종 반드시 필요, 주나이지리아 대사관 겸임 연락처·긴급 911.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 해외안전여행 · 라이베리아 안전공지 목록",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/bbs/safetyNtc/list?ntnCd=37",
+    "desc": "주나이지리아 대사관(라이베리아 겸임) 안전공지 목록 — 최신 2026.07.06 마약류 운반 연루 주의, 06.09 대사관 사칭 보이스피싱 주의.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 국가정보 · 라이베리아공화국 (공관 현황·화폐)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.mofa.go.kr/www/nation/m_3458/view.do?seq=142",
+    "desc": "아국 공관은 주나이지리아 대사관 겸임(주라이베리아 대사관 1992.03 폐쇄), 상대국은 주일본 대사관 겸임(주한 대사관 1991.09 폐쇄). 화폐 LRD, US$1=199.70 LRD(2026.06.16).",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "라이베리아 이민청(LIS) · 도착비자(Visa on Arrival) 사전 온라인 신청 포털",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://visaonarrival.lis.gov.lr/",
+    "desc": "수수료 USD 102.5(환불 불가), 관광·사업·환승 목적, 로버츠 국제공항에서만, 단수 입국, 30일 또는 90일. 본국에 라이베리아 대사관이 있으면 대사관에서 신청하라고 안내.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "라이베리아 이민청(LIS) · 거주허가(Resident Permit) 온라인 신청",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://rp.lis.gov.lr/",
+    "desc": "비자 유효기간을 넘어 머물려는 외국인의 거주허가 온라인 신청·갱신 창구.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주일 라이베리아 대사관 · 비자 신청 안내 (한국 겸임)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://liberianembassyjp.org/visa-application/",
+    "desc": "유효 여권·황열 예방접종·사진·라이베리아 초청장·소속 기관 요청 서한 등 필요, 사전 예약·면접, 영업일 5~7일 심사.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주일 라이베리아 대사관 · 영사 수수료 (비자)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://liberianembassyjp.org/consular-fees-and-schedule/",
+    "desc": "일반여권 3개월 단수 비자 8,000엔, 3개월 복수 16,000엔.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주일 라이베리아 대사관 · 겸임국 (대한민국 포함)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://liberianembassyjp.org/co-accreditations/",
+    "desc": "주일 라이베리아 대사관이 대한민국 등 5개국을 겸임한다고 안내.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주일 라이베리아 대사관 · 연락처",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://liberianembassyjp.org/contact-us/",
+    "desc": "+(81) 3-5228-6751, 도쿄 신주쿠구 이치가야 사도하라초 1-2-61, 월~금 9~17시.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "세계은행 · 토고 Poverty & Equity Brief (2026.10)",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://documents.worldbank.org/curated/en/099502104222584568/text/IDU-16d269c2-95e5-409a-b31e-20c3cf69d7db.txt",
+    "desc": "하루 3달러 34.7%(2021, 2025 추정 30.1%)·4.20달러 55.6%·8.30달러 87.0%·국가 빈곤선 43.8%·지니 37.9. 25호 후보 비교 근거.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "세계은행 · 감비아 Poverty & Equity Brief (2026.10)",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://documents.worldbank.org/curated/en/099628404212525251/text/IDU-486e1343-8bb2-4351-bc0d-d91251b229bb.txt",
+    "desc": "하루 3달러 22.0%(2020, 2026 전망 21.1%)·4.20달러 40.2%·8.30달러 78.2%·국가 빈곤선 53.4%·지니 38.8. 25호 후보 비교 근거.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "세계은행 · 베냉 Poverty & Equity Brief (2026.10)",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://documents1.worldbank.org/curated/en/099405004212586306/text/IDU-6cf94efb-6fd3-402c-9a32-e827c9f2095a.txt",
+    "desc": "하루 3달러 27.2%(2021)·4.20달러 50.0%·8.30달러 86.5%·국가 빈곤선 36.2%·지니 34.4. 25호 보조 후보 비교 근거.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "세계은행 · 라이베리아 경제 업데이트 보도자료 (2026.11.02)",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://www.worldbank.org/en/news/press-release/2026/11/02/liberia-economy-grows-5-1-percent-but-more-and-better-jobs-needed-reduce-poverty",
+    "desc": "2025년 경제 5.1% 성장(광업 반등), 빈곤을 줄이려면 더 많고 좋은 일자리가 필요하다고 분석.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 해외안전여행 · 토고 국가/지역별 안전정보",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/ntnSafetyInfo/296/detail",
+    "desc": "전 지역 2단계(여행자제), 일반여권 무비자 불가·도착사증 1주일(CFA 10,000), 주가나 대사관 겸임. 25호 후보 비교 근거.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 해외안전여행 · 감비아 국가/지역별 안전정보",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/ntnSafetyInfo/5/detail",
+    "desc": "전 지역 1단계(여행유의), 주세네갈 대사관 겸임, 2026.12.05 대선 관련 안전공지. 25호 후보 비교 근거.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 해외안전여행 · 베냉 국가/지역별 안전정보",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/ntnSafetyInfo/289/detail",
+    "desc": "3단계 지역 제외 2단계(여행자제), 북부 부르키나파소 접경(펜자리·W 국립공원) 3단계(출국권고), e-Visa, 주가나 대사관 겸임.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 해외안전여행 · 기니 국가/지역별 안전정보",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/ntnSafetyInfo/13/detail",
+    "desc": "전 지역 2단계(여행자제), 도착사증 미발급·전자비자 사전 신청, 황열 증명 요구 가능, 주세네갈 대사관 겸임.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "미 국무부 · 2023 국제종교자유보고서(라이베리아)",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/liberia/",
+    "desc": "정교 분리·국교 없음, 2022 총조사 기독교 84.9%·이슬람 12%, 전통 비밀결사 강제 입문·마녀 혐의 폭력 문제.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "CDC · 라이베리아 여행자 건강 안내",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/liberia",
+    "desc": "황열 접종 권고(생후 9개월 이상), 말라리아 전 지역 위험·예방약 권고, 라사열·광견병·장티푸스, 의료 후송 보험 고려(2026.08.25 검토).",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 TravelHealthPro(NaTHNaC) · 라이베리아 여행 의학 안내",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://travelhealthpro.org.uk/country/128/liberia",
+    "desc": "전 지역 황열 전파 위험, 말라리아 높은 위험, 라사열 2026.11.15까지 확진 43명·사망 17명(봉·그랜드케이프마운트·님바·몬트세라도·그랜드바사).",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부(FCDO) · 라이베리아 여행 권고",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/liberia",
+    "desc": "2026.12.21 현재 유효, 11.11 갱신(입국자 건강 검역 강화 안내).",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부(FCDO) · 라이베리아 입국 요건·세관",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/liberia/entry-requirements",
+    "desc": "영국 여권 기준 비자 필요, 비자 신청 시 황열 증명서, 연장 최대 60일(USD 25), 현금 USD 10,000 이상 반입 신고·USD 7,500 초과 반출 불가, 에볼라 검역 강화.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부(FCDO) · 라이베리아 안전과 치안",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/liberia/safety-and-security",
+    "desc": "범죄율 높음, 맘바포인트·싱코어 날치기, 몬로비아 밖 도로 위험·우기 5~11월, 현금 중심 사회·은행 현금 부족.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부(FCDO) · 라이베리아 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/liberia/health",
+    "desc": "의료시설 장비 부족, 효과적인 응급·구급 서비스 없음, 대부분 현금 결제, 의료 후송 보험 필요, 2026년 라사열 확진 사례.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "WHO 아프리카지역사무소 · 라이베리아 국가 사무소",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.afro.who.int/countries/liberia",
+    "desc": "WHO 라이베리아 보건 소식·협력 창구.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "UNICEF · 라이베리아 국가 사무소",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.unicef.org/liberia/",
+    "desc": "아동 보건·영양·식수·위생 사업 창구.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "WFP · 라이베리아 국가 사무소",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아프리카",
+    "url": "https://www.wfp.org/countries/liberia",
+    "desc": "식량 지원·영양 사업 창구.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "ReliefWeb · 라이베리아 인도적 상황 보고 모음",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://reliefweb.int/country/lbr",
+    "desc": "라이베리아 인도적 상황·재난 보고서 모음.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "라이베리아 보건부",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.moh.gov.lr/",
+    "desc": "라이베리아 보건 정책·공지 창구.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "라이베리아 국립공중보건원(NPHIL)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.nphil.gov.lr/",
+    "desc": "라이베리아 감염병 감시·대응 기관.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "Joshua Project · 라이베리아 종족·언어·종교 현황",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://joshuaproject.net/countries/LI",
+    "desc": "기독교 신자 39.8%·복음주의 11.7%, 종족 37개(미전도 6개) — 선교 단체 추정, 총조사 기독교 84.9%와 차이.",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "Kenya News Agency · 케냐 다음 주 에볼라 종식 선언 예상 (2026.12.17)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.kenyanews.go.ke/kenya-expected-to-be-declared-ebola-free-next-week/",
+    "desc": "42일 관찰 기간이 끝나는 12.23 에볼라 종식 선언 예상, 새 감염이 없어야 한다는 조건(보도).",
+    "checked": "2026.12.22",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "세계은행 PIP · 라이베리아 국가 프로필",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://pip.worldbank.org/country-profiles/LBR",
+    "desc": "세계은행 빈곤·불평등 플랫폼(PIP)의 라이베리아 빈곤율 추이 프로필.",
+    "checked": "2026.12.22",
     "new": true
   }
 ];
