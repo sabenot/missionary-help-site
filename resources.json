@@ -2388,8 +2388,8 @@
     ],
     "region": "아시아",
     "url": "https://0404.go.kr/ntnSafetyInfo/259/detail",
-    "desc": "2026.11.24 열람: 1단계 전역(아래 제외), 2단계 시하누크빌주(시 제외), 3단계 캄-태 국경 50km·시하누크빌시·캄폿주 보코산·바벳시·포이펫시. 대사관 대표 +855-23-211-900~3, 긴급 +855-92-555-235/+855-93-555-235, 경찰 117(텔레그램 +855-979-117-117), 소방 118, 구급차 119, 프놈펜·시엠립 병원 목록(헤브론 병원 한국어 가능), 일반여권 무비자 불가·도착비자 관광 30달러/일반 35달러, 미화 1만 달러 이상 반출 시 중앙은행·관세청 사전 허가, 노상선교·선교 목적 물품·금전 제공 금지, 취업사기 감금 경고.",
-    "checked": "2026.11.24",
+    "desc": "[12.23 조정: 시하누크빌시·바벳시 2단계로 하향, 3단계는 태국 국경 50km·보코산·포이펫시] 2026.11.24 열람: 1단계 전역(아래 제외), 2단계 시하누크빌주(시 제외), 3단계 캄-태 국경 50km·시하누크빌시·캄폿주 보코산·바벳시·포이펫시. 대사관 대표 +855-23-211-900~3, 긴급 +855-92-555-235/+855-93-555-235, 경찰 117(텔레그램 +855-979-117-117), 소방 118, 구급차 119, 프놈펜·시엠립 병원 목록(헤브론 병원 한국어 가능), 일반여권 무비자 불가·도착비자 관광 30달러/일반 35달러, 미화 1만 달러 이상 반출 시 중앙은행·관세청 사전 허가, 노상선교·선교 목적 물품·금전 제공 금지, 취업사기 감금 경고.",
+    "checked": "2026.12.23",
     "new": false
   },
   {
@@ -2902,7 +2902,7 @@
       "의료 접근"
     ],
     "region": "아시아",
-    "url": "https://www.imigrasi.go.id/siaran_pers/mulai-1-oktober-deklarasi-kedatangan-penumpang-wajib-dilakukan-di-aplikasi-all-indonesia",
+    "url": "https://kemenimipas.go.id/berita-utama/mulai-1-oktober-deklarasi-kedatangan-penumpang-wajib-dilakukan-di-aplikasi-all-indonesia",
     "desc": "이민청 보도자료(2025.10.01): 모든 국제선 도착 승객은 출입국·세관·보건·검역 신고를 합친 All Indonesia(웹 allindonesia.imigrasi.go.id·앱)로 신고, 도착 3일 전부터 작성 가능. 미작성 시 창구 수동 심사로 지연. 외교부 국가 안전정보는 아직 e-CD 권장으로 표기(확인일 기준 차이).",
     "checked": "2026.11.26",
     "new": false
@@ -4990,7 +4990,7 @@
       "의료 접근"
     ],
     "region": "전 세계",
-    "url": "https://www.who.int/news/item/13-11-2026-statement-of-the-forty-sixth-meeting-of-the-polio-ihr-emergency-committee",
+    "url": "https://reliefweb.int/report/world/statement-forty-sixth-meeting-polio-ihr-emergency-committee-13-november-2026",
     "desc": "WPV1 감염국 파키스탄(최근 검출 8.17)·아프가니스탄, cVDPV1 에티오피아·라오스·마다가스카르(7.06)·남수단, cVDPV3 차드·니제르·나이지리아(9.15 자료). 지역 전파 국가는 주민·4주 넘는 장기 방문자에게 출국 전 4주~12개월 사이 bOPV/IPV 접종과 국제예방접종증명서 권고. 2026년 WPV1 환자 29명(아프간 25·파키스탄 4, 9.15 기준).",
     "checked": "2026.12.04",
     "new": false
@@ -5860,14 +5860,14 @@
   },
   {
     "type": "official",
-    "title": "외교부 · 여행경보 조정 목록",
+    "title": "외교부 해외안전여행 · 여행경보 조정 목록 (12.22 하반기 정기 조정 포함)",
     "cat": [
       "안전·위기 대비"
     ],
     "region": "전 세계",
     "url": "https://www.0404.go.kr/bbs/travelAlertAjmt/list",
-    "desc": "외교부 여행경보 상향·하향·특별여행주의보 공지 모음. 12.07 열람 기준 최신 글은 12.02(12개국 특별여행주의보 연장·해제), 그 뒤 새 조정 없음.",
-    "checked": "2026.12.07",
+    "desc": "최신: 12.22 게시 하반기 정기 조정(12.23 시행). 외교부 여행경보 상향·하향·특별여행주의보 공지 모음. 12.07 열람 기준 최신 글은 12.02(12개국 특별여행주의보 연장·해제), 그 뒤 새 조정 없음.",
+    "checked": "2026.12.23",
     "new": false
   },
   {
@@ -6428,7 +6428,7 @@
       "의료 접근"
     ],
     "region": "아시아",
-    "url": "https://www.who.int/news/item/24-07-2025-timor-leste-certified-malaria-free-by-who",
+    "url": "https://reliefweb.int/report/timor-leste/timor-leste-certified-malaria-free-who-enarzh",
     "desc": "2021년부터 토착 감염 0건, 2006년 22.3만 건 정점에서 퇴치 인증. 동남아시아 지역 세 번째.",
     "checked": "2026.12.09",
     "new": false
@@ -8067,14 +8067,14 @@
   },
   {
     "type": "official",
-    "title": "외교부 해외안전여행 · 여행경보 조정 목록 (12.02 특별여행주의보 연장·해제 포함)",
+    "title": "외교부 해외안전여행 · 여행경보 조정 목록 (12.22 하반기 정기 조정 포함)",
     "cat": [
       "안전·위기 대비"
     ],
     "region": "국내",
     "url": "https://0404.go.kr/bbs/travelAlertAjmt/list",
-    "desc": "12.02 결정 원문: 네팔 룸비니·코시·간다키 해제 뒤 2단계, 바그마티 특별여행주의보 연장, 엘살바도르 해제→2단계, 우간다·쿠바 전 지역·DR콩고(3·4단계 외)·세네갈 일부 등 연장. 11.17 인도네시아 중부칼리만탄 해제, 11.10 알바니아 2단계.",
-    "checked": "2026.12.16",
+    "desc": "최신: 12.22 게시 하반기 정기 조정(12.23 시행). 12.02 결정 원문: 네팔 룸비니·코시·간다키 해제 뒤 2단계, 바그마티 특별여행주의보 연장, 엘살바도르 해제→2단계, 우간다·쿠바 전 지역·DR콩고(3·4단계 외)·세네갈 일부 등 연장. 11.17 인도네시아 중부칼리만탄 해제, 11.10 알바니아 2단계.",
+    "checked": "2026.12.23",
     "new": false
   },
   {
@@ -9755,7 +9755,7 @@
     "url": "https://0404.go.kr/ntnSafetyInfo/37/detail",
     "desc": "전 지역 2단계(여행자제), 일반여권 무비자 불가(2019.07.18부터 협정 중지), 황열 접종 반드시 필요, 주나이지리아 대사관 겸임 연락처·긴급 911.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9767,7 +9767,7 @@
     "url": "https://0404.go.kr/bbs/safetyNtc/list?ntnCd=37",
     "desc": "주나이지리아 대사관(라이베리아 겸임) 안전공지 목록 — 최신 2026.07.06 마약류 운반 연루 주의, 06.09 대사관 사칭 보이스피싱 주의.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9779,7 +9779,7 @@
     "url": "https://www.mofa.go.kr/www/nation/m_3458/view.do?seq=142",
     "desc": "아국 공관은 주나이지리아 대사관 겸임(주라이베리아 대사관 1992.03 폐쇄), 상대국은 주일본 대사관 겸임(주한 대사관 1991.09 폐쇄). 화폐 LRD, US$1=199.70 LRD(2026.06.16).",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9791,7 +9791,7 @@
     "url": "https://visaonarrival.lis.gov.lr/",
     "desc": "수수료 USD 102.5(환불 불가), 관광·사업·환승 목적, 로버츠 국제공항에서만, 단수 입국, 30일 또는 90일. 본국에 라이베리아 대사관이 있으면 대사관에서 신청하라고 안내.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9803,7 +9803,7 @@
     "url": "https://rp.lis.gov.lr/",
     "desc": "비자 유효기간을 넘어 머물려는 외국인의 거주허가 온라인 신청·갱신 창구.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9815,7 +9815,7 @@
     "url": "https://liberianembassyjp.org/visa-application/",
     "desc": "유효 여권·황열 예방접종·사진·라이베리아 초청장·소속 기관 요청 서한 등 필요, 사전 예약·면접, 영업일 5~7일 심사.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9827,7 +9827,7 @@
     "url": "https://liberianembassyjp.org/consular-fees-and-schedule/",
     "desc": "일반여권 3개월 단수 비자 8,000엔, 3개월 복수 16,000엔.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9839,7 +9839,7 @@
     "url": "https://liberianembassyjp.org/co-accreditations/",
     "desc": "주일 라이베리아 대사관이 대한민국 등 5개국을 겸임한다고 안내.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9851,7 +9851,7 @@
     "url": "https://liberianembassyjp.org/contact-us/",
     "desc": "+(81) 3-5228-6751, 도쿄 신주쿠구 이치가야 사도하라초 1-2-61, 월~금 9~17시.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9863,7 +9863,7 @@
     "url": "https://documents.worldbank.org/curated/en/099502104222584568/text/IDU-16d269c2-95e5-409a-b31e-20c3cf69d7db.txt",
     "desc": "하루 3달러 34.7%(2021, 2025 추정 30.1%)·4.20달러 55.6%·8.30달러 87.0%·국가 빈곤선 43.8%·지니 37.9. 25호 후보 비교 근거.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9875,7 +9875,7 @@
     "url": "https://documents.worldbank.org/curated/en/099628404212525251/text/IDU-486e1343-8bb2-4351-bc0d-d91251b229bb.txt",
     "desc": "하루 3달러 22.0%(2020, 2026 전망 21.1%)·4.20달러 40.2%·8.30달러 78.2%·국가 빈곤선 53.4%·지니 38.8. 25호 후보 비교 근거.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9887,7 +9887,7 @@
     "url": "https://documents1.worldbank.org/curated/en/099405004212586306/text/IDU-6cf94efb-6fd3-402c-9a32-e827c9f2095a.txt",
     "desc": "하루 3달러 27.2%(2021)·4.20달러 50.0%·8.30달러 86.5%·국가 빈곤선 36.2%·지니 34.4. 25호 보조 후보 비교 근거.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9899,7 +9899,7 @@
     "url": "https://www.worldbank.org/en/news/press-release/2026/11/02/liberia-economy-grows-5-1-percent-but-more-and-better-jobs-needed-reduce-poverty",
     "desc": "2025년 경제 5.1% 성장(광업 반등), 빈곤을 줄이려면 더 많고 좋은 일자리가 필요하다고 분석.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9910,8 +9910,8 @@
     "region": "아프리카",
     "url": "https://0404.go.kr/ntnSafetyInfo/296/detail",
     "desc": "전 지역 2단계(여행자제), 일반여권 무비자 불가·도착사증 1주일(CFA 10,000), 주가나 대사관 겸임. 25호 후보 비교 근거.",
-    "checked": "2026.12.22",
-    "new": true
+    "checked": "2026.12.23",
+    "new": false
   },
   {
     "type": "official",
@@ -9923,7 +9923,7 @@
     "url": "https://0404.go.kr/ntnSafetyInfo/5/detail",
     "desc": "전 지역 1단계(여행유의), 주세네갈 대사관 겸임, 2026.12.05 대선 관련 안전공지. 25호 후보 비교 근거.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9935,7 +9935,7 @@
     "url": "https://0404.go.kr/ntnSafetyInfo/289/detail",
     "desc": "3단계 지역 제외 2단계(여행자제), 북부 부르키나파소 접경(펜자리·W 국립공원) 3단계(출국권고), e-Visa, 주가나 대사관 겸임.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9947,7 +9947,7 @@
     "url": "https://0404.go.kr/ntnSafetyInfo/13/detail",
     "desc": "전 지역 2단계(여행자제), 도착사증 미발급·전자비자 사전 신청, 황열 증명 요구 가능, 주세네갈 대사관 겸임.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9959,7 +9959,7 @@
     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/liberia/",
     "desc": "정교 분리·국교 없음, 2022 총조사 기독교 84.9%·이슬람 12%, 전통 비밀결사 강제 입문·마녀 혐의 폭력 문제.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9971,7 +9971,7 @@
     "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/liberia",
     "desc": "황열 접종 권고(생후 9개월 이상), 말라리아 전 지역 위험·예방약 권고, 라사열·광견병·장티푸스, 의료 후송 보험 고려(2026.08.25 검토).",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9983,7 +9983,7 @@
     "url": "https://travelhealthpro.org.uk/country/128/liberia",
     "desc": "전 지역 황열 전파 위험, 말라리아 높은 위험, 라사열 2026.11.15까지 확진 43명·사망 17명(봉·그랜드케이프마운트·님바·몬트세라도·그랜드바사).",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -9995,7 +9995,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/liberia",
     "desc": "2026.12.21 현재 유효, 11.11 갱신(입국자 건강 검역 강화 안내).",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10007,7 +10007,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/liberia/entry-requirements",
     "desc": "영국 여권 기준 비자 필요, 비자 신청 시 황열 증명서, 연장 최대 60일(USD 25), 현금 USD 10,000 이상 반입 신고·USD 7,500 초과 반출 불가, 에볼라 검역 강화.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10019,7 +10019,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/liberia/safety-and-security",
     "desc": "범죄율 높음, 맘바포인트·싱코어 날치기, 몬로비아 밖 도로 위험·우기 5~11월, 현금 중심 사회·은행 현금 부족.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10031,7 +10031,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/liberia/health",
     "desc": "의료시설 장비 부족, 효과적인 응급·구급 서비스 없음, 대부분 현금 결제, 의료 후송 보험 필요, 2026년 라사열 확진 사례.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10043,7 +10043,7 @@
     "url": "https://www.afro.who.int/countries/liberia",
     "desc": "WHO 라이베리아 보건 소식·협력 창구.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10055,7 +10055,7 @@
     "url": "https://www.unicef.org/liberia/",
     "desc": "아동 보건·영양·식수·위생 사업 창구.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10067,7 +10067,7 @@
     "url": "https://www.wfp.org/countries/liberia",
     "desc": "식량 지원·영양 사업 창구.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10079,7 +10079,7 @@
     "url": "https://reliefweb.int/country/lbr",
     "desc": "라이베리아 인도적 상황·재난 보고서 모음.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10091,7 +10091,7 @@
     "url": "https://www.moh.gov.lr/",
     "desc": "라이베리아 보건 정책·공지 창구.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10103,7 +10103,7 @@
     "url": "https://www.nphil.gov.lr/",
     "desc": "라이베리아 감염병 감시·대응 기관.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -10115,7 +10115,7 @@
     "url": "https://joshuaproject.net/countries/LI",
     "desc": "기독교 신자 39.8%·복음주의 11.7%, 종족 37개(미전도 6개) — 선교 단체 추정, 총조사 기독교 84.9%와 차이.",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -10127,7 +10127,7 @@
     "url": "https://www.kenyanews.go.ke/kenya-expected-to-be-declared-ebola-free-next-week/",
     "desc": "42일 관찰 기간이 끝나는 12.23 에볼라 종식 선언 예상, 새 감염이 없어야 한다는 조건(보도).",
     "checked": "2026.12.22",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10139,6 +10139,378 @@
     "url": "https://pip.worldbank.org/country-profiles/LBR",
     "desc": "세계은행 빈곤·불평등 플랫폼(PIP)의 라이베리아 빈곤율 추이 프로필.",
     "checked": "2026.12.22",
+    "new": false
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 2026년도 하반기 여행경보 정기 조정 (12.23 0시 시행)",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "전 세계",
+    "url": "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048708/detail",
+    "desc": "부르키나파소(와가두구·보보디울라소 제외)·니제르 전 지역 4단계, 코트디부아르 일부 상·하향, 캄보디아 시하누크빌시·바벳시 2단계 하향. 11개국·13개 지역 여행금지 기간 2027.07.31까지 연장.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 토고 안전공지: 국제운전면허증 유의 사항 (2026.10.29)",
+    "cat": [
+      "이동·수송"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/bbs/safetyNtc/47/detail2?ntnCd=296",
+    "desc": "발급 뒤 1년 유효, 여권·비자·국내 면허증 함께 휴대, 90일 이상 체류는 현지 면허 권유.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 국가정보 · 토고공화국 (공관 현황·교민)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.mofa.go.kr/www/nation/m_3458/view.do?seq=183",
+    "desc": "주가나 대사관 겸임, 상대국은 주일본 대사관 겸임. 교민 63명(2023).",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "토고 정부 Voyage Togo · 여행 절차 (전자비자·출입국 신고)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://beta.voyage.gouv.tg/procedure-voyages",
+    "desc": "도착비자·급행비자 중단, 온라인 신청만 가능, 최소 6일 전 신청 권장. 탑승 때 신고·비자 증명서 제시.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "일본 외무성 · 주일 공관 목록 (토고 대사관 새 주소)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아시아",
+    "url": "https://www.mofa.go.jp/about/emb_cons/protocol/q-z.html",
+    "desc": "주일 토고 대사관(한국 겸임)이 2026.11.02 이타바시구로 이전. 전화 03-6421-1064.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 토고 여행 권고",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/togo",
+    "desc": "부르키나파소 국경 30km 안 모든 여행, 사바네스 나머지 지역은 필수 외 여행을 하지 말라고 권고(11.04 갱신, 12.22 유효).",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 토고 입국 요건",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/togo/entry-requirements",
+    "desc": "사전 비자 필수·도착비자 불가, 온라인 출입국 신고, 황열 접종 증명 필수(영국 여권 기준).",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 토고 안전과 치안",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/togo/safety-and-security",
+    "desc": "JNIM 테러·납치 위험, 로메 해변·시장 범죄, 촬영 금지 시설, 현금 중심 사회.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 토고 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/togo/health",
+    "desc": "구급차 8200. 의료 시설 열악, 중증은 해외 후송 필요 가능.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "프랑스 외교부 · 토고 안전 (사바네스 이동 허가)",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/togo/conseils-aux-voyageurs-securite",
+    "desc": "사바네스 비상사태 2027.03.13까지. 외국인 이동은 서면 허가 필요, 근무일 30일 전 신청.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "프랑스 외교부 · 토고 입국·체류",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/togo/conseils-aux-voyageurs-entree-sejour",
+    "desc": "급행비자 2024.04.12부터 중단, 90일 초과는 장기 비자와 체류증(프랑스 여권 기준).",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "프랑스 외교부 · 토고 보건",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/togo/conseils-aux-voyageurs-sante",
+    "desc": "황열 접종 의무, 건기 수막염 ACWY 등 권장 백신과 후송 보험 안내.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "CDC · 토고 여행자 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/togo",
+    "desc": "생후 9개월 이상 황열 접종 증명 필요, 말라리아 전 지역 예방약 권고, 개 광견병 흔함.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 TravelHealthPro · 토고",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://travelhealthpro.org.uk/countries/togo",
+    "desc": "황열 증명(9개월 초과), 2026년 2월 중부 백신 유래 폴리오 2형 1건 확인.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "미 국무부 · 2023 국제종교자유보고서 (토고)",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/togo/",
+    "desc": "종교단체 등록·예배 처소 허가 의무, 수수료 15만 CFA, 2013년부터 새 등록 신청 접수 중단.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "토고 정부 · 12.17 국무회의 (비영리단체법 재검토)",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://presidenceduconseil.gouv.tg/2026/12/17/les-grandes-decisions-du-conseil-des-ministres-du-17-decembre-2026/",
+    "desc": "단체·재단 전국 등록부, 감독 강화, 단계별 행정 제재를 담은 법안. 아직 확정된 법이 아님.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "토고 통신규제청 · 유심 가입자 신원 확인 대통령령 2024-071",
+    "cat": [
+      "통신·전력"
+    ],
+    "region": "아프리카",
+    "url": "https://arcep.tg/wp-content/uploads/2026/07/decret-2024-071-PR-du-26-decembre-2024-portant-identification-systematique-et-obligatoire-des-abonnes.pdf",
+    "desc": "외국인은 본인이 여행 문서·체류증·영사 카드 원본을 제시. 거주 외국인은 고유번호(NIU)도 필요.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "Swiss Bankers · 토고 현금 반입·반출 안내",
+    "cat": [
+      "후원·재정"
+    ],
+    "region": "아프리카",
+    "url": "https://www.swissbankers.ch/en/services/information/country-information/tgo/",
+    "desc": "100만 CFA프랑 이상 반입 신고, 증빙 없는 반출은 50만 CFA프랑까지. 토고 세관 원문은 미확인.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "ABWE · 토고 침례성서병원 (Hôpital Baptiste Biblique)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://abwe.org/hopital-baptiste-biblique-togo/",
+    "desc": "1985년 설립, 약 50병상. 이동 진료·간호 교육·지역 보건 전도.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "침례성서병원(HBB) 누리집 · 봉사 문의",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.hbbtogo.com/",
+    "desc": "토고 치코의 선교 병원. 봉사 문의 serve@hbbtogo.com.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "Samaritan's Purse · 토고 HBB 의료 봉사 조건",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.samaritanspurse.org/our-ministry/hospital-baptiste-biblique-togo/",
+    "desc": "가정의학·내과·소아과 최소 3주, 응급의학·신생아·약사 등 최소 4주.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "Hospital of Hope · 토고 망고 희망병원",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://hohmango.org/about-us/",
+    "desc": "2015년 진료 시작, 65병상. 사바네스 지역이라 여행 경고와 이동 허가를 먼저 확인.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "WHO 아프리카지역사무소 · 토고",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.afro.who.int/countries/togo",
+    "desc": "WHO 토고 사무소 소식과 보건 자료.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "UNICEF · 토고",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.unicef.org/togo/",
+    "desc": "아동 보건·교육·식수 위생 사업 소식.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "WFP · 토고",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아프리카",
+    "url": "https://www.wfp.org/countries/togo",
+    "desc": "식량 안보와 급식 사업 안내.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "ReliefWeb · 토고",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://reliefweb.int/country/tgo",
+    "desc": "토고 인도적 상황 보고서와 지도 모음.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "토고 보건부",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://sante.gouv.tg/",
+    "desc": "토고 보건부 공식 누리집.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "세계은행 PIP · 토고 국가 프로필",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://pip.worldbank.org/country-profiles/TGO",
+    "desc": "토고 빈곤율과 불평등 추이.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "Joshua Project · 토고 종족·종교 현황",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://joshuaproject.net/countries/TO",
+    "desc": "기독교 신자 45.2%·복음주의 11.1%. 선교 단체 추정.",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "Le Défenseur Info · 토고 북부 아동 사업 (UNICEF·WFP·KOICA)",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아프리카",
+    "url": "https://ledefenseurinfo.tg/nord-du-togo-un-programme-vital-pour-les-enfants/",
+    "desc": "사바네스·카라 지역 아동 보건·식수 위생 사업, 2029년까지(보도).",
+    "checked": "2026.12.23",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "The Star · 케냐 에볼라 종료 선언 앞둬 (2026.12.22)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.the-star.co.ke/news/2026-12-22-kenya-set-for-ebola-free-declaration-as-42-day-countdown-ends",
+    "desc": "42일 카운트다운이 12.23 끝나며 새 환자가 없으면 종료 선언 가능(보도).",
+    "checked": "2026.12.23",
     "new": true
   }
 ]
