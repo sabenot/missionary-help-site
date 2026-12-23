@@ -9922,7 +9922,7 @@
     "region": "아프리카",
     "url": "https://0404.go.kr/ntnSafetyInfo/5/detail",
     "desc": "전 지역 1단계(여행유의), 주세네갈 대사관 겸임, 2026.12.05 대선 관련 안전공지. 25호 후보 비교 근거.",
-    "checked": "2026.12.22",
+    "checked": "2026.12.24",
     "new": false
   },
   {
@@ -9934,7 +9934,7 @@
     "region": "아프리카",
     "url": "https://0404.go.kr/ntnSafetyInfo/289/detail",
     "desc": "3단계 지역 제외 2단계(여행자제), 북부 부르키나파소 접경(펜자리·W 국립공원) 3단계(출국권고), e-Visa, 주가나 대사관 겸임.",
-    "checked": "2026.12.22",
+    "checked": "2026.12.24",
     "new": false
   },
   {
@@ -10151,7 +10151,7 @@
     "url": "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048708/detail",
     "desc": "부르키나파소(와가두구·보보디울라소 제외)·니제르 전 지역 4단계, 코트디부아르 일부 상·하향, 캄보디아 시하누크빌시·바벳시 2단계 하향. 11개국·13개 지역 여행금지 기간 2027.07.31까지 연장.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10163,7 +10163,7 @@
     "url": "https://0404.go.kr/bbs/safetyNtc/47/detail2?ntnCd=296",
     "desc": "발급 뒤 1년 유효, 여권·비자·국내 면허증 함께 휴대, 90일 이상 체류는 현지 면허 권유.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10175,7 +10175,7 @@
     "url": "https://www.mofa.go.kr/www/nation/m_3458/view.do?seq=183",
     "desc": "주가나 대사관 겸임, 상대국은 주일본 대사관 겸임. 교민 63명(2023).",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10187,7 +10187,7 @@
     "url": "https://beta.voyage.gouv.tg/procedure-voyages",
     "desc": "도착비자·급행비자 중단, 온라인 신청만 가능, 최소 6일 전 신청 권장. 탑승 때 신고·비자 증명서 제시.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10199,7 +10199,7 @@
     "url": "https://www.mofa.go.jp/about/emb_cons/protocol/q-z.html",
     "desc": "주일 토고 대사관(한국 겸임)이 2026.11.02 이타바시구로 이전. 전화 03-6421-1064.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10211,7 +10211,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/togo",
     "desc": "부르키나파소 국경 30km 안 모든 여행, 사바네스 나머지 지역은 필수 외 여행을 하지 말라고 권고(11.04 갱신, 12.22 유효).",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10223,7 +10223,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/togo/entry-requirements",
     "desc": "사전 비자 필수·도착비자 불가, 온라인 출입국 신고, 황열 접종 증명 필수(영국 여권 기준).",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10235,7 +10235,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/togo/safety-and-security",
     "desc": "JNIM 테러·납치 위험, 로메 해변·시장 범죄, 촬영 금지 시설, 현금 중심 사회.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10247,7 +10247,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/togo/health",
     "desc": "구급차 8200. 의료 시설 열악, 중증은 해외 후송 필요 가능.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10259,7 +10259,7 @@
     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/togo/conseils-aux-voyageurs-securite",
     "desc": "사바네스 비상사태 2027.03.13까지. 외국인 이동은 서면 허가 필요, 근무일 30일 전 신청.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10271,7 +10271,7 @@
     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/togo/conseils-aux-voyageurs-entree-sejour",
     "desc": "급행비자 2024.04.12부터 중단, 90일 초과는 장기 비자와 체류증(프랑스 여권 기준).",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10283,7 +10283,7 @@
     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/togo/conseils-aux-voyageurs-sante",
     "desc": "황열 접종 의무, 건기 수막염 ACWY 등 권장 백신과 후송 보험 안내.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10295,7 +10295,7 @@
     "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/togo",
     "desc": "생후 9개월 이상 황열 접종 증명 필요, 말라리아 전 지역 예방약 권고, 개 광견병 흔함.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10307,7 +10307,7 @@
     "url": "https://travelhealthpro.org.uk/countries/togo",
     "desc": "황열 증명(9개월 초과), 2026년 2월 중부 백신 유래 폴리오 2형 1건 확인.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10319,7 +10319,7 @@
     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/togo/",
     "desc": "종교단체 등록·예배 처소 허가 의무, 수수료 15만 CFA, 2013년부터 새 등록 신청 접수 중단.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10331,7 +10331,7 @@
     "url": "https://presidenceduconseil.gouv.tg/2026/12/17/les-grandes-decisions-du-conseil-des-ministres-du-17-decembre-2026/",
     "desc": "단체·재단 전국 등록부, 감독 강화, 단계별 행정 제재를 담은 법안. 아직 확정된 법이 아님.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10343,7 +10343,7 @@
     "url": "https://arcep.tg/wp-content/uploads/2026/07/decret-2024-071-PR-du-26-decembre-2024-portant-identification-systematique-et-obligatoire-des-abonnes.pdf",
     "desc": "외국인은 본인이 여행 문서·체류증·영사 카드 원본을 제시. 거주 외국인은 고유번호(NIU)도 필요.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -10355,7 +10355,7 @@
     "url": "https://www.swissbankers.ch/en/services/information/country-information/tgo/",
     "desc": "100만 CFA프랑 이상 반입 신고, 증빙 없는 반출은 50만 CFA프랑까지. 토고 세관 원문은 미확인.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10367,7 +10367,7 @@
     "url": "https://abwe.org/hopital-baptiste-biblique-togo/",
     "desc": "1985년 설립, 약 50병상. 이동 진료·간호 교육·지역 보건 전도.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10379,7 +10379,7 @@
     "url": "https://www.hbbtogo.com/",
     "desc": "토고 치코의 선교 병원. 봉사 문의 serve@hbbtogo.com.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10391,7 +10391,7 @@
     "url": "https://www.samaritanspurse.org/our-ministry/hospital-baptiste-biblique-togo/",
     "desc": "가정의학·내과·소아과 최소 3주, 응급의학·신생아·약사 등 최소 4주.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10403,7 +10403,7 @@
     "url": "https://hohmango.org/about-us/",
     "desc": "2015년 진료 시작, 65병상. 사바네스 지역이라 여행 경고와 이동 허가를 먼저 확인.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10415,7 +10415,7 @@
     "url": "https://www.afro.who.int/countries/togo",
     "desc": "WHO 토고 사무소 소식과 보건 자료.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10427,7 +10427,7 @@
     "url": "https://www.unicef.org/togo/",
     "desc": "아동 보건·교육·식수 위생 사업 소식.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10439,7 +10439,7 @@
     "url": "https://www.wfp.org/countries/togo",
     "desc": "식량 안보와 급식 사업 안내.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10451,7 +10451,7 @@
     "url": "https://reliefweb.int/country/tgo",
     "desc": "토고 인도적 상황 보고서와 지도 모음.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10463,7 +10463,7 @@
     "url": "https://sante.gouv.tg/",
     "desc": "토고 보건부 공식 누리집.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10475,7 +10475,7 @@
     "url": "https://pip.worldbank.org/country-profiles/TGO",
     "desc": "토고 빈곤율과 불평등 추이.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -10487,7 +10487,7 @@
     "url": "https://joshuaproject.net/countries/TO",
     "desc": "기독교 신자 45.2%·복음주의 11.1%. 선교 단체 추정.",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -10499,7 +10499,7 @@
     "url": "https://ledefenseurinfo.tg/nord-du-togo-un-programme-vital-pour-les-enfants/",
     "desc": "사바네스·카라 지역 아동 보건·식수 위생 사업, 2029년까지(보도).",
     "checked": "2026.12.23",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -10511,6 +10511,414 @@
     "url": "https://www.the-star.co.ke/news/2026-12-22-kenya-set-for-ebola-free-declaration-as-42-day-countdown-ends",
     "desc": "42일 카운트다운이 12.23 끝나며 새 환자가 없으면 종료 선언 가능(보도).",
     "checked": "2026.12.23",
+    "new": false
+  },
+  {
+    "type": "official",
+    "title": "외교부 국가정보 · 베냉공화국 (공관 현황·교민)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.mofa.go.kr/www/nation/m_3458/view.do?seq=154",
+    "desc": "주가나 대사관 겸임, 상대국은 주중국 베냉 대사관이 한국을 겸임. 교민 32명(2025.06).",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 베냉 안전공지: 국제운전면허증 유의 사항 (2026.10.29)",
+    "cat": [
+      "이동·수송"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/bbs/safetyNtc/47/detail2?ntnCd=289",
+    "desc": "발급 뒤 1년 유효, 여권·비자·국내 면허증 함께 휴대, 90일 이상 체류는 현지 면허 권유.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "베냉 정부 전자비자 · 자주 묻는 질문",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://evisa.bj/foire-aux-questions",
+    "desc": "입국 7일 전까지 신청 권장, 90일보다 일찍은 불가, 처리 1~96시간, 수정·환불 불가.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "베냉 정부 · 국경 황열 접종 증명서 확인 중단 (2026.09.16)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://evisa.bj/articles/controle-du-carnet-de-vaccination-fievre-jaune-aux-points-dentree-du-benin/0225cd59-9365-4534-94ee-c1e3cdc996c7",
+    "desc": "공항·항구·육로에서 접종 증명서를 확인하지 않음. 접종 권고는 유지. 영국·CDC 안내의 ‘필수’ 표기와 다름.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "베냉 정부사무처 · 비자·체류증 대통령령 2026-049",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://sgg.gouv.bj/doc/decret-2026-049/",
+    "desc": "2026.03.04 비자와 체류증 발급 조건 대통령령 원문 내려받기.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "Bénin Web TV · 베냉 새 비자·체류증 제도 해설 (2026.04.03)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://beninwebtv.bj/visas-et-cartes-de-resident-au-benin-un-nouveau-cadre-pour-encadrer-lentree-et-le-sejour-des-etrangers/",
+    "desc": "관광 90일·직업 12개월, 합쳐 90일 넘으면 외국인 신원 확인 증명서 필요.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "베냉 공공서비스 포털 · 외국인 체류증",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.service-public.bj/public/services/service/PS00409",
+    "desc": "일반 체류증 3년, 서아프리카경제공동체 밖 국민 25만 CFA프랑, 약 45일.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "베냉 정부 · 외국 단체 활동 허가 신청",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://catis.xroad.bj/publicservices/PS01516",
+    "desc": "외국 협회·재단·NGO는 활동 전 허가 필요. 임시 허가 90일 또는 상시 허가.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "La Nation · 베냉에서 교회를 세울 때 법 규정 (2026.12.10)",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://lanation.bj/droits-et-devoirs/ouverture-des-eglises-au-benin-ce-que-prevoit-la-loi",
+    "desc": "2025년 협회법에 따른 등록 신고, 예배당 건축 허가, 낮 1~3시·밤 10시~아침 7시 소음 금지.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "미 국무부 · 2023 종교자유 보고서: 베냉",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/benin/",
+    "desc": "기독교 48.5%·이슬람 27.7%·보둔 11.6%(2013 총조사). 종교단체 등록 의무.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "Joshua Project · 베냉 종족·종교 현황",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://joshuaproject.net/countries/BN",
+    "desc": "62개 종족 중 미전도 11개(인구 18.4%). 선교 단체 추정.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 베냉 여행 권고",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/benin",
+    "desc": "북부 국립공원·부르키나파소 국경 5km 방문 금지, 알리보리·아타코라 필수 목적 외 자제.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 베냉 입국 요건",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/benin/entry-requirements",
+    "desc": "전자비자 영업일 4일 전 신청, 토고·가나·나이지리아 비자는 출발 전에.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 베냉 안전과 치안",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/benin/safety-and-security",
+    "desc": "납치·테러, 시위, 도로와 해변 안전 안내.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 베냉 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/benin/health",
+    "desc": "의료 시설 열악, 중증은 해외 후송 필요.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "프랑스 외교부 · 베냉 안전",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/benin/conseils-aux-voyageurs-securite",
+    "desc": "탕귀에타·나티팅구 등 아타코라 중심부 납치 위험, 코토누 밤길 주의 구역.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "프랑스 외교부 · 베냉 입국·체류",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/benin/conseils-aux-voyageurs-entree-sejour",
+    "desc": "전자비자, 귀국 항공권, 의약품 반입 안내.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "호주 정부 · 베냉 여행 권고",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://www.smartraveller.gov.au/destinations/africa/benin",
+    "desc": "아타코라·알리보리·보르구주 전체 방문 금지 권고(2026.12.15 갱신).",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "벨기에·프랑스 난민 심사 기관 · 베냉 치안 보고서 (2026.06.25)",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://www.ecoi.net/en/file/local/2141520/rapport_commun_cedoca_didr_benin_situation_securitaire_20260625.pdf",
+    "desc": "2024.01~2026.03 북부 무장 공격 피해와 2025.12.07 쿠데타 시도 정리(프랑스어 PDF).",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "CDC · 베냉 여행자 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/benin",
+    "desc": "말라리아 전 지역, 황열·폴리오·수막염 백신 안내.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 TravelHealthPro · 베냉",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://travelhealthpro.org.uk/country/27/benin",
+    "desc": "황열 위험 지역, 변이 폴리오 2형, 수막염 벨트 안내.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "WHO 아프리카 · 베냉 폴리오 백신 신뢰 회복 (2026.10.16)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.afro.who.int/countries/benin/news/restoring-trust-vaccination-benin",
+    "desc": "2025.10 동가주 변이 폴리오 2형 3건과 대응 접종.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "칼라비 국제병원(CHIC) · 문의 안내",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://chichopital.bj/pages/foire-aux-questions?slug=foire-aux-questions",
+    "desc": "2025년 문을 연 434병상 공공병원. 대표 01 21 40 01 00.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주베냉 프랑스 대사관 · 긴급 연락처",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://bj.diplomatie.gouv.fr/en-cas-durgence",
+    "desc": "경찰 117·소방 118·구급차 112, 코토누 병원 번호.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "베냉 통신규제청 · 전화번호 10자리 변경",
+    "cat": [
+      "통신·전력"
+    ],
+    "region": "아프리카",
+    "url": "https://arcep.bj/a-partir-de-30-novembre-2024-les-numeros-de-telephone-au-benin-passent-de-08-a-10-chiffres/",
+    "desc": "2024.11.30부터 옛 8자리 번호 앞에 01을 붙임.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "MTN 베냉 · 유심 구매 서류",
+    "cat": [
+      "통신·전력"
+    ],
+    "region": "아프리카",
+    "url": "https://www.mtn.bj/helppersonal/sim-card-and-identification/",
+    "desc": "신분증(여권 가능)과 국가 신원 번호(NPI) 필요.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "AIDF · 베냉 현금 신고 온라인 전환 (2026.12.02)",
+    "cat": [
+      "후원·재정"
+    ],
+    "region": "아프리카",
+    "url": "https://aidfdouaniers.org/benin-nouvelle-procedure-de-declaration-des-especes-transportees-par-les-voyageurs/",
+    "desc": "통화동맹 밖 500만, 동맹 안 1,000만 CFA프랑 이상 신고. 5일 안에 세관 확인.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "SIM UK · 베냉 사역과 지원 자리",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://sim.co.uk/ministry-locations/benin/",
+    "desc": "HIV 가족 사역 Alafia, 어린이·청년 사역 등 지원 자리 안내.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "SIM · 베냉·토고 팀 소개",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://www.sim.org/locations/togo/",
+    "desc": "베냉과 토고를 한 팀으로 섬기는 사역 소개.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "베냉 복음주의교회연합(UEEB)",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://www.ueeb.org/ueeb.html",
+    "desc": "1978년 SIM 선교로 시작된 베냉 교단 누리집(프랑스어).",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "Médecins Sans Vacances · 벰베레케 복음병원 소아과 지원",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://azv.be/fr/actualite/benin-pediatrie-bemebreke",
+    "desc": "보르구주 선교 병원의 소아과 교육 지원. 방문 자제 권고 지역에 있음.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "중국 외교부 · 주중 베냉 대사관 연락처",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.fmprc.gov.cn/web/lbfw_673061/wgzhslgjgxx/201704/t20170425_7562687.shtml",
+    "desc": "한국을 겸임하는 베이징 베냉 대사관 전화와 주소.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "케냐 보건부 · 에볼라 유행 종료 선언 (2026.12.23)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak",
+    "desc": "42일 동안 새 환자 없음. 확진 9명·사망 2명. 90일 동안 강화 감시.",
+    "checked": "2026.12.24",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "ECDC · 에볼라 상황 (2026.12.23)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23",
+    "desc": "DR콩고 확진 13,759명·사망 6,917명(12.21 자료).",
+    "checked": "2026.12.24",
     "new": true
   }
 ]
