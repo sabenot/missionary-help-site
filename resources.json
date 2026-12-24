@@ -9490,7 +9490,7 @@
     "region": "아시아",
     "url": "https://0404.go.kr/ntnSafetyInfo/36/detail",
     "desc": "4단계 지역 제외 1단계(여행유의), 골든트라이앵글 경제특구 4단계(여행금지). 일반여권 30일 무비자. 24호 아시아 후보 비교 근거.",
-    "checked": "2026.12.21",
+    "checked": "2026.12.25",
     "new": false
   },
   {
@@ -10523,7 +10523,7 @@
     "url": "https://www.mofa.go.kr/www/nation/m_3458/view.do?seq=154",
     "desc": "주가나 대사관 겸임, 상대국은 주중국 베냉 대사관이 한국을 겸임. 교민 32명(2025.06).",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10535,7 +10535,7 @@
     "url": "https://0404.go.kr/bbs/safetyNtc/47/detail2?ntnCd=289",
     "desc": "발급 뒤 1년 유효, 여권·비자·국내 면허증 함께 휴대, 90일 이상 체류는 현지 면허 권유.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10547,7 +10547,7 @@
     "url": "https://evisa.bj/foire-aux-questions",
     "desc": "입국 7일 전까지 신청 권장, 90일보다 일찍은 불가, 처리 1~96시간, 수정·환불 불가.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10559,7 +10559,7 @@
     "url": "https://evisa.bj/articles/controle-du-carnet-de-vaccination-fievre-jaune-aux-points-dentree-du-benin/0225cd59-9365-4534-94ee-c1e3cdc996c7",
     "desc": "공항·항구·육로에서 접종 증명서를 확인하지 않음. 접종 권고는 유지. 영국·CDC 안내의 ‘필수’ 표기와 다름.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10571,7 +10571,7 @@
     "url": "https://sgg.gouv.bj/doc/decret-2026-049/",
     "desc": "2026.03.04 비자와 체류증 발급 조건 대통령령 원문 내려받기.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -10583,7 +10583,7 @@
     "url": "https://beninwebtv.bj/visas-et-cartes-de-resident-au-benin-un-nouveau-cadre-pour-encadrer-lentree-et-le-sejour-des-etrangers/",
     "desc": "관광 90일·직업 12개월, 합쳐 90일 넘으면 외국인 신원 확인 증명서 필요.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10595,7 +10595,7 @@
     "url": "https://www.service-public.bj/public/services/service/PS00409",
     "desc": "일반 체류증 3년, 서아프리카경제공동체 밖 국민 25만 CFA프랑, 약 45일.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10607,7 +10607,7 @@
     "url": "https://catis.xroad.bj/publicservices/PS01516",
     "desc": "외국 협회·재단·NGO는 활동 전 허가 필요. 임시 허가 90일 또는 상시 허가.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -10619,7 +10619,7 @@
     "url": "https://lanation.bj/droits-et-devoirs/ouverture-des-eglises-au-benin-ce-que-prevoit-la-loi",
     "desc": "2025년 협회법에 따른 등록 신고, 예배당 건축 허가, 낮 1~3시·밤 10시~아침 7시 소음 금지.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10631,7 +10631,7 @@
     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/benin/",
     "desc": "기독교 48.5%·이슬람 27.7%·보둔 11.6%(2013 총조사). 종교단체 등록 의무.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -10643,7 +10643,7 @@
     "url": "https://joshuaproject.net/countries/BN",
     "desc": "62개 종족 중 미전도 11개(인구 18.4%). 선교 단체 추정.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10655,7 +10655,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/benin",
     "desc": "북부 국립공원·부르키나파소 국경 5km 방문 금지, 알리보리·아타코라 필수 목적 외 자제.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10667,7 +10667,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/benin/entry-requirements",
     "desc": "전자비자 영업일 4일 전 신청, 토고·가나·나이지리아 비자는 출발 전에.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10679,7 +10679,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/benin/safety-and-security",
     "desc": "납치·테러, 시위, 도로와 해변 안전 안내.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10691,7 +10691,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/benin/health",
     "desc": "의료 시설 열악, 중증은 해외 후송 필요.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10703,7 +10703,7 @@
     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/benin/conseils-aux-voyageurs-securite",
     "desc": "탕귀에타·나티팅구 등 아타코라 중심부 납치 위험, 코토누 밤길 주의 구역.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10715,7 +10715,7 @@
     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/benin/conseils-aux-voyageurs-entree-sejour",
     "desc": "전자비자, 귀국 항공권, 의약품 반입 안내.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10727,7 +10727,7 @@
     "url": "https://www.smartraveller.gov.au/destinations/africa/benin",
     "desc": "아타코라·알리보리·보르구주 전체 방문 금지 권고(2026.12.15 갱신).",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10739,7 +10739,7 @@
     "url": "https://www.ecoi.net/en/file/local/2141520/rapport_commun_cedoca_didr_benin_situation_securitaire_20260625.pdf",
     "desc": "2024.01~2026.03 북부 무장 공격 피해와 2025.12.07 쿠데타 시도 정리(프랑스어 PDF).",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10751,7 +10751,7 @@
     "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/benin",
     "desc": "말라리아 전 지역, 황열·폴리오·수막염 백신 안내.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10763,7 +10763,7 @@
     "url": "https://travelhealthpro.org.uk/country/27/benin",
     "desc": "황열 위험 지역, 변이 폴리오 2형, 수막염 벨트 안내.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10775,7 +10775,7 @@
     "url": "https://www.afro.who.int/countries/benin/news/restoring-trust-vaccination-benin",
     "desc": "2025.10 동가주 변이 폴리오 2형 3건과 대응 접종.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10787,7 +10787,7 @@
     "url": "https://chichopital.bj/pages/foire-aux-questions?slug=foire-aux-questions",
     "desc": "2025년 문을 연 434병상 공공병원. 대표 01 21 40 01 00.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10799,7 +10799,7 @@
     "url": "https://bj.diplomatie.gouv.fr/en-cas-durgence",
     "desc": "경찰 117·소방 118·구급차 112, 코토누 병원 번호.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10811,7 +10811,7 @@
     "url": "https://arcep.bj/a-partir-de-30-novembre-2024-les-numeros-de-telephone-au-benin-passent-de-08-a-10-chiffres/",
     "desc": "2024.11.30부터 옛 8자리 번호 앞에 01을 붙임.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -10823,7 +10823,7 @@
     "url": "https://www.mtn.bj/helppersonal/sim-card-and-identification/",
     "desc": "신분증(여권 가능)과 국가 신원 번호(NPI) 필요.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -10835,7 +10835,7 @@
     "url": "https://aidfdouaniers.org/benin-nouvelle-procedure-de-declaration-des-especes-transportees-par-les-voyageurs/",
     "desc": "통화동맹 밖 500만, 동맹 안 1,000만 CFA프랑 이상 신고. 5일 안에 세관 확인.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -10847,7 +10847,7 @@
     "url": "https://sim.co.uk/ministry-locations/benin/",
     "desc": "HIV 가족 사역 Alafia, 어린이·청년 사역 등 지원 자리 안내.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -10859,7 +10859,7 @@
     "url": "https://www.sim.org/locations/togo/",
     "desc": "베냉과 토고를 한 팀으로 섬기는 사역 소개.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -10871,7 +10871,7 @@
     "url": "https://www.ueeb.org/ueeb.html",
     "desc": "1978년 SIM 선교로 시작된 베냉 교단 누리집(프랑스어).",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -10883,7 +10883,7 @@
     "url": "https://azv.be/fr/actualite/benin-pediatrie-bemebreke",
     "desc": "보르구주 선교 병원의 소아과 교육 지원. 방문 자제 권고 지역에 있음.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10895,7 +10895,7 @@
     "url": "https://www.fmprc.gov.cn/web/lbfw_673061/wgzhslgjgxx/201704/t20170425_7562687.shtml",
     "desc": "한국을 겸임하는 베이징 베냉 대사관 전화와 주소.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10907,7 +10907,7 @@
     "url": "https://www.health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak",
     "desc": "42일 동안 새 환자 없음. 확진 9명·사망 2명. 90일 동안 강화 감시.",
     "checked": "2026.12.24",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -10919,6 +10919,426 @@
     "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23",
     "desc": "DR콩고 확진 13,759명·사망 6,917명(12.21 자료).",
     "checked": "2026.12.24",
+    "new": false
+  },
+  {
+    "type": "official",
+    "title": "질병관리청 · 2027년 1분기 (중점)검역관리지역 (2026.12.24 게시, 2027.01.01 시행)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "전 세계",
+    "url": "https://www.kdca.go.kr/bbs/kdca/50/313949/artclView.do",
+    "desc": "에볼라 중점 아프리카 16개국(소말리아·수단·지부티 추가, 케냐 유지). 마다가스카르·캄보디아는 중점에서 빠짐.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 라오스 뎅기열 주의 공지 (2026.12.24)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아시아",
+    "url": "https://0404.go.kr/bbs/safetyNtc/1337717/detail2?ntnCd=36",
+    "desc": "모기 예방과 의심 증상 때 피할 해열제, 귀국 공항 무료 신속검사 안내.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 라오스 체류 허가 수수료 변경 (2026.11.05)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아시아",
+    "url": "https://0404.go.kr/bbs/safetyNtc/1337714/detail2?ntnCd=36",
+    "desc": "체류 등록 3개월 40달러, 체류 카드 6개월 80달러·1년 160달러, 복수비자 별도.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 라오스 전자담배 전면 금지 (2026.10.23)",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아시아",
+    "url": "https://0404.go.kr/bbs/safetyNtc/1337713/detail2?ntnCd=36",
+    "desc": "소지·사용 벌금 50만~150만 낍, 반입은 징역 가능.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 라오스 인근 국가발 입국 심사 강화 (2026.10.02)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아시아",
+    "url": "https://0404.go.kr/bbs/safetyNtc/1337712/detail2?ntnCd=36",
+    "desc": "숙소 예약증·일정표·왕복표·현금 경비 준비, 소명 부족 시 입국·발권 거부 가능.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주라오스 대사관 · 디지털 입출국 카드(LDIF) 안내",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아시아",
+    "url": "https://www.mofa.go.kr/la-ko/brd/m_1871/view.do?seq=1344034",
+    "desc": "공항 세 곳과 우정의 다리 1번 입출국 때 온라인 사전 등록.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "라오스 이민국 · 디지털 입출국 카드(LDIF)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아시아",
+    "url": "https://immigration.gov.la/en/news-detail/submit-arrival-or-departure-digital-card",
+    "desc": "입국·출국 전 3일 안에 등록하고 QR을 받는 공식 안내.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "라오스 정부 · 전자비자(eVisa)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아시아",
+    "url": "https://laoevisa.gov.la/",
+    "desc": "관광비자만 발급. 봉사·취업 비자는 별도.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 라오스 여행 안내 입국 조건",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아시아",
+    "url": "https://www.gov.uk/foreign-travel-advice/laos/entry-requirements",
+    "desc": "LDIF, 여권 조건, 초과 체류 벌칙.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 라오스 안전",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아시아",
+    "url": "https://www.gov.uk/foreign-travel-advice/laos/safety-and-security",
+    "desc": "메탄올 술, 날치기, 오토바이 대여, 불발탄 주의.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 라오스 의료",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아시아",
+    "url": "https://www.gov.uk/foreign-travel-advice/laos/health",
+    "desc": "탄저·뎅기열·의료 수준·구급차 번호와 가짜 구급차 주의.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "캐나다 정부 · 라오스 여행 안내",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아시아",
+    "url": "https://travel.gc.ca/destinations/laos",
+    "desc": "싸이솜분·보깨오 국경 위험, 전도·종교 자료 배포가 불법임을 명시.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "미 국무부 · 2023 라오스 종교자유 보고서",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아시아",
+    "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/laos/",
+    "desc": "시행령 315호, 연간 활동 계획 승인, 외국인 전도 제한.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "오픈도어 영국 · 라오스 북부 성도 구금 (2026.06)",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아시아",
+    "url": "https://www.opendoorsuk.org/news/latest-news/laos-six-believers-detained/",
+    "desc": "2025년 12월 10명 체포, 6명 구금 지속.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "오픈도어 · 2026 세계 기독교 박해지수 라오스 (28위)",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아시아",
+    "url": "https://www.opendoorsuk.org/persecution/world-watch-list/laos/",
+    "desc": "라오스 교회의 상황과 기도 제목.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "RFA · 라오복음교회 법과 예배 허가 (2020.09.21)",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아시아",
+    "url": "https://www.rfa.org/english/news/laos/law-09212020171649.html",
+    "desc": "라오스 기독교인의 전국 예배 허용과 지방의 이행 문제.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "Laotian Times · 국제 NGO 모금 금지·관리비 30% 상한 (2026.12.08)",
+    "cat": [
+      "후원·재정"
+    ],
+    "region": "아시아",
+    "url": "https://laotiantimes.com/2026/12/08/laos-bans-ingo-fundraising-caps-administrative-costs-at-30-percent/",
+    "desc": "시행령 126호(2026.07.15 시행) 주요 내용.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "Rajah & Tann · 라오스 국제 NGO 시행령 해설",
+    "cat": [
+      "후원·재정"
+    ],
+    "region": "아시아",
+    "url": "https://www.rajahtannasia.com/viewpoints/ingos-regulations-amended/",
+    "desc": "운영 허가 2년, 현지 단체 지원 사전 승인, 직원 비자 E-B2.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "TravelHealthPro(영국) · 라오스 예방접종",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아시아",
+    "url": "https://travelhealthpro.org.uk/countries/laos",
+    "desc": "4주 이상 체류 때 출국 시 폴리오 접종 증명, 일본뇌염·광견병 등.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "MalariaWorld · 라오스 말라리아 269명으로 감소 (2026.06.10)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아시아",
+    "url": "https://www.malariaworld.org/news/laos-nears-malaria-elimination-as-indigenous-cases-fall-to-269",
+    "desc": "2025년 국내 발생 269명, 2016년 15,497명.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "WHO · 세계 말라리아 보고서 2026",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "전 세계",
+    "url": "https://www.who.int/publications/i/item/9789240127111",
+    "desc": "나라별 말라리아 최신 추이.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "ECDC · 전 세계 뎅기열 현황 (2026.12.11)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "전 세계",
+    "url": "https://www.ecdc.europa.eu/en/public-health-events/2017-eip-00005/2026-12-11",
+    "desc": "라오스 2026년 누적 6,864명 등 나라별 수치.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "VDB Loi · 라오스 현금 반출입 기준 변경 (2026.03.26)",
+    "cat": [
+      "후원·재정"
+    ],
+    "region": "아시아",
+    "url": "https://vdb-loi.com/laos_publication/the-bol-updates-its-regulations-on-carrying-cash-into-and-out-of-the-lao-pdr/",
+    "desc": "중앙은행 결정으로 신고 기준 미화 1만 달러.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "Tilleke & Gibbins · 라오스 외화 사용 규정 (2025.02.19)",
+    "cat": [
+      "후원·재정"
+    ],
+    "region": "아시아",
+    "url": "https://www.tilleke.com/insights/new-regulations-on-foreign-currency-in-laos",
+    "desc": "국내 결제는 원칙적으로 낍.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "머니온라인(머니그램) · 라오스 송금 안내",
+    "cat": [
+      "후원·재정"
+    ],
+    "region": "아시아",
+    "url": "https://moneyonline.kr/remit/help/detail/laos",
+    "desc": "건당 5천 달러, 연 5만 달러 한도와 현지 은행.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "InternetLaos · 라오스 통신사 요금 비교 (2026.08.31)",
+    "cat": [
+      "통신·전력"
+    ],
+    "region": "아시아",
+    "url": "https://www.internetlaos.com/2026/08/internet-providers-in-laos-compared-2026",
+    "desc": "유니텔·라오텔레콤·ETL 선불 요금과 eSIM.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "AMRO · 라오스 연료 수입 의존 (2026.12.16)",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아시아",
+    "url": "https://www.amro-asia.org/power-exporter-fuel-importer-lao-pdrs-energy-security-challenge/",
+    "desc": "기름의 약 97%를 태국에서 수입하는 구조와 위험.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "Laotian Times · ADB 긴급 대출과 연료난 (2026.12.22)",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아시아",
+    "url": "https://laotiantimes.com/2026/12/22/adb-proposes-emergency-loan-to-help-laos-cut-reliance-on-imported-fuel/",
+    "desc": "2026년 3월 주유소 1,000곳 이상 휴업, 물가 상황.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "지뢰·집속탄 모니터 · 라오스 피해 현황",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아시아",
+    "url": "https://www.the-monitor.org/country-profile/lao-pdr/impact",
+    "desc": "확인된 위험 구역 약 1,500㎢(2024년 말).",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "Friends Without a Border · 라오 프렌즈 어린이병원 의료 봉사",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아시아",
+    "url": "https://www.fwab.org/work-volunteer",
+    "desc": "의료 전문가 봉사 자격과 신청 안내.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "월드비전 라오스",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아시아",
+    "url": "https://www.wvi.org/Laos",
+    "desc": "영양·교육·아동 보호 사업과 사업 지역.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "뉴시스 · 코이카 불발탄 회의 (2026.12.20)",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아시아",
+    "url": "https://www.newsis.com/view/NISX20261220_0003916523",
+    "desc": "한국의 라오스 불발탄 대응 지원.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주한 라오스 대사관 · 연락처와 비자 접수",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아시아",
+    "url": "https://laoembassyseoul.wixsite.com/seoul/contact",
+    "desc": "서울 용산구, 비자 접수 시간과 이메일.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주라오스 대한민국 대사관 · 주소와 연락처",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아시아",
+    "url": "https://www.mofa.go.kr/la-ko/wpge/m_1858/contents.do",
+    "desc": "긴급 24시간 번호와 민원 시간.",
+    "checked": "2026.12.25",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "WTO · 라오스 최빈개도국 졸업 뒤 무역 지원 (2026.11.30)",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아시아",
+    "url": "https://www.wto.org/english/news_e/news26_e/devel_30nov26_572_e.htm",
+    "desc": "최빈개도국 43개국, 3년 전환 기간.",
+    "checked": "2026.12.25",
     "new": true
   }
 ]
