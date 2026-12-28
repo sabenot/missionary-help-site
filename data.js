@@ -11351,7 +11351,7 @@ window.RESOURCES=[
     "url": "https://gid.gov.gm/visa/",
     "desc": "한국은 ‘입국 허가서(Clearance)만 필요한 나라’ 목록. 단기 방문 최대 90일, 취업 목적 제외.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11363,7 +11363,7 @@ window.RESOURCES=[
     "url": "https://gid.gov.gm/entry-requirements/",
     "desc": "입국 허가서, 공항 보안료 1,000달라시. 도착 72시간 이내 PCR 문구가 남아 있어 현재 적용 여부 미확인.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11375,7 +11375,7 @@ window.RESOURCES=[
     "url": "https://gid.gov.gm/residential-permit/",
     "desc": "허가 A는 취업 없이 머무는 경우(선교 예시 포함), 허가 B는 거주·취업. ECOWAS 밖 국민 A 5,700·B 7,700달라시.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11387,7 +11387,7 @@ window.RESOURCES=[
     "url": "https://gid.gov.gm/expatriate-quota-2/",
     "desc": "외국인 고용 할당 신청 서류. ECOWAS 밖 수수료는 숫자와 글 표기가 달라 미확정.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11399,7 +11399,7 @@ window.RESOURCES=[
     "url": "https://gambiaembassy.eu/faqs/",
     "desc": "초청인이 신청, 3,000달라시, 최소 7일 전. 등록 자선단체 예외. 처방약 반입 서류.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11411,7 +11411,7 @@ window.RESOURCES=[
     "url": "http://www.gambiaembassychina.com/Index/lists/catid/29.html",
     "desc": "외교부 안내상 한국 겸임 공관. 여권 6개월, 본인 제출, 황열 카드, 초청장, 일반 14근무일.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11424,7 +11424,7 @@ window.RESOURCES=[
     "url": "https://gambia.gov.gm/entry-requirement/",
     "desc": "모든 방문자에게 황열 접종 카드 요구라고 적어 다른 안내와 상충. 면세 반입 한도.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11436,7 +11436,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/the-gambia",
     "desc": "12.8 갱신 때 대선 안내 삭제. 여행보험·지원 안내.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11448,7 +11448,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/the-gambia/entry-requirements",
     "desc": "영국 국민 비자 없이 28일. 공항 보안료 20달러. 황열 위험국에서 오면 증명서.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11460,7 +11460,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/the-gambia/health",
     "desc": "의료 시설 매우 제한, 후송 비용 큼. 코데인·디아제팜 등 일부 약 금지.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11472,7 +11472,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/the-gambia/safety-and-security",
     "desc": "현금 경제, ATM 부족, 검문소, 반줄–바라 페리 안전, 정전 대비.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11484,7 +11484,7 @@ window.RESOURCES=[
     "url": "https://travelhealthpro.org.uk/country/86/gambia",
     "desc": "전 지역 황열 위험, 말라리아 위험 높음, 뇌수막염 벨트, 뎅기열·광견병.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11496,7 +11496,7 @@ window.RESOURCES=[
     "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/the-gambia",
     "desc": "말라리아 전 지역, 예방약 권고. 건기 뇌수막염 벨트. 황열 접종 권고.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11509,7 +11509,7 @@ window.RESOURCES=[
     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/gambia",
     "desc": "무슬림 약 96.4%, 기독교 약 3.5%. 사회 서비스 신앙단체는 NGO 등록 필요.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11521,7 +11521,7 @@ window.RESOURCES=[
     "url": "https://www.gra.gm/custom-faqs",
     "desc": "1만 달러 또는 상당액 초과 외화는 신고.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11533,7 +11533,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/safetyNtc/38/detail2?ntnCd=5",
     "desc": "선거 전후 집회·검문·통신 차단 대비, 비상용품 준비.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11545,7 +11545,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/safetyNtc/37/detail2?ntnCd=5",
     "desc": "정전 항의 시위 추가 발생에 따른 유의 안내.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11558,7 +11558,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/safetyNtc/36/detail2?ntnCd=5",
     "desc": "9.7~9.8 반줄 일대 시위, 6월 이후 순환 정전. 근무시간 외 긴급 +221-77-639-51-09.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -11570,7 +11570,7 @@ window.RESOURCES=[
     "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
     "desc": "바로우 대통령 39.3%, 다르보 후보 34.5%. 생활비·전력 불안이 쟁점.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11582,7 +11582,7 @@ window.RESOURCES=[
     "url": "https://joshuaproject.net/countries/GA",
     "desc": "종족 26개, 미전도 종족 14개(53.8%), 기독교 3.5%, 복음주의 0.9%.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11594,7 +11594,7 @@ window.RESOURCES=[
     "url": "https://www.oikoumene.org/organization/the-gambia-christian-council",
     "desc": "1965년 설립. 성공회·감리교·가톨릭 회원, 침례교 연합·YMCA·YWCA·YWAM 준회원.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -11606,7 +11606,7 @@ window.RESOURCES=[
     "url": "https://gambiadaily.gov.gm/ngo-affairs-agency-consolidates-regional-reports-to-strengthen-ngo-compliance-accountability/",
     "desc": "NGO 담당 기관이 등록 NGO를 감독. 국토·지방정부·종교부 소속.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11618,7 +11618,7 @@ window.RESOURCES=[
     "url": "https://efsth.gm/contact",
     "desc": "반줄, +220 4224750, 응급실 24시간.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11630,7 +11630,7 @@ window.RESOURCES=[
     "url": "https://moh.gov.gm/",
     "desc": "보건부 조직, 예방접종·말라리아 담당 부서, 지역 보건국 안내.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11642,7 +11642,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/government/publications/list-of-medical-practitioners-and-facilities/list-of-medical-practitioners-and-facilities-in-the-gambia",
     "desc": "영국 정부가 정리한 감비아 의료기관 목록.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11654,7 +11654,7 @@ window.RESOURCES=[
     "url": "https://www.afro.who.int/countries/gambia",
     "desc": "WHO 감비아 국가 페이지와 보건 소식.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11667,7 +11667,7 @@ window.RESOURCES=[
     "url": "https://www.unicef.org/gambia/",
     "desc": "아동 보건·영양·교육 사업과 소식.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11679,7 +11679,7 @@ window.RESOURCES=[
     "url": "https://www.wfp.org/countries/gambia",
     "desc": "식량 지원과 학교 급식 등 현지 사업.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11691,7 +11691,7 @@ window.RESOURCES=[
     "url": "https://reliefweb.int/country/gmb",
     "desc": "감비아 인도적 상황 보고서 모음.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11703,7 +11703,7 @@ window.RESOURCES=[
     "url": "https://www.pura.gm/",
     "desc": "이동통신·인터넷·전기·수도 규제 정보.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11715,7 +11715,7 @@ window.RESOURCES=[
     "url": "https://overseas.mofa.go.kr/sn-ko/index.do",
     "desc": "감비아 겸임 공관 누리집. 공지와 연락처.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11727,7 +11727,7 @@ window.RESOURCES=[
     "url": "https://documents.worldbank.org/curated/en/099327004212589139/txt/IDU-ef70207a-acc6-421a-81be-c92ebba3c605.txt",
     "desc": "하루 3달러 39.3%(2018), 4.20달러 53.7%, 국가 빈곤선 32.3%. 29호 비교 후보.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11739,7 +11739,7 @@ window.RESOURCES=[
     "url": "https://documents.worldbank.org/curated/en/099544104222525032/text/IDU-74b2dfad-3461-4dac-9c62-2a2c4b3fdfe2.txt",
     "desc": "하루 3달러 49.2%(2019), 4.20달러 64.6%, 국가 빈곤선 38.3%. 29호 비교 후보.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11751,7 +11751,7 @@ window.RESOURCES=[
     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
     "desc": "12.15 기준 확진 13,392명·사망 6,710명, 8개 주.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11763,7 +11763,7 @@ window.RESOURCES=[
     "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
     "desc": "2026년 1월 이후 10개국 확진 164명, 사망 최소 43명. 감비아는 목록에 없음.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -11775,7 +11775,7 @@ window.RESOURCES=[
     "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
     "desc": "콩고 보건부: 확진 14,001명, 사망 7,066명.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11787,7 +11787,7 @@ window.RESOURCES=[
     "url": "https://www.cbm.org/",
     "desc": "눈·귀 치료와 장애 포용 사업. 케냐·나이지리아 등 아프리카 사업 소식.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11799,7 +11799,7 @@ window.RESOURCES=[
     "url": "https://www.tearfund.org/",
     "desc": "현지 교회와 함께하는 구호·개발. 에볼라 위기 모금 안내.",
     "checked": "2026.12.28",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -11811,6 +11811,430 @@ window.RESOURCES=[
     "url": "http://www.kscoramdeo.com/news/articleView.html?idxno=30873",
     "desc": "해외선교비 증여세 관련 안내 재게재. 재정경제부와 협상 중이며 결정되지 않은 부분이 많다고 밝힘.",
     "checked": "2026.12.28",
+    "new": false
+  },
+  {
+    "type": "official",
+    "title": "ADRA International · 제칠일안식일예수재림교회 구호·개발 기관",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아프리카",
+    "url": "https://www.adra.org/",
+    "desc": "제칠일안식일예수재림교회의 인도주의 기관. 보건·교육·생계·긴급구호 사업을 안내.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "Catholic Relief Services(CRS) · 가톨릭 구호·개발",
+    "cat": [
+      "물자·생활 기반",
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.crs.org/",
+    "desc": "미국 가톨릭 구호단체. 사업 국가 목록에 앙골라·베냉·부룬디·중앙아프리카공화국 등 아프리카 여러 나라가 있음.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "루터교세계연맹(LWF) · 교회 연합과 세계봉사(World Service)",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아프리카",
+    "url": "https://www.lutheranworld.org/",
+    "desc": "루터교 교회 연합. 아프리카 지역과 인도주의 사업(World Service)을 안내.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "World Relief · 교회와 함께하는 기독교 구호·개발",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아프리카",
+    "url": "https://www.worldrelief.org/",
+    "desc": "현지 교회와 협력하는 기독교 구호단체. 재난 대응, 지역사회 회복, 난민·이재민 지원. 수단 전쟁 대응 소식.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "Save the Children International · 아동 구호·개발",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.savethechildren.net/",
+    "desc": "아동 보건·영양·교육·긴급구호. 마다가스카르·말라위·모잠비크 등 아프리카 사업국 목록.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "MAF UK · 선교항공(Mission Aviation Fellowship)",
+    "cat": [
+      "이동·수송"
+    ],
+    "region": "아프리카",
+    "url": "https://www.maf-uk.org/",
+    "desc": "아프리카·아시아태평양 오지에 항공으로 의료진·구호물자·선교사를 옮기는 선교항공 영국 지부.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "국경없는의사회(MSF) · 앙골라",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.msf.org/angola",
+    "desc": "국경없는의사회 앙골라 활동 페이지.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "UNICEF 앙골라",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.unicef.org/angola/",
+    "desc": "유니세프 앙골라. 아동 보건·영양·식수·위생 사업과 자료(포르투갈어).",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "세계식량계획(WFP) · 앙골라",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아프리카",
+    "url": "https://www.wfp.org/countries/angola",
+    "desc": "WFP 앙골라 국가 페이지. 식량 지원과 식량안보 자료.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "WHO 아프리카지역사무소 · 앙골라",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.afro.who.int/countries/angola",
+    "desc": "WHO 아프리카지역사무소의 앙골라 국가 페이지. 보건 소식과 질병 대응.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "ReliefWeb · 앙골라 인도주의 소식",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://reliefweb.int/country/ago",
+    "desc": "UN OCHA가 운영하는 ReliefWeb의 앙골라 재난·구호 소식 모음.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "앙골라 기독교교회협의회(CICA) · 소개",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://www.cica-angola.org/sobre-o-cica",
+    "desc": "1977.02.24 CAIE라는 이름으로 설립된 앙골라 교회협의회 소개(포르투갈어).",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "Samaritan’s Purse · 칼루켐베 병원(앙골라)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.samaritanspurse.org/medical/mission-hospitals-hospital-de-kalukembe-angola/",
+    "desc": "IESA가 운영하는 200병상 거점 병원. 반경 약 100km, 50만 명 이상 진료권.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "Samaritan’s Purse · 루방고 복음주의 의료센터(CEML)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.samaritanspurse.org/medical/mission-hospitals-centro-evangelico-de-medicina-do-lubango-angola/",
+    "desc": "2006년 문을 연 53병상 병원, 24시간 응급 진료.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "미국 CDC · 앙골라 여행자 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/angola",
+    "desc": "말라리아 예방약 권고. 황열 접종을 9개월 이상 모든 입국자에게 요구한다고 적어 다른 안내와 상충. 콜레라·폴리오 주의.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "미 국무부 · 2023 앙골라 종교자유보고서",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/angola",
+    "desc": "세속 국가. 2014 인구총조사 가톨릭 약 41%, 개신교 약 38%. 종교단체 등록에 공증 서명 6만 명 요건.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "Joshua Project · 앙골라 종족·언어·종교 현황",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://joshuaproject.net/countries/AO",
+    "desc": "종족 60개, 미전도 종족 5개(8.3%), 기독교 91.1%, 복음주의 23.3%. 연구 자료이며 공식 통계는 아님.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 앙골라 여행 권고",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/angola",
+    "desc": "2026.12.28 기준 유효, 2026.05.28 갱신. 루안다 범죄, 여행보험 안내.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 앙골라 입국 요건",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/angola/entry-requirements",
+    "desc": "영국 국민 관광 30일까지 무비자. 업무·학업은 사전 비자. 체류 초과 하루 15,000콴자. 여권 도착 뒤 6개월 유효.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 앙골라 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/angola/health",
+    "desc": "루안다 밖 의료 매우 제한. 루안다 사설 클리닉은 선불 요구, 비용 높음.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 앙골라 안전",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/angola/safety-and-security",
+    "desc": "카빈다주(카빈다 시 제외)와 콩고민주공화국 국경 1km 이내(룬다노르테, 공식 통과지점 제외) 필수 여행 외 자제. 지뢰·불발탄 주의.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 앙골라 의료기관 목록",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/government/publications/list-of-medical-facilities-and-funeral-directors-in-angola/angola-list-of-medical-facilities",
+    "desc": "International SOS, Luanda Medical Centre, Clínica Girassol 등 연락처.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "TravelHealthPro · 앙골라 여행 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://travelhealthpro.org.uk/countries/angola",
+    "desc": "전 지역 황열 위험, 9개월 이상 증명서 요구. 말라리아 위험 높음. 폴리오·홍역·광견병.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "앙골라 재외공관 · 비자 면제 국가 목록",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://angola.org/en/consulado/paises-isentos-de-visto",
+    "desc": "대통령령 189/23에 따른 관광 비자 면제 안내.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주한 앙골라 대사관 · 비자 안내",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.angolaembassy.or.kr/index.php?module=Board&action=SiteBoard&sMode=SELECT_FORM&iBrdNo=2",
+    "desc": "한국 국민 관광 비자 면제. 입국 시 여권 6개월, 왕복 항공권, 국제예방접종증명서 원본·사본. 임시체류비자 안내.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주한 앙골라 대사관 · 누리집",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.angolaembassy.or.kr/",
+    "desc": "서울 성북구 선잠로5길 14, +82-2-792-8463.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "앙골라 이민청 · 공식 eVisa 포털",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://evisa.ao/",
+    "desc": "앙골라 정부 공식 전자비자. 관광 목적 면제는 1회 30일·연 90일까지라고 안내. 신청 서류에 황열 예방접종증명서 포함. 첫 화면 면제 요약에는 한국이 없고 전체 목록은 따로 있어 한국 적용은 대사관 안내와 함께 확인.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 앙골라 국가별 안전정보",
+    "cat": [
+      "안전·위기 대비",
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/ntnSafetyInfo/151/detail",
+    "desc": "외교부 2단계(여행자제), 전 지역. 일반여권 관광 30일 무비자. 루안다 외곽 치안, 의료기관·긴급 연락처.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 앙골라 연말연시 안전유의 당부 (2026.12.22)",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/bbs/safetyNtc/1337658/detail2?ntnCd=151",
+    "desc": "생계형 절도·강도, 오토바이 2인 1조 날치기, 도움을 청하는 척 다가오는 수법 주의.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 앙골라 입국 시 의약품 반입 유의 (2026.09.03)",
+    "cat": [
+      "의료 접근",
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/bbs/safetyNtc/1337656/detail2?ntnCd=151",
+    "desc": "규제 대상 의약품은 개인용 30일분, 포르투갈어 처방전·진단서, 원래 포장. 졸피뎀·ADHD 치료제 등 주의.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "프랑스 외교부 · 앙골라 입국·체류 안내",
+    "cat": [
+      "비자·체류",
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/angola/conseils-aux-voyageurs-entree-sejour",
+    "desc": "2023.10.25 대통령령 뒤 황열 위험국에서 오지 않는 여행자는 황열 접종이 의무가 아니라고 적어 다른 안내와 상충. 관광객 외화 반입 5,000달러 한도.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "UN 최빈개도국 포털 · 앙골라 졸업 현황",
+    "cat": [
+      "현지 정보"
+    ],
+    "region": "아프리카",
+    "url": "https://www.un.org/ldcportal/content/angola-graduation-status",
+    "desc": "2023년 졸업 연기(A/RES/78/126). 2024년 개발정책위원회는 앙골라가 졸업 기준을 더 이상 충족하지 않는다고 판단.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "앙골라 외국인 법적 지위법(법률 13/19, 영문)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.unodc.org/cld/uploads/res/document/ago/2019/law_no__13_of_2019_on_the_legal_regime_of_foreign_citizens_in_the_republic_of_angola_html/Law_No._13_of_2019_on_the_Legal_Regime_of_Foreign_Citizens_in_the_Republic_of_Angola.pdf",
+    "desc": "제56조 임시체류비자 대상에 종교기관·NGO 임무 포함.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "앙골라 보건부",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://minsa.gov.ao/",
+    "desc": "앙골라 보건부 누리집(포르투갈어). 외교부 의약품 반입 공지가 안내한 주소.",
+    "checked": "2026.12.29",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "WHO 아프리카지역사무소 · 앙골라 콜레라 대응 교훈 (2026.12.11)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.afro.who.int/countries/angola/news/building-trust-next-emergency-lessons-angola",
+    "desc": "2025년 초 이후 콜레라가 전 주로 퍼져 4만 3천 명 이상 감염, 1천 명 이상 사망.",
+    "checked": "2026.12.29",
     "new": true
   }
 ];
