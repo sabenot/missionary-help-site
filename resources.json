@@ -11823,7 +11823,7 @@
     "url": "https://www.adra.org/",
     "desc": "제칠일안식일예수재림교회의 인도주의 기관. 보건·교육·생계·긴급구호 사업을 안내.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11836,7 +11836,7 @@
     "url": "https://www.crs.org/",
     "desc": "미국 가톨릭 구호단체. 사업 국가 목록에 앙골라·베냉·부룬디·중앙아프리카공화국 등 아프리카 여러 나라가 있음.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11848,7 +11848,7 @@
     "url": "https://www.lutheranworld.org/",
     "desc": "루터교 교회 연합. 아프리카 지역과 인도주의 사업(World Service)을 안내.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11860,7 +11860,7 @@
     "url": "https://www.worldrelief.org/",
     "desc": "현지 교회와 협력하는 기독교 구호단체. 재난 대응, 지역사회 회복, 난민·이재민 지원. 수단 전쟁 대응 소식.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11872,7 +11872,7 @@
     "url": "https://www.savethechildren.net/",
     "desc": "아동 보건·영양·교육·긴급구호. 마다가스카르·말라위·모잠비크 등 아프리카 사업국 목록.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11884,7 +11884,7 @@
     "url": "https://www.maf-uk.org/",
     "desc": "아프리카·아시아태평양 오지에 항공으로 의료진·구호물자·선교사를 옮기는 선교항공 영국 지부.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11896,7 +11896,7 @@
     "url": "https://www.msf.org/angola",
     "desc": "국경없는의사회 앙골라 활동 페이지.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11908,7 +11908,7 @@
     "url": "https://www.unicef.org/angola/",
     "desc": "유니세프 앙골라. 아동 보건·영양·식수·위생 사업과 자료(포르투갈어).",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11920,7 +11920,7 @@
     "url": "https://www.wfp.org/countries/angola",
     "desc": "WFP 앙골라 국가 페이지. 식량 지원과 식량안보 자료.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11932,7 +11932,7 @@
     "url": "https://www.afro.who.int/countries/angola",
     "desc": "WHO 아프리카지역사무소의 앙골라 국가 페이지. 보건 소식과 질병 대응.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11944,7 +11944,7 @@
     "url": "https://reliefweb.int/country/ago",
     "desc": "UN OCHA가 운영하는 ReliefWeb의 앙골라 재난·구호 소식 모음.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11956,7 +11956,7 @@
     "url": "https://www.cica-angola.org/sobre-o-cica",
     "desc": "1977.02.24 CAIE라는 이름으로 설립된 앙골라 교회협의회 소개(포르투갈어).",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11968,7 +11968,7 @@
     "url": "https://www.samaritanspurse.org/medical/mission-hospitals-hospital-de-kalukembe-angola/",
     "desc": "IESA가 운영하는 200병상 거점 병원. 반경 약 100km, 50만 명 이상 진료권.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11980,7 +11980,7 @@
     "url": "https://www.samaritanspurse.org/medical/mission-hospitals-centro-evangelico-de-medicina-do-lubango-angola/",
     "desc": "2006년 문을 연 53병상 병원, 24시간 응급 진료.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -11992,7 +11992,7 @@
     "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/angola",
     "desc": "말라리아 예방약 권고. 황열 접종을 9개월 이상 모든 입국자에게 요구한다고 적어 다른 안내와 상충. 콜레라·폴리오 주의.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12004,7 +12004,7 @@
     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/angola",
     "desc": "세속 국가. 2014 인구총조사 가톨릭 약 41%, 개신교 약 38%. 종교단체 등록에 공증 서명 6만 명 요건.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12016,7 +12016,7 @@
     "url": "https://joshuaproject.net/countries/AO",
     "desc": "종족 60개, 미전도 종족 5개(8.3%), 기독교 91.1%, 복음주의 23.3%. 연구 자료이며 공식 통계는 아님.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12028,7 +12028,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/angola",
     "desc": "2026.12.28 기준 유효, 2026.05.28 갱신. 루안다 범죄, 여행보험 안내.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12040,7 +12040,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/angola/entry-requirements",
     "desc": "영국 국민 관광 30일까지 무비자. 업무·학업은 사전 비자. 체류 초과 하루 15,000콴자. 여권 도착 뒤 6개월 유효.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12052,7 +12052,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/angola/health",
     "desc": "루안다 밖 의료 매우 제한. 루안다 사설 클리닉은 선불 요구, 비용 높음.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12064,7 +12064,7 @@
     "url": "https://www.gov.uk/foreign-travel-advice/angola/safety-and-security",
     "desc": "카빈다주(카빈다 시 제외)와 콩고민주공화국 국경 1km 이내(룬다노르테, 공식 통과지점 제외) 필수 여행 외 자제. 지뢰·불발탄 주의.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12076,7 +12076,7 @@
     "url": "https://www.gov.uk/government/publications/list-of-medical-facilities-and-funeral-directors-in-angola/angola-list-of-medical-facilities",
     "desc": "International SOS, Luanda Medical Centre, Clínica Girassol 등 연락처.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12088,7 +12088,7 @@
     "url": "https://travelhealthpro.org.uk/countries/angola",
     "desc": "전 지역 황열 위험, 9개월 이상 증명서 요구. 말라리아 위험 높음. 폴리오·홍역·광견병.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12100,7 +12100,7 @@
     "url": "https://angola.org/en/consulado/paises-isentos-de-visto",
     "desc": "대통령령 189/23에 따른 관광 비자 면제 안내.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12112,7 +12112,7 @@
     "url": "https://www.angolaembassy.or.kr/index.php?module=Board&action=SiteBoard&sMode=SELECT_FORM&iBrdNo=2",
     "desc": "한국 국민 관광 비자 면제. 입국 시 여권 6개월, 왕복 항공권, 국제예방접종증명서 원본·사본. 임시체류비자 안내.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12124,7 +12124,7 @@
     "url": "https://www.angolaembassy.or.kr/",
     "desc": "서울 성북구 선잠로5길 14, +82-2-792-8463.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12136,7 +12136,7 @@
     "url": "https://evisa.ao/",
     "desc": "앙골라 정부 공식 전자비자. 관광 목적 면제는 1회 30일·연 90일까지라고 안내. 신청 서류에 황열 예방접종증명서 포함. 첫 화면 면제 요약에는 한국이 없고 전체 목록은 따로 있어 한국 적용은 대사관 안내와 함께 확인.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12149,7 +12149,7 @@
     "url": "https://0404.go.kr/ntnSafetyInfo/151/detail",
     "desc": "외교부 2단계(여행자제), 전 지역. 일반여권 관광 30일 무비자. 루안다 외곽 치안, 의료기관·긴급 연락처.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12161,7 +12161,7 @@
     "url": "https://0404.go.kr/bbs/safetyNtc/1337658/detail2?ntnCd=151",
     "desc": "생계형 절도·강도, 오토바이 2인 1조 날치기, 도움을 청하는 척 다가오는 수법 주의.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12174,7 +12174,7 @@
     "url": "https://0404.go.kr/bbs/safetyNtc/1337656/detail2?ntnCd=151",
     "desc": "규제 대상 의약품은 개인용 30일분, 포르투갈어 처방전·진단서, 원래 포장. 졸피뎀·ADHD 치료제 등 주의.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12187,7 +12187,7 @@
     "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/angola/conseils-aux-voyageurs-entree-sejour",
     "desc": "2023.10.25 대통령령 뒤 황열 위험국에서 오지 않는 여행자는 황열 접종이 의무가 아니라고 적어 다른 안내와 상충. 관광객 외화 반입 5,000달러 한도.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12199,7 +12199,7 @@
     "url": "https://www.un.org/ldcportal/content/angola-graduation-status",
     "desc": "2023년 졸업 연기(A/RES/78/126). 2024년 개발정책위원회는 앙골라가 졸업 기준을 더 이상 충족하지 않는다고 판단.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12211,7 +12211,7 @@
     "url": "https://www.unodc.org/cld/uploads/res/document/ago/2019/law_no__13_of_2019_on_the_legal_regime_of_foreign_citizens_in_the_republic_of_angola_html/Law_No._13_of_2019_on_the_Legal_Regime_of_Foreign_Citizens_in_the_Republic_of_Angola.pdf",
     "desc": "제56조 임시체류비자 대상에 종교기관·NGO 임무 포함.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12223,7 +12223,7 @@
     "url": "https://minsa.gov.ao/",
     "desc": "앙골라 보건부 누리집(포르투갈어). 외교부 의약품 반입 공지가 안내한 주소.",
     "checked": "2026.12.29",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12235,6 +12235,381 @@
     "url": "https://www.afro.who.int/countries/angola/news/building-trust-next-emergency-lessons-angola",
     "desc": "2025년 초 이후 콜레라가 전 주로 퍼져 4만 3천 명 이상 감염, 1천 명 이상 사망.",
     "checked": "2026.12.29",
+    "new": false
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 짐바브웨 국가별 안전정보",
+    "cat": [
+      "안전·위기 대비",
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/ntnSafetyInfo/193/detail",
+    "desc": "여행경보 전 지역 1단계(여행유의). 일반여권 무비자 불가, 도착비자 30일 단수 30달러·2회 45달러·KAZA 통합관광비자 50달러. 입국 1만 달러 이상 신고, 출국 2,000달러 초과 신고. 주짐바브웨 대사관 대표 +263-242-756-542~4, 긴급 999·경찰 995·소방 993.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주짐바브웨 대사관 · 짐바브웨·잠비아·말라위 입국 요건 안내 (2026.03.05)",
+    "cat": [
+      "비자·체류",
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://overseas.mofa.go.kr/zw-ko/brd/m_10460/view.do?seq=1339624",
+    "desc": "한국 국민은 짐바브웨 도착비자(30달러, 최대 30일 단수). 주한 짐바브웨 명예영사관 02-425-3624. 황열 증명서는 여권상 위험국 방문 이력이 있을 때 필요.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주짐바브웨 대사관 · 짐바브웨 입국 신고서 작성 절차 변경 안내",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://overseas.mofa.go.kr/zw-ko/brd/m_10460/view.do?seq=1339596",
+    "desc": "종이 입국신고서 대신 온라인 입국 신고서 작성·제출. 입국심사대 QR코드 또는 사전 온라인 작성.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "짐바브웨 전자비자 · 국가별 비자 분류(FAQ)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.evisa.gov.zw/faq.html",
+    "desc": "한국(KOREA SOUTH)은 사전 신청 없이 입국 시 비용을 내고 비자를 받는 나라로 분류. 전자비자 처리 평균 7근무일, 출발 3주 전 신청 권고.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "짐바브웨 이민국 · 임시취업허가(TEP) 요건",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.zimimmigration.gov.zw/?p=7338",
+    "desc": "임시취업허가 서류 목록. 수수료 500달러(부양가족 300달러), NGO 소속은 PVO 등록증 제출.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "짐바브웨 이민국 · 전자 허가(e-Permits)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.epermits.zimimmigration.gov.zw/",
+    "desc": "거주·취업 등 허가 온라인 신청 창구.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 짐바브웨 여행 권고",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe",
+    "desc": "영국 정부 짐바브웨 여행 권고 첫 화면(2026.12.29 현재 유효).",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 짐바브웨 입국 요건",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/entry-requirements",
+    "desc": "도착비자 보통 30일. 봉사·선교 활동은 임시취업허가 필요. 황열 증명서는 전파 위험국에서 올 때. 2,000달러 초과 현금 반출 불법. 여권 빈 쪽 3쪽.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 짐바브웨 안전",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/safety-and-security",
+    "desc": "도시 소매치기·날치기, 차량 날치기 구간, 잦은 정전과 물 배급, 사진 촬영 제한, 미국 달러·ZiG 병용, 해외 송금이 늘 성공하지는 않음.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 짐바브웨 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/health",
+    "desc": "대도시 밖 의료 열악, 민간 병원 선불, 구급차 휴대전화 112.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "미국 CDC · 짐바브웨 여행자 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/zimbabwe",
+    "desc": "황열 증명서는 위험국에서 올 때 필요. 말라리아 예방약 권고. 콜레라는 일부 지역에 한정(2026.11.18 검토).",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "TravelHealthPro · 짐바브웨 여행 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://travelhealthpro.org.uk/countries/zimbabwe",
+    "desc": "짐바브웨 내 황열 위험 없음, 증명서 요건 있음. 해발 1,200m 아래 11~6월 말라리아 위험 높음. 2025.06.08까지 말라리아 111,998건·사망 310명(아프리카 CDC).",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "미 국무부 · 2023 짐바브웨 종교자유보고서",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/zimbabwe/",
+    "desc": "기독교 85.3%(2022 인구보건조사). 2023년 PVO법 개정 논의와 신앙 단체 등록 우려.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "ICNL · 짐바브웨 PVO 개정법(2025) 해설",
+    "cat": [
+      "비자·체류",
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://www.icnl.org/post/tools/practical-guide-to-zimbabwes-pvo-act-2025-amendments",
+    "desc": "2025.04.11 시행 개정법 해설. 종교 활동에 관한 종교단체는 PVO 정의에서 제외된다고 정리(원문 대조는 못함).",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 짐바브웨 연말연시 강도·절도 예방 안내 (2026.12.04)",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/bbs/safetyNtc/1339085/detail2?ntnCd=193",
+    "desc": "외국 기업 사업장·광산 대상 무장강도, 차량 금품 탈취. 야간 외출·단독 이동 자제, 비공식 환전 자제.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 짐바브웨 연말연시 신변안전 유의 안내 (2026.12.16)",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/bbs/safetyNtc/1339086/detail2?ntnCd=193",
+    "desc": "짐바브웨·잠비아·말라위 공통 연말연시 안전수칙. 야간 도보 이동 자제, 숙소 보안 점검.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 짐바브웨 전자식 교통단속 시스템 안내 (2026.11.09)",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/bbs/safetyNtc/1339084/detail2?ntnCd=193",
+    "desc": "2026.10.17부터 하라레 주요 교차로 전자식 교통단속. 온라인 벌금 납부, 경찰 사칭 수납 주의.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "UNICEF 짐바브웨",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.unicef.org/zimbabwe/",
+    "desc": "유니세프 짐바브웨 누리집.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "UNICEF 짐바브웨 · 식수·위생(WASH)",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아프리카",
+    "url": "https://www.unicef.org/zimbabwe/water-sanitation-and-hygiene",
+    "desc": "유니세프 짐바브웨 식수·위생 사업 페이지.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "세계식량계획(WFP) · 짐바브웨",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아프리카",
+    "url": "https://www.wfp.org/countries/zimbabwe",
+    "desc": "WFP 짐바브웨 페이지.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "WHO 아프리카지역사무소 · 짐바브웨",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.afro.who.int/countries/zimbabwe",
+    "desc": "WHO 짐바브웨 페이지.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "ReliefWeb · 짐바브웨 인도주의 소식",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://reliefweb.int/country/zwe",
+    "desc": "짐바브웨 인도적 상황 보고서 모음.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "국경없는의사회(MSF) · 짐바브웨",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.msf.org/zimbabwe",
+    "desc": "MSF 짐바브웨 페이지.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "짐바브웨 보건아동복지부",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.mohcc.gov.zw/",
+    "desc": "짐바브웨 보건 당국 누리집.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "Joshua Project · 짐바브웨 종족·언어·종교 현황",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://joshuaproject.net/countries/ZI",
+    "desc": "종족 40개, 미전도 종족 3개(7.5%), 기독교 76.7%, 복음주의 25.3%(선교 연구 자료).",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "세계교회협의회(WCC) · 짐바브웨교회협의회",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://www.oikoumene.org/organization/zimbabwe-council-of-churches",
+    "desc": "1964년 설립. 회원 교회가 함께 활동하도록 돕는 연합.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "짐바브웨교회협의회(ZCC)",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://zccinzim.org/",
+    "desc": "짐바브웨교회협의회 누리집.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "짐바브웨복음주의연맹(EFZ)",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://www.efzimbabwe.org/",
+    "desc": "회원 교회·기관 933곳이라고 소개. 아프리카복음주의연맹·세계복음주의연맹 소속.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "카란다 선교병원(Karanda Mission Hospital)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.karanda.org/",
+    "desc": "외딴 지역의 기독교 병원. 150병상, 연 수술 3,800건, 2025년 외래 약 14만 건.",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "NewsDay · 짐바브웨 국경 지역 콜레라 확산 (2026.12.18)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://newsday.co.zw/article/zimbabwe-battles-rising-border-cholera-surge",
+    "desc": "2026.01.22 다시 시작된 콜레라가 동부 여러 지역과 모잠비크 국경으로 퍼졌다는 보도(IFRC 보고서 인용).",
+    "checked": "2026.12.30",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "콩고민주공화국 국립공중보건연구소(INSP) · 에볼라 상황",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://insp.cd/",
+    "desc": "INSP 누리집. SitRep 227(12.27 자료, 12.28 공개) 기준 확진 14,141명·사망 7,139명.",
+    "checked": "2026.12.30",
     "new": true
   }
 ]
