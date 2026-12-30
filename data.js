@@ -12248,7 +12248,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/ntnSafetyInfo/193/detail",
     "desc": "여행경보 전 지역 1단계(여행유의). 일반여권 무비자 불가, 도착비자 30일 단수 30달러·2회 45달러·KAZA 통합관광비자 50달러. 입국 1만 달러 이상 신고, 출국 2,000달러 초과 신고. 주짐바브웨 대사관 대표 +263-242-756-542~4, 긴급 999·경찰 995·소방 993.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12261,7 +12261,7 @@ window.RESOURCES=[
     "url": "https://overseas.mofa.go.kr/zw-ko/brd/m_10460/view.do?seq=1339624",
     "desc": "한국 국민은 짐바브웨 도착비자(30달러, 최대 30일 단수). 주한 짐바브웨 명예영사관 02-425-3624. 황열 증명서는 여권상 위험국 방문 이력이 있을 때 필요.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12273,7 +12273,7 @@ window.RESOURCES=[
     "url": "https://overseas.mofa.go.kr/zw-ko/brd/m_10460/view.do?seq=1339596",
     "desc": "종이 입국신고서 대신 온라인 입국 신고서 작성·제출. 입국심사대 QR코드 또는 사전 온라인 작성.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12285,7 +12285,7 @@ window.RESOURCES=[
     "url": "https://www.evisa.gov.zw/faq.html",
     "desc": "한국(KOREA SOUTH)은 사전 신청 없이 입국 시 비용을 내고 비자를 받는 나라로 분류. 전자비자 처리 평균 7근무일, 출발 3주 전 신청 권고.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12297,7 +12297,7 @@ window.RESOURCES=[
     "url": "https://www.zimimmigration.gov.zw/?p=7338",
     "desc": "임시취업허가 서류 목록. 수수료 500달러(부양가족 300달러), NGO 소속은 PVO 등록증 제출.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12309,7 +12309,7 @@ window.RESOURCES=[
     "url": "https://www.epermits.zimimmigration.gov.zw/",
     "desc": "거주·취업 등 허가 온라인 신청 창구.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12321,7 +12321,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe",
     "desc": "영국 정부 짐바브웨 여행 권고 첫 화면(2026.12.29 현재 유효).",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12333,7 +12333,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/entry-requirements",
     "desc": "도착비자 보통 30일. 봉사·선교 활동은 임시취업허가 필요. 황열 증명서는 전파 위험국에서 올 때. 2,000달러 초과 현금 반출 불법. 여권 빈 쪽 3쪽.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12345,7 +12345,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/safety-and-security",
     "desc": "도시 소매치기·날치기, 차량 날치기 구간, 잦은 정전과 물 배급, 사진 촬영 제한, 미국 달러·ZiG 병용, 해외 송금이 늘 성공하지는 않음.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12357,7 +12357,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/health",
     "desc": "대도시 밖 의료 열악, 민간 병원 선불, 구급차 휴대전화 112.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12369,7 +12369,7 @@ window.RESOURCES=[
     "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/zimbabwe",
     "desc": "황열 증명서는 위험국에서 올 때 필요. 말라리아 예방약 권고. 콜레라는 일부 지역에 한정(2026.11.18 검토).",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12381,7 +12381,7 @@ window.RESOURCES=[
     "url": "https://travelhealthpro.org.uk/countries/zimbabwe",
     "desc": "짐바브웨 내 황열 위험 없음, 증명서 요건 있음. 해발 1,200m 아래 11~6월 말라리아 위험 높음. 2025.06.08까지 말라리아 111,998건·사망 310명(아프리카 CDC).",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12393,7 +12393,7 @@ window.RESOURCES=[
     "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/zimbabwe/",
     "desc": "기독교 85.3%(2022 인구보건조사). 2023년 PVO법 개정 논의와 신앙 단체 등록 우려.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12406,7 +12406,7 @@ window.RESOURCES=[
     "url": "https://www.icnl.org/post/tools/practical-guide-to-zimbabwes-pvo-act-2025-amendments",
     "desc": "2025.04.11 시행 개정법 해설. 종교 활동에 관한 종교단체는 PVO 정의에서 제외된다고 정리(원문 대조는 못함).",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12418,7 +12418,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/safetyNtc/1339085/detail2?ntnCd=193",
     "desc": "외국 기업 사업장·광산 대상 무장강도, 차량 금품 탈취. 야간 외출·단독 이동 자제, 비공식 환전 자제.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12430,7 +12430,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/safetyNtc/1339086/detail2?ntnCd=193",
     "desc": "짐바브웨·잠비아·말라위 공통 연말연시 안전수칙. 야간 도보 이동 자제, 숙소 보안 점검.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12442,7 +12442,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/safetyNtc/1339084/detail2?ntnCd=193",
     "desc": "2026.10.17부터 하라레 주요 교차로 전자식 교통단속. 온라인 벌금 납부, 경찰 사칭 수납 주의.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12454,7 +12454,7 @@ window.RESOURCES=[
     "url": "https://www.unicef.org/zimbabwe/",
     "desc": "유니세프 짐바브웨 누리집.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12466,7 +12466,7 @@ window.RESOURCES=[
     "url": "https://www.unicef.org/zimbabwe/water-sanitation-and-hygiene",
     "desc": "유니세프 짐바브웨 식수·위생 사업 페이지.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12478,7 +12478,7 @@ window.RESOURCES=[
     "url": "https://www.wfp.org/countries/zimbabwe",
     "desc": "WFP 짐바브웨 페이지.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12490,7 +12490,7 @@ window.RESOURCES=[
     "url": "https://www.afro.who.int/countries/zimbabwe",
     "desc": "WHO 짐바브웨 페이지.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12502,7 +12502,7 @@ window.RESOURCES=[
     "url": "https://reliefweb.int/country/zwe",
     "desc": "짐바브웨 인도적 상황 보고서 모음.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12514,7 +12514,7 @@ window.RESOURCES=[
     "url": "https://www.msf.org/zimbabwe",
     "desc": "MSF 짐바브웨 페이지.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12526,7 +12526,7 @@ window.RESOURCES=[
     "url": "https://www.mohcc.gov.zw/",
     "desc": "짐바브웨 보건 당국 누리집.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -12538,7 +12538,7 @@ window.RESOURCES=[
     "url": "https://joshuaproject.net/countries/ZI",
     "desc": "종족 40개, 미전도 종족 3개(7.5%), 기독교 76.7%, 복음주의 25.3%(선교 연구 자료).",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -12550,7 +12550,7 @@ window.RESOURCES=[
     "url": "https://www.oikoumene.org/organization/zimbabwe-council-of-churches",
     "desc": "1964년 설립. 회원 교회가 함께 활동하도록 돕는 연합.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -12562,7 +12562,7 @@ window.RESOURCES=[
     "url": "https://zccinzim.org/",
     "desc": "짐바브웨교회협의회 누리집.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -12574,7 +12574,7 @@ window.RESOURCES=[
     "url": "https://www.efzimbabwe.org/",
     "desc": "회원 교회·기관 933곳이라고 소개. 아프리카복음주의연맹·세계복음주의연맹 소속.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -12586,7 +12586,7 @@ window.RESOURCES=[
     "url": "https://www.karanda.org/",
     "desc": "외딴 지역의 기독교 병원. 150병상, 연 수술 3,800건, 2025년 외래 약 14만 건.",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -12598,7 +12598,7 @@ window.RESOURCES=[
     "url": "https://newsday.co.zw/article/zimbabwe-battles-rising-border-cholera-surge",
     "desc": "2026.01.22 다시 시작된 콜레라가 동부 여러 지역과 모잠비크 국경으로 퍼졌다는 보도(IFRC 보고서 인용).",
     "checked": "2026.12.30",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12610,6 +12610,299 @@ window.RESOURCES=[
     "url": "https://insp.cd/",
     "desc": "INSP 누리집. SitRep 227(12.27 자료, 12.28 공개) 기준 확진 14,141명·사망 7,139명.",
     "checked": "2026.12.30",
+    "new": false
+  },
+  {
+    "type": "official",
+    "title": "주미얀마 대사관 · 미얀마에서의 봉사활동 참여에 관한 유의 당부 (2026.10.16)",
+    "cat": [
+      "비자·체류",
+      "안전·위기 대비"
+    ],
+    "region": "아시아",
+    "url": "https://0404.go.kr/bbs/embsyNtc/1343096/detail?ntnCd=75",
+    "desc": "2026년 8~10월 한국 교회 등 단체 인원이 관광 비자로 들어와 외지 마을에서 봉사하다 ‘체류자격 외 활동’으로 퇴거 명령을 받은 사례가 잇따름. 반복되면 이민법 위반 처벌 가능성. 3단계·일부 4단계라 영사 조력이 제한될 수 있음.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주미얀마 대사관 · 여행금지 지정 기간 연장 안내 (2027.7.31까지, 2026.12.24)",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아시아",
+    "url": "https://0404.go.kr/bbs/embsyNtc/1343100/detail?ntnCd=75",
+    "desc": "미얀마 여행금지 지역은 샨주 북부·동부, 까야주, 라카인주, 까인주 미야와디. 허가 없이 방문·체류하면 여권법 제24조 처벌(2026.8.28부터 3년 이하 징역 또는 3천만 원 이하 벌금). 여행금지 11개국·13개 지역 목록(2026.12.23 기준).",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주미얀마 대사관 · 연말연시 재외국민 안전 유의 안내 (2026.12.28)",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아시아",
+    "url": "https://0404.go.kr/bbs/embsyNtc/1343102/detail?ntnCd=75",
+    "desc": "연말연시 다중이용시설 혼잡과 안전사고 유의. 12.31 오후부터 양곤 Eastern Yangon Event Park 송년 행사. 긴급 시 대사관 +95-942-115-8030 또는 영사콜센터 +82-2-3210-0404.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주미얀마 대사관 · 뎅기열 유행 관련 안전 공지 (2026.12.24)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아시아",
+    "url": "https://0404.go.kr/bbs/embsyNtc/1343101/detail?ntnCd=75",
+    "desc": "미얀마는 뎅기열 상재국, 우기 중심 매년 발생. 국내 뎅기열 환자 143명(2026.12.19 기준, 전년 대비 34.5% 증가). 예방수칙과 귀국 시 의심 증상 신고 안내.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "주미얀마 대사관 · 미얀마 내 불법체류자 단속 관련 유의 당부 (2026.11.11)",
+    "cat": [
+      "비자·체류"
+    ],
+    "region": "아시아",
+    "url": "https://0404.go.kr/bbs/embsyNtc/1343098/detail?ntnCd=75",
+    "desc": "미얀마 언론 보도 인용: 이민인구부가 내무부와 합동으로 외국인 불법체류자 조사·체포·구금·강제송환 단속. 체류 사항 점검 당부.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 미얀마 여행 권고",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아시아",
+    "url": "https://www.gov.uk/foreign-travel-advice/myanmar",
+    "desc": "2026.08.04 갱신, 2026.12.30 현재 유효. 친주·카친주·까야주·꺼인주·몬주·라카인주·사가잉·마궤 등 일부 지역 모든 여행 금지, 샨주 남부·동부·만달레이 지역 등 필수 용무 외 자제.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 미얀마 입국 요건",
+    "cat": [
+      "비자·체류",
+      "후원·재정"
+    ],
+    "region": "아시아",
+    "url": "https://www.gov.uk/foreign-travel-advice/myanmar/entry-requirements",
+    "desc": "영국 여권 기준: 출발 전 비자 필요, 도착비자 불가. 관광 전자비자 온라인 신청, 상용 전자비자는 등록 회사 초청 필요, NGO는 초청 불가. 현금 중심 사회, 1만 달러 초과 외화 신고, 달러 지폐 상태 주의.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 미얀마 안전",
+    "cat": [
+      "안전·위기 대비",
+      "통신·전력"
+    ],
+    "region": "아시아",
+    "url": "https://www.gov.uk/foreign-travel-advice/myanmar/safety-and-security",
+    "desc": "분쟁·계엄·통금, 검문소, 온라인 스캠 단지(미야와디·타칠레익), 지뢰, 종교 모독 처벌, 촬영·드론 제한, 통신망 통제와 일부 서비스 차단, IMEI 등록(30일 유예), 2025.03 규모 7.7 지진.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 미얀마 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아시아",
+    "url": "https://www.gov.uk/foreign-travel-advice/myanmar/health",
+    "desc": "공공 보건 부문 심한 부담, 야간 통금 지역 응급 진료 어려움, 양곤·만달레이 밖 진료 어려움, 중증 시 태국 등 이송, 진료비 현금 선불. 구급차 192.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "TravelHealthPro · 미얀마 여행 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아시아",
+    "url": "https://travelhealthpro.org.uk/countries/myanmar-burma",
+    "desc": "미얀마 내 황열 위험 없음. 황열 위험국에서 오거나 그 나라 공항에서 12시간 넘게 경유한 1세 이상은 증명서 필요. 해발 1,000m 아래 전역에서 말라리아 예방약 고려, 1,000m 위는 낮은 위험.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "미국 CDC · 버마(미얀마) 여행자 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아시아",
+    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Burma",
+    "desc": "말라리아는 일부 지역에서 예방약 권고, 전파 지역 ‘모든 지역’, 클로로퀸·메플로퀸 내성. 황열 접종은 권고하지 않음. 광견병 개 흔함. 페이지 최종 검토 2026.08.25.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "UNICEF 미얀마",
+    "cat": [
+      "물자·생활 기반",
+      "의료 접근"
+    ],
+    "region": "아시아",
+    "url": "https://www.unicef.org/myanmar/",
+    "desc": "분쟁·재난 속 아동 위기, 식수·위생 지원 소개. 2027년 450만 명(아동 340만 명)을 위한 4억 2,310만 달러 호소.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "세계식량계획(WFP) · 미얀마",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아시아",
+    "url": "https://www.wfp.org/countries/myanmar",
+    "desc": "급성 식량 불안 1,240만 명(긴급 수준 100만 명), 분쟁 실향민 360만 명, 방글라데시의 로힝야 난민 약 120만 명.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "유엔 인도주의업무조정국(OCHA) · 미얀마",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아시아",
+    "url": "https://www.unocha.org/myanmar",
+    "desc": "2021년 군부 집권 뒤 인도주의 상황 악화, 분쟁·재난 실향민 약 360만 명. 미얀마 인도주의 기금 소개.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "WHO · 미얀마",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아시아",
+    "url": "https://www.who.int/myanmar",
+    "desc": "WHO 미얀마 국가 페이지(WHO 동남아시아 지역).",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "ReliefWeb · 미얀마 인도주의 소식",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아시아",
+    "url": "https://reliefweb.int/country/mmr",
+    "desc": "미얀마 인도적 상황 보고서 모음.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "국경없는의사회(MSF) · 미얀마",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아시아",
+    "url": "https://www.msf.org/myanmar",
+    "desc": "MSF 미얀마 페이지.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "국제적십자위원회(ICRC) · 미얀마",
+    "cat": [
+      "안전·위기 대비",
+      "의료 접근"
+    ],
+    "region": "아시아",
+    "url": "https://www.icrc.org/en/where-we-work/myanmar",
+    "desc": "ICRC 미얀마 활동 페이지.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "Joshua Project · 미얀마 종족·언어·종교 현황",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아시아",
+    "url": "https://joshuaproject.net/countries/BM",
+    "desc": "종족 238개, 미전도 종족 58개(24.4%), 불교 76.3%, 기독교 9.0%, 복음주의 5.3%(선교 연구 자료). 외교부 종교 비율(불교 87.9%, 기독교 6.2%)과 다름.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "세계교회협의회(WCC) · 미얀마 회원 교회",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아시아",
+    "url": "https://www.oikoumene.org/member-churches/asia/myanmar",
+    "desc": "WCC 미얀마 회원 교회 목록 페이지와 미얀마 관련 성명.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 쿠바 전역 여행경보 3단계(출국권고) 상향 조정 안내 (2026.12.30 게시)",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "전 세계",
+    "url": "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048718/detail",
+    "desc": "미국의 대쿠바 공습 발표 뒤 2026.12.28 20:00(한국시간)부터 쿠바 전역을 특별여행주의보에서 3단계(출국권고)로 상향. 주쿠바 대사관 +53-7204-0977/0988.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "콩고민주공화국 국립공중보건연구소(INSP) · 에볼라 상황보고 228호 (12.28 자료, 12.29 공개)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://insp.cd/sitrep-n228-mve-bdbv-28-12-2026/",
+    "desc": "누적 확진 14,195명·사망 7,184명, 치명률 50.6%(표 합계 기준). 본문 한 곳은 확진 14,196명으로 적어 표 합계와 1명 차이.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 타지키스탄 국가/지역별 안전정보",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아시아",
+    "url": "https://0404.go.kr/ntnSafetyInfo/302/detail",
+    "desc": "3단계 지정 지역을 제외한 지역 여행유의, 아프가니스탄 접경지역 출국권고. 32호 아시아 후보 비교 근거.",
+    "checked": "2026.12.31",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 아프가니스탄 국가/지역별 안전정보",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아시아",
+    "url": "https://0404.go.kr/ntnSafetyInfo/284/detail",
+    "desc": "전 지역 여행금지(4단계). 여행금지국가 지정 기간 2027.7.31까지 연장 공지(2026.12.27). 32호 아시아 후보 비교 근거.",
+    "checked": "2026.12.31",
     "new": true
   }
 ];
