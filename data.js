@@ -12623,7 +12623,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/embsyNtc/1343096/detail?ntnCd=75",
     "desc": "2026년 8~10월 한국 교회 등 단체 인원이 관광 비자로 들어와 외지 마을에서 봉사하다 ‘체류자격 외 활동’으로 퇴거 명령을 받은 사례가 잇따름. 반복되면 이민법 위반 처벌 가능성. 3단계·일부 4단계라 영사 조력이 제한될 수 있음.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12635,7 +12635,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/embsyNtc/1343100/detail?ntnCd=75",
     "desc": "미얀마 여행금지 지역은 샨주 북부·동부, 까야주, 라카인주, 까인주 미야와디. 허가 없이 방문·체류하면 여권법 제24조 처벌(2026.8.28부터 3년 이하 징역 또는 3천만 원 이하 벌금). 여행금지 11개국·13개 지역 목록(2026.12.23 기준).",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12647,7 +12647,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/embsyNtc/1343102/detail?ntnCd=75",
     "desc": "연말연시 다중이용시설 혼잡과 안전사고 유의. 12.31 오후부터 양곤 Eastern Yangon Event Park 송년 행사. 긴급 시 대사관 +95-942-115-8030 또는 영사콜센터 +82-2-3210-0404.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12659,7 +12659,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/embsyNtc/1343101/detail?ntnCd=75",
     "desc": "미얀마는 뎅기열 상재국, 우기 중심 매년 발생. 국내 뎅기열 환자 143명(2026.12.19 기준, 전년 대비 34.5% 증가). 예방수칙과 귀국 시 의심 증상 신고 안내.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12671,7 +12671,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/embsyNtc/1343098/detail?ntnCd=75",
     "desc": "미얀마 언론 보도 인용: 이민인구부가 내무부와 합동으로 외국인 불법체류자 조사·체포·구금·강제송환 단속. 체류 사항 점검 당부.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12683,7 +12683,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/myanmar",
     "desc": "2026.08.04 갱신, 2026.12.30 현재 유효. 친주·카친주·까야주·꺼인주·몬주·라카인주·사가잉·마궤 등 일부 지역 모든 여행 금지, 샨주 남부·동부·만달레이 지역 등 필수 용무 외 자제.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12696,7 +12696,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/myanmar/entry-requirements",
     "desc": "영국 여권 기준: 출발 전 비자 필요, 도착비자 불가. 관광 전자비자 온라인 신청, 상용 전자비자는 등록 회사 초청 필요, NGO는 초청 불가. 현금 중심 사회, 1만 달러 초과 외화 신고, 달러 지폐 상태 주의.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12709,7 +12709,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/myanmar/safety-and-security",
     "desc": "분쟁·계엄·통금, 검문소, 온라인 스캠 단지(미야와디·타칠레익), 지뢰, 종교 모독 처벌, 촬영·드론 제한, 통신망 통제와 일부 서비스 차단, IMEI 등록(30일 유예), 2025.03 규모 7.7 지진.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12721,7 +12721,7 @@ window.RESOURCES=[
     "url": "https://www.gov.uk/foreign-travel-advice/myanmar/health",
     "desc": "공공 보건 부문 심한 부담, 야간 통금 지역 응급 진료 어려움, 양곤·만달레이 밖 진료 어려움, 중증 시 태국 등 이송, 진료비 현금 선불. 구급차 192.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12733,7 +12733,7 @@ window.RESOURCES=[
     "url": "https://travelhealthpro.org.uk/countries/myanmar-burma",
     "desc": "미얀마 내 황열 위험 없음. 황열 위험국에서 오거나 그 나라 공항에서 12시간 넘게 경유한 1세 이상은 증명서 필요. 해발 1,000m 아래 전역에서 말라리아 예방약 고려, 1,000m 위는 낮은 위험.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12745,7 +12745,7 @@ window.RESOURCES=[
     "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/Burma",
     "desc": "말라리아는 일부 지역에서 예방약 권고, 전파 지역 ‘모든 지역’, 클로로퀸·메플로퀸 내성. 황열 접종은 권고하지 않음. 광견병 개 흔함. 페이지 최종 검토 2026.08.25.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12758,7 +12758,7 @@ window.RESOURCES=[
     "url": "https://www.unicef.org/myanmar/",
     "desc": "분쟁·재난 속 아동 위기, 식수·위생 지원 소개. 2027년 450만 명(아동 340만 명)을 위한 4억 2,310만 달러 호소.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12770,7 +12770,7 @@ window.RESOURCES=[
     "url": "https://www.wfp.org/countries/myanmar",
     "desc": "급성 식량 불안 1,240만 명(긴급 수준 100만 명), 분쟁 실향민 360만 명, 방글라데시의 로힝야 난민 약 120만 명.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12782,7 +12782,7 @@ window.RESOURCES=[
     "url": "https://www.unocha.org/myanmar",
     "desc": "2021년 군부 집권 뒤 인도주의 상황 악화, 분쟁·재난 실향민 약 360만 명. 미얀마 인도주의 기금 소개.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12794,7 +12794,7 @@ window.RESOURCES=[
     "url": "https://www.who.int/myanmar",
     "desc": "WHO 미얀마 국가 페이지(WHO 동남아시아 지역).",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12806,7 +12806,7 @@ window.RESOURCES=[
     "url": "https://reliefweb.int/country/mmr",
     "desc": "미얀마 인도적 상황 보고서 모음.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12818,7 +12818,7 @@ window.RESOURCES=[
     "url": "https://www.msf.org/myanmar",
     "desc": "MSF 미얀마 페이지.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12831,7 +12831,7 @@ window.RESOURCES=[
     "url": "https://www.icrc.org/en/where-we-work/myanmar",
     "desc": "ICRC 미얀마 활동 페이지.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -12843,7 +12843,7 @@ window.RESOURCES=[
     "url": "https://joshuaproject.net/countries/BM",
     "desc": "종족 238개, 미전도 종족 58개(24.4%), 불교 76.3%, 기독교 9.0%, 복음주의 5.3%(선교 연구 자료). 외교부 종교 비율(불교 87.9%, 기독교 6.2%)과 다름.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "press",
@@ -12855,7 +12855,7 @@ window.RESOURCES=[
     "url": "https://www.oikoumene.org/member-churches/asia/myanmar",
     "desc": "WCC 미얀마 회원 교회 목록 페이지와 미얀마 관련 성명.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12867,7 +12867,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/bbs/travelAlertAjmt/ATC0000000048718/detail",
     "desc": "미국의 대쿠바 공습 발표 뒤 2026.12.28 20:00(한국시간)부터 쿠바 전역을 특별여행주의보에서 3단계(출국권고)로 상향. 주쿠바 대사관 +53-7204-0977/0988.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12879,7 +12879,7 @@ window.RESOURCES=[
     "url": "https://insp.cd/sitrep-n228-mve-bdbv-28-12-2026/",
     "desc": "누적 확진 14,195명·사망 7,184명, 치명률 50.6%(표 합계 기준). 본문 한 곳은 확진 14,196명으로 적어 표 합계와 1명 차이.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12891,7 +12891,7 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/ntnSafetyInfo/302/detail",
     "desc": "3단계 지정 지역을 제외한 지역 여행유의, 아프가니스탄 접경지역 출국권고. 32호 아시아 후보 비교 근거.",
     "checked": "2026.12.31",
-    "new": true
+    "new": false
   },
   {
     "type": "official",
@@ -12903,6 +12903,298 @@ window.RESOURCES=[
     "url": "https://0404.go.kr/ntnSafetyInfo/284/detail",
     "desc": "전 지역 여행금지(4단계). 여행금지국가 지정 기간 2027.7.31까지 연장 공지(2026.12.27). 32호 아시아 후보 비교 근거.",
     "checked": "2026.12.31",
+    "new": false
+  },
+  {
+    "type": "official",
+    "title": "외교부 해외안전여행 · 에스와티니 국가/지역별 안전정보",
+    "cat": [
+      "비자·체류",
+      "안전·위기 대비",
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/ntnSafetyInfo/125/detail",
+    "desc": "전 지역 1단계(여행유의). 한국 일반여권 무사증 30일, 입국 뒤 30일 연장 가능(상호주의), 도착사증 해당 없음. 일부 소규모 남아공 국경에서 도착비자 비용을 요구받은 사례. 에스와티니에는 우리 대사관이 없고 주모잠비크 대사관이 겸임. 경찰 999, 화재 933, 응급환자 606-0911, 응급구조 977. 기독교 90%.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 · 연말연시 에스와티니 방문 시 신변안전유의 당부 (2025.12.29)",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/bbs/safetyNtc/2/detail2?ntnCd=125",
+    "desc": "현지 언론을 인용해 인콸라 축제 참석자를 노린 테러 계획이 사전에 저지됐다고 전하고, 다중밀집시설에서 안전에 유의하라고 당부. 2027.01.01 기준 에스와티니 안전공지 목록의 가장 최근 에스와티니 공지.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 에스와티니 입국 요건",
+    "cat": [
+      "비자·체류",
+      "후원·재정"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/eswatini/entry-requirements",
+    "desc": "영국 여권 기준 비자 없이 최대 30일, 내무부에 30일 연장 신청, 60일 넘게 머물려면 임시거주허가. 여권 잔여 3개월 이상, 빈 쪽 2쪽 이상. 황열 위험국에서 오면 황열 증명서.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 에스와티니 안전",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/eswatini/safety-and-security",
+    "desc": "시위·파업이 가끔 있고 치안 병력이 때로 무력 사용. 도시 외곽과 밤의 좀도둑·소매치기, 무장 강도는 흔하지 않음. 시골길 밤 가축·조명 없는 차량 주의. 11~4월 우기 폭우·홍수.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "영국 정부 · 에스와티니 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.gov.uk/foreign-travel-advice/eswatini/health",
+    "desc": "기본 진료는 가능하지만 흔한 약이 부족하고, 큰 사고·전문 치료는 남아프리카공화국으로 가야 할 가능성이 큼. 구급차 977 또는 933. 2015년 UNAIDS 추정 성인 HIV 약 28.8%.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "TravelHealthPro · 에스와티니 여행 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://travelhealthpro.org.uk/countries/eswatini",
+    "desc": "에스와티니 안 황열 위험 없음(위험국 출발·경유 시 증명서). 11~5월 북부·동부 국경 지역 말라리아 위험, 예방약 권고. 음바바네는 위험 없음. 주혈흡충증 위험. 2026.12.23 갱신.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "미국 CDC · 에스와티니 여행자 건강",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/eswatini",
+    "desc": "일부 지역 여행자에게 말라리아 처방 예방약 권고. 전파 지역은 모잠비크·남아공과 맞닿은 동부(루봄보 전 지역 등). 미국에서 바로 가면 황열 접종 불필요. 광견병 걸린 개 흔함.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "에스와티니 국세청(ERS) · 일반 수출입 규정과 국경 현금 신고",
+    "cat": [
+      "후원·재정"
+    ],
+    "region": "아프리카",
+    "url": "https://www.ers.org.sz/CustomExcise/GeneralRules",
+    "desc": "E15,000 또는 같은 가치를 넘는 현금·무기명 증서를 가지고 들어오거나 나가면 경찰·세관에 신고. 미신고·과소신고는 최대 E30,000 벌금 또는 최대 5년 징역, 몰수 가능.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "미 국무부 · 2023 국제종교자유보고서 에스와티니",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://www.state.gov/reports/2023-report-on-international-religious-freedom/eswatini",
+    "desc": "헌법이 종교의 자유를 보장. 종교 단체는 정부(상무부)에 등록해야 하고, 기독교 단체는 세 연합 기구 가운데 하나의 추천을 받음. 큰 공개 행사는 지방·전통 당국 사전 허가. 종교 지도자 추정 기독교 약 90%, 무슬림 약 2%.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "UNICEF 에스와티니",
+    "cat": [
+      "물자·생활 기반",
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.unicef.org/eswatini/",
+    "desc": "에스와티니 아동 보건·교육·식수·위생 사업 소개.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "UNICEF 에스와티니 · 아동의 달, 모든 아동을 위한 식수·위생 (2026.08.10)",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아프리카",
+    "url": "https://www.unicef.org/eswatini/stories/childrens-month",
+    "desc": "화장실이 없어 야외 배변을 하는 사람이 5만 5천 명이 넘고, 안전하지 않은 물과 위생에서 오는 설사병이 어린아이의 주요 사망 원인으로 남아 있다고 적음.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "세계식량계획(WFP) · 에스와티니",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아프리카",
+    "url": "https://www.wfp.org/countries/eswatini",
+    "desc": "인구의 29%가 심각한 급성 식량 불안에 놓여 인도적 지원이 시급하다고 추정. 5세 미만 아동 26%가 만성 영양실조·발육부진. 기준 연도는 페이지에 표기 없음.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "국경없는의사회(MSF) · 에스와티니",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.msf.org/eswatini",
+    "desc": "2025년 HIV 예방·치료를 포함한 성·생식 보건 서비스 중심 활동. 보건부 자료(2023.11) 인용: 인구 약 4분의 1이 HIV와 함께 삶.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "WHO 아프리카지역사무소 · 에스와티니",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.afro.who.int/countries/eswatini",
+    "desc": "WHO 아프리카지역사무소의 에스와티니 국가 페이지.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "ReliefWeb · 에스와티니 인도주의 소식",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://reliefweb.int/country/swz",
+    "desc": "에스와티니 인도주의 보고서·소식 모음.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "Joshua Project · 에스와티니 종족·언어·종교 현황",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://joshuaproject.net/countries/WZ",
+    "desc": "종족 9개, 미전도 종족 2개, 기독교 83.7%, 복음주의 20.7%(선교 연구 자료). 외교부 기독교 90%와 다름.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "세계교회협의회(WCC) · 에스와티니",
+    "cat": [
+      "사역지·종족 연구"
+    ],
+    "region": "아프리카",
+    "url": "https://www.oikoumene.org/countries/eswatini",
+    "desc": "WCC의 에스와티니 나라 페이지.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "월드비전 · 에스와티니 국가 소개",
+    "cat": [
+      "물자·생활 기반"
+    ],
+    "region": "아프리카",
+    "url": "https://www.worldvision.org/our-work/country-profiles/eswatini",
+    "desc": "아동 보호·심리사회적 지원, 지역 저축·대출 모임 13,500가구 소개. 정치 불안과 식량 불안 언급.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "press",
+    "title": "연합뉴스 · 에스와티니 기독의대에서 일하는 한국인 교수 (2025.09.07)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://www.yna.co.kr/view/AKR20250906031500004",
+    "desc": "에스와티니 기독의대(2024년 8월 설립)에 한국인 4명이 있고 학생은 1·2학년 23명이라고 보도. 한국 의료 교육 협력 사례.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 해외안전여행 · 콩고공화국 국가/지역별 안전정보",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/ntnSafetyInfo/214/detail",
+    "desc": "전 지역 2단계(여행자제). 33호 아프리카 후보 비교 근거.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 해외안전여행 · 가나 국가/지역별 안전정보",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/ntnSafetyInfo/390/detail",
+    "desc": "전 지역 2단계(여행자제). 33호 아프리카 후보 비교 근거.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "외교부 해외안전여행 · 카메룬 국가/지역별 안전정보",
+    "cat": [
+      "안전·위기 대비"
+    ],
+    "region": "아프리카",
+    "url": "https://0404.go.kr/ntnSafetyInfo/199/detail",
+    "desc": "3단계 지정 지역을 제외한 지역 2단계(여행자제). 3단계(출국권고): 노르드 주, 아다모와 주, 북서부 주, 남서부 주, 최북부 주. 33호 아프리카 후보 비교 근거.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "콩고민주공화국 국립공중보건연구소(INSP) · 에볼라 상황보고 230호 (12.30 자료)",
+    "cat": [
+      "의료 접근"
+    ],
+    "region": "아프리카",
+    "url": "https://insp.cd/sitrep-n230-mve-bdbv-30-12-2026/",
+    "desc": "누적 확진 14,324명·사망 7,270명, 치명률 50.8%. 12.30 하루 새 확진 65명·사망 31명. 70개 보건구역 영향.",
+    "checked": "2027.01.01",
+    "new": true
+  },
+  {
+    "type": "official",
+    "title": "유엔 최빈개도국 담당관실(UN-OHRLLS) · 최빈개도국 목록",
+    "cat": [
+      "현지 정보"
+    ],
+    "region": "전 세계",
+    "url": "https://www.un.org/ohrlls/content/list-ldcs",
+    "desc": "최빈개도국 목록. 에스와티니·콩고공화국·가나·카메룬은 목록에 없고, 차드는 목록에 있음. 33호 후보 비교 근거.",
+    "checked": "2027.01.01",
     "new": true
   }
 ];
